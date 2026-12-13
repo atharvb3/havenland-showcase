@@ -1,0 +1,4 @@
+"LastName","FirstName","MiddleName","OriginalDate","ExpireDate","LicNumber","LicCategory","LicType","LicStatus","EmploymentType","EmployerLegalName","EmployerDBAName","EmployerLicNumber","EmployerPhone","EmployerFax","MailingAddress1","MailingAddress2","MailingCity","MailingState","MailingZip","MailingCounty","LastModified"
+"SMITH10","ALEX","","11/1/1990 12:00:00 AM","10/31/2028 12:00:00 AM","SA040043000   ","Real Estate","Salesperson","Active","Salesperson","EXAMPLE REALTY LLC","","","","","","","PHOENIX","AZ","","","10/19/2026 9:21:26 AM"
+"SMITH11","ALEX","","5/17/2000 12:00:00 AM","5/31/2028 12:00:00 AM","BR519320000   ","Cemetery","Broker","Active","Designated Broker","EXAMPLE REALTY LLC","","","","","","","PHOENIX","AZ","","","5/6/2026 11:32:17 AM"
+"SMITH12","ALEX","","8/22/2000 12:00:00 AM","8/31/2004 12:00:00 AM","SA523481000   ","Real Estate","Salesperson","Terminated","","","","","","","","","PHOENIX","AZ","","","10/13/2005 1:50:16 PM"

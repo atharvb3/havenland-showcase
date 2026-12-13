@@ -1,0 +1,211 @@
+{
+ "type": "FeatureCollection",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "EPSG:4326"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": 157576,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -123.222487589471,
+       43.8300598143408
+      ],
+      [
+       -123.222487032943,
+       43.8266746976924
+      ],
+      [
+       -123.222486993127,
+       43.8264505595231
+      ],
+      [
+       -123.227436645739,
+       43.8264739468077
+      ],
+      [
+       -123.227448583272,
+       43.8264740029463
+      ],
+      [
+       -123.23170913189,
+       43.8264939641005
+      ],
+      [
+       -123.231709082089,
+       43.8264938527104
+      ],
+      [
+       -123.231708181531,
+       43.8264115544772
+      ],
+      [
+       -123.2372808966,
+       43.8264473412338
+      ],
+      [
+       -123.237315578668,
+       43.8266942852874
+      ],
+      [
+       -123.235739343875,
+       43.8266841912842
+      ],
+      [
+       -123.235768279242,
+       43.8293067813061
+      ],
+      [
+       -123.237667317398,
+       43.8291987836863
+      ],
+      [
+       -123.237811361892,
+       43.8302243703759
+      ],
+      [
+       -123.23779890626,
+       43.8302247589103
+      ],
+      [
+       -123.229227192501,
+       43.8304901603113
+      ],
+      [
+       -123.22922594489,
+       43.830042993431
+      ],
+      [
+       -123.227998174829,
+       43.8300491304498
+      ],
+      [
+       -123.227485734294,
+       43.8300504057906
+      ],
+      [
+       -123.227461387937,
+       43.8300504666975
+      ],
+      [
+       -123.224336773387,
+       43.8300582048324
+      ],
+      [
+       -123.222487606562,
+       43.8300627424568
+      ],
+      [
+       -123.222487589471,
+       43.8300598143408
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 157576,
+    "maptaxlot": "2005130001501",
+    "maptaxlot_display": "20-05-13-00-01501",
+    "taxmap_number": "20051300",
+    "supplemental_taxmap_number": null,
+    "taxlot": "1501",
+    "detailed_land_use_code": "LU-4200",
+    "detailed_land_use_name": "Rural Tract Residential/Manufactured Structure",
+    "general_land_use_code": "42",
+    "general_land_use_name": "Rural Tract Residential/Manufactured Structure",
+    "land_use_class": "Rural Tract",
+    "exists_in_account": "Y",
+    "exists_in_taxmap": "Y",
+    "address_count": 2,
+    "reference_full_address": "79991 Territorial Hwy, Lorane, OR 97451",
+    "property_alt_key": "0079319B324334DDA1950E2F9903834CDA0CA10604E0EFE8410CC8A26C8131B5",
+    "account_count": 4,
+    "personal_property_account_count": 0,
+    "real_property_account_count": 4,
+    "reference_account_number": 1387503,
+    "tax_code_area": "06614",
+    "has_tax_code_split": "Y",
+    "statistical_class_code": "307",
+    "statistical_class_name": "Non-Living Unit - Farm Variety",
+    "property_class_code": "589",
+    "property_class_name": "Farm,\u00a0Multiple\u00a0Special\u00a0Assessments,\u00a0Manufactured\u00a0Structure",
+    "total_real_market_value": 923478,
+    "total_real_market_value_impr": 230604,
+    "total_real_market_value_land": 692874,
+    "total_real_market_value_pers": 0,
+    "total_assessed_value": 124569,
+    "total_amount_exempted": 0,
+    "total_taxable_value": 124569,
+    "total_tax_amount_certified": 1496.86,
+    "exemption_count": 0,
+    "reference_exemption_type": null,
+    "owner_count": 4,
+    "improvement_count": 8,
+    "reference_imprvmnt_type": "Manufactured Home",
+    "reference_imprvmnt_year_built": 1977,
+    "total_impr_base_area_sqft": null,
+    "total_impr_finished_area_sqft": null,
+    "total_impr_unfinished_area_sqft": null,
+    "school_district_code": "66",
+    "school_district_area_percent": 100,
+    "elem_school_institution_id": 589,
+    "middle_school_institution_id": 592,
+    "high_school_institution_id": 592,
+    "structure_count": 6,
+    "census_tract_fips_code": "41039000800",
+    "census_block_group_fips_code": "410390008002",
+    "census_block_fips_code": "410390008002032",
+    "census_tract_number": "000800",
+    "census_block_group_number": "2",
+    "census_block_number": "2032",
+    "planning_jurisdiction_code": "LC",
+    "greenway_name": null,
+    "greenway_area_percent": null,
+    "market_area_name": "West-Central Lane",
+    "plan_designation_code": "A",
+    "plan_designation_area_percent": 62.16400879,
+    "urban_growth_boundary_code": null,
+    "urban_growth_area_percent": null,
+    "urban_reserve_code": null,
+    "urban_reserve_area_percent": null,
+    "base_zone_count": 2,
+    "base_zone_code": "E40",
+    "base_zone_area_percent": 62.16401291,
+    "incorporated_city_code": null,
+    "incorporated_area_percent": null,
+    "year_incorporated": null,
+    "neighborhood_association_name": null,
+    "fire_protection_provider_code": "LOF",
+    "fire_protection_area_percent": 71.13399344,
+    "plat_count": 0,
+    "reference_plat_name": null,
+    "legal_area_acres": 115.04,
+    "legal_area_sqft": 5011142.4,
+    "estimated_area_acres": 115.44269749,
+    "estimated_area_sqft": 5028683.90276414,
+    "perimeter_ft": 11800.54410373,
+    "longitude_center": -123.22960268,
+    "latitude_center": 43.82838378,
+    "x_center": 4201070.68352859,
+    "y_center": 799584.45611666,
+    "x_min": 4198927.57316273,
+    "y_min": 798819,
+    "x_max": 4202967.18307087,
+    "y_max": 800348.60301837,
+    "taxlot_alt_key": "0079319B324334DDA1950E2F9903834CDA0CA10604E0EFE8410CC8A26C8131B5",
+    "rlid_link": "https://www.rlid.org/property_search/standard.cfm?do=propsearch_standard.reprocess&as_maplot=2005130001501",
+    "GlobalID": "b0053a2d-b750-456c-8f5b-fe593bfc3b5b",
+    "feature_date_updated": 1791910966854,
+    "Shape__Area": 5028683.902832031,
+    "Shape__Length": 11800.544103729186
+   }
+  }
+ ]
+}

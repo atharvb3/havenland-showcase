@@ -1,0 +1,8 @@
+{"source": "USDA NRCS PLANTS Database (plants.usda.gov), characteristics data", "retrieved_at": "2026-10-28T18:00:00+00:00", "plants": [
+{"symbol": "QUGA", "name": "Gambel oak", "scientific": "Quercus gambelii", "family": "Fagaceae", "habits": ["Shrub", "Tree"], "durations": ["Perennial"], "native_l48": true, "min_temp_f": -43.0, "frost_free_days_min": 120.0, "precip_min_in": 10.0, "precip_max_in": 24.0, "height_ft": 40.0, "drought": "Low", "water_use": "Low", "shade": "High"},
+{"symbol": "ABBA", "name": "balsam fir", "scientific": "Abies balsamea", "habits": ["Tree"], "native_l48": true, "min_temp_f": -43.0, "frost_free_days_min": 80.0, "precip_min_in": 13.0, "precip_max_in": 60.0, "height_ft": 60.0, "drought": "Low", "water_use": "Medium", "shade": "Low"},
+{"symbol": "BOGR2", "name": "blue grama", "scientific": "Bouteloua gracilis", "habits": ["Graminoid"], "native_l48": true, "min_temp_f": -43.0, "frost_free_days_min": 90.0, "precip_min_in": 8.0, "precip_max_in": 20.0, "height_ft": 1.5, "drought": "High", "water_use": "Low", "shade": "Intolerant"},
+{"symbol": "CITR", "name": "orange", "scientific": "Citrus sinensis", "habits": ["Tree"], "native_l48": false, "min_temp_f": 28.0, "frost_free_days_min": 300.0, "precip_min_in": 30.0, "precip_max_in": 60.0, "height_ft": 25.0, "drought": "Low"},
+{"symbol": "NOCO", "name": "no cold data", "scientific": "Nihil coldus", "habits": ["Shrub"], "native_l48": true, "precip_min_in": 10.0},
+{"symbol": "SALIX", "name": "a wetland willow", "scientific": "Salix wetus", "habits": ["Shrub"], "native_l48": true, "min_temp_f": -40.0, "frost_free_days_min": 90.0, "precip_min_in": 30.0, "precip_max_in": 80.0, "drought": "None"}
+]}

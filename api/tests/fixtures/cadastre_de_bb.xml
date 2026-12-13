@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wfs:FeatureCollection timeStamp="2026-10-27T00:46:57.277+01:00" numberReturned="1" numberMatched="1" xmlns="http://repository.gdi-de.org/schemas/adv/produkt/alkis-vereinfacht/2.0" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:wfs="http://www.opengis.net/wfs/2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://repository.gdi-de.org/schemas/adv/produkt/alkis-vereinfacht/2.0 https://isk.geobasis-bb.de/schema/AAA-vereinfacht/2.0/schema/ALKIS-vereinfacht.xsd http://www.opengis.net/wfs/2.0 https://isk.geobasis-bb.de/schema/ogc/wfs/2.0/wfs.xsd http://www.opengis.net/gml/3.2 https://isk.geobasis-bb.de/schema/ogc/gml/3.2.1/gml.xsd">
+<wfs:boundedBy>
+<gml:Envelope srsName="urn:ogc:def:crs:EPSG::4326" srsDimension="2">
+<gml:lowerCorner>52.2979089836047 13.8970094135384</gml:lowerCorner>
+<gml:upperCorner>52.3012755579206 13.9028998507358</gml:upperCorner>
+</gml:Envelope>
+</wfs:boundedBy>
+<wfs:member>
+<Flurstueck gml:id="DEBBAL6700022Tb8FL">
+<gml:identifier codeSpace="urn:adv:oid:">urn:adv:oid:DEBBAL6700022Tb8FL</gml:identifier>
+<idflurst>DEBBAL6700022Tb8</idflurst>
+<flstkennz>12146400200005______</flstkennz>
+<land>Brandenburg</land>
+<landschl>12</landschl>
+<gemarkung>Rieplos</gemarkung>
+<gemaschl>121464</gemaschl>
+<flur>002</flur>
+<flurschl>121464002</flurschl>
+<flstnrzae>5</flstnrzae>
+<kreis>Oder-Spree</kreis>
+<kreisschl>12067</kreisschl>
+<gemeinde>Storkow (Mark)</gemeinde>
+<gmdschl>12067481</gmdschl>
+<oid>DEBBAL6700022Tb8FL</oid>
+<aktualit>2025-03-05Z</aktualit>
+<geometrie>
+<gml:MultiSurface gml:id="flurstueck.id.362243033.geometrie.Geom_0" srsName="urn:ogc:def:crs:EPSG::4326" srsDimension="2">
+<gml:surfaceMember>
+<gml:Polygon gml:id="flurstueck.id.362243033.geometrie.Geom_1">
+<gml:exterior>
+<gml:LinearRing>
+<gml:posList>52.2992702914915 13.8970094135384 52.299061063543 13.89719519871 52.2989135473255 13.897348065995 52.2987542981849 13.8976155962136 52.2979089836047 13.9000864071628 52.2979868144636 13.9028998507358 52.2984669303881 13.9028467327465 52.2993669488702 13.9027471582894 52.3002749338154 13.9026466932986 52.3010034557093 13.902566089397 52.3012755579206 13.8975915075268 52.2992702914915 13.8970094135384</gml:posList>
+</gml:LinearRing>
+</gml:exterior>
+</gml:Polygon>
+</gml:surfaceMember>
+</gml:MultiSurface>
+</geometrie>
+<flaeche>117319.0</flaeche>
+<abwrecht>Kein abweichender Rechtszustand</abwrecht>
+<lagebeztxt>An der L 23</lagebeztxt>
+</Flurstueck>
+</wfs:member>
+</wfs:FeatureCollection>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wfs:FeatureCollection timeStamp="2026-10-27T00:46:57.711+01:00" numberReturned="1" numberMatched="unknown" xmlns="http://repository.gdi-de.org/schemas/adv/produkt/alkis-vereinfacht/2.0" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:wfs="http://www.opengis.net/wfs/2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://repository.gdi-de.org/schemas/adv/produkt/alkis-vereinfacht/2.0 https://www.gds.hessen.de/wfs2/aaa-suite/schema/AAA-vereinfacht/2.0/schema/ALKIS-vereinfacht.xsd http://www.opengis.net/wfs/2.0 https://www.gds.hessen.de/wfs2/aaa-suite/schema/ogc/wfs/2.0/wfs.xsd http://www.opengis.net/gml/3.2 https://www.gds.hessen.de/wfs2/aaa-suite/schema/NAS/6.0.1/schema/gml/3.2.1/gml.xsd http://www.isotc211.org/2005/gco https://www.gds.hessen.de/wfs2/aaa-suite/schema/NAS/6.0.1/schema/iso/19139/20070417/gco/gco.xsd http://www.isotc211.org/2005/gmd https://www.gds.hessen.de/wfs2/aaa-suite/schema/NAS/6.0.1/schema/iso/19139/20070417/gmd/gmd.xsd">
+<wfs:boundedBy>
+<gml:Envelope srsName="urn:ogc:def:crs:EPSG::4326" srsDimension="2">
+<gml:lowerCorner>50.5996086622622 9.19936542337753</gml:lowerCorner>
+<gml:upperCorner>50.600742245005 9.20066527126732</gml:upperCorner>
+</gml:Envelope>
+</wfs:boundedBy>
+<wfs:member>
+<Flurstueck gml:id="DEHE060600000s7jFL">
+<gml:identifier codeSpace="urn:adv:oid:">urn:adv:oid:DEHE060600000s7jFL</gml:identifier>
+<idflurst>DEHE060600000s7j</idflurst>
+<flstkennz>06279500500070______</flstkennz>
+<land>Hessen</land>
+<landschl>06</landschl>
+<gemarkung>Stumpertenrod</gemarkung>
+<gemaschl>062795</gemaschl>
+<flur>5</flur>
+<flurschl>062795005</flurschl>
+<flstnrzae>70</flstnrzae>
+<regbezirk>Gießen</regbezirk>
+<regbezschl>065</regbezschl>
+<kreis>Vogelsberg</kreis>
+<kreisschl>06535</kreisschl>
+<gemeinde>Feldatal</gemeinde>
+<gmdschl>06535003</gmdschl>
+<oid>DEHE060600000s7jFL</oid>
+<aktualit>2017-09-26Z</aktualit>
+<geometrie>
+<gml:MultiSurface gml:id="flurstueck.id.50636260.geometrie.Geom_0" srsName="urn:ogc:def:crs:EPSG::4326" srsDimension="2">
+<gml:surfaceMember>
+<gml:Polygon gml:id="flurstueck.id.50636260.geometrie.Geom_1">
+<gml:exterior>
+<gml:LinearRing>
+<gml:posList>50.6004165138252 9.19936542337753 50.5996086622622 9.19973738649827 50.6000672012707 9.20066527126732 50.600742245005 9.20002647161951 50.6004165138252 9.19936542337753</gml:posList>
+</gml:LinearRing>
+</gml:exterior>
+</gml:Polygon>
+</gml:surfaceMember>
+</gml:MultiSurface>
+</geometrie>
+<flaeche>6203.0000</flaeche>
+<abwrecht>Kein abweichender Rechtszustand</abwrecht>
+<lagebeztxt>Im Dockenborn</lagebeztxt>
+</Flurstueck>
+</wfs:member>
+</wfs:FeatureCollection>

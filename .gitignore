@@ -1,0 +1,53 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# data (big binaries + local state)
+data/splats/*
+!data/splats/.gitkeep
+data/*.sqlite
+data/*.sqlite-*
+cache.sqlite
+
+# node
+node_modules/
+web/dist/
+*.tsbuildinfo
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# os / editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+data/*.tsv
+data/*.jsonl
+data/osm/
+data/*.building*
+web/public/draco/
+data/land/
+data/assets/
+data/loadprofiles/
+data/tiles/
+data/parcels/
+data/soils/
+data/*.json
+data/*.part
+data/photos/
+data/emergency/
+data/protected/
+data/land_sales/
+data/water_rights/
+data/wells/
+data/ordinances/
+data/ncei_afi/
+data/awdb/
+data/ers/
+data/ncrfc/

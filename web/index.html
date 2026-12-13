@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Havenland · Know the land, then build on it</title>
+    <meta
+      name="description"
+      content="See a real piece of land in 3D with its terrain, soil, sun, climate, groundwater, flood and wildfire data, every number sourced. Then design, furnish and walk through what you'd build there."
+    />
+    <meta name="theme-color" content="#1b2a23" />
+    <meta property="og:title" content="Havenland · Know the land, then build on it" />
+    <meta
+      property="og:description"
+      content="Real land in 3D, every number sourced, and buildings you can design and walk through."
+    />
+    <meta property="og:image" content="/landing/hero.jpg" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      // The chosen theme before first paint (light or dark; none follows the system).
+      try {
+        var t = localStorage.getItem("havenland-theme");
+        if (t === "light" || t === "dark") document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

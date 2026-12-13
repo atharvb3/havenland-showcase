@@ -1,0 +1,417 @@
+{
+"pod": {
+"objectIdFieldName": "OBJECTID",
+"globalIdFieldName": "",
+"geometryType": "esriGeometryPoint",
+"spatialReference": {
+"wkid": 4326,
+"latestWkid": 4326
+},
+"fields": [
+{
+"name": "WR_NUMBER",
+"alias": "Water Right Number",
+"type": "esriFieldTypeString",
+"length": 20
+},
+{
+"name": "WR_TYPE",
+"alias": "Water Right Type",
+"type": "esriFieldTypeString",
+"length": 30
+},
+{
+"name": "WR_STATUS",
+"alias": "Water Right Status",
+"type": "esriFieldTypeString",
+"length": 20
+},
+{
+"name": "ENF_PRTY_DT_DATE",
+"alias": "Enforceable Priority Date",
+"type": "esriFieldTypeDate",
+"length": 8
+},
+{
+"name": "ENF_PRTY_DT_CHAR",
+"alias": "Priority Date",
+"type": "esriFieldTypeString",
+"length": 10
+},
+{
+"name": "PURPOSES",
+"alias": "Purposes",
+"type": "esriFieldTypeString",
+"length": 4000
+},
+{
+"name": "SOURCE_TYPE",
+"alias": "Source",
+"type": "esriFieldTypeString",
+"length": 30
+},
+{
+"name": "SOURCE_NAME",
+"alias": "Source Name",
+"type": "esriFieldTypeString",
+"length": 100
+},
+{
+"name": "MEANS_OF_DIV",
+"alias": "Means of Diversion",
+"type": "esriFieldTypeString",
+"length": 100
+},
+{
+"name": "MAX_FLOW_CFS",
+"alias": "Max Flow CFS",
+"type": "esriFieldTypeDouble"
+},
+{
+"name": "MAX_FLOW_GPM",
+"alias": "Max Flow GPM",
+"type": "esriFieldTypeDouble"
+},
+{
+"name": "MAX_VOL",
+"alias": "Maximum Volume",
+"type": "esriFieldTypeDouble"
+},
+{
+"name": "MAX_ACRES",
+"alias": "Maximum Acres",
+"type": "esriFieldTypeDouble"
+},
+{
+"name": "URL_ABSTRACT",
+"alias": "General Abstract",
+"type": "esriFieldTypeString",
+"length": 500
+}
+],
+"features": [
+{
+"attributes": {
+"WR_NUMBER": "41H 30177411",
+"WR_TYPE": "GROUND WATER CERTIFICATE",
+"WR_STATUS": "NOI PENDING",
+"ENF_PRTY_DT_DATE": null,
+"ENF_PRTY_DT_CHAR": null,
+"PURPOSES": null,
+"SOURCE_TYPE": "GROUNDWATER",
+"SOURCE_NAME": "GROUNDWATER",
+"MEANS_OF_DIV": "WELL",
+"MAX_FLOW_CFS": null,
+"MAX_FLOW_GPM": null,
+"MAX_VOL": null,
+"MAX_ACRES": null,
+"URL_ABSTRACT": null
+},
+"geometry": {
+"x": -111.15455301524035,
+"y": 45.73649849842285
+}
+},
+{
+"attributes": {
+"WR_NUMBER": "41H 30165547",
+"WR_TYPE": "GROUND WATER CERTIFICATE",
+"WR_STATUS": "ACTIVE",
+"ENF_PRTY_DT_DATE": 1742225400000,
+"ENF_PRTY_DT_CHAR": "2025/03/17",
+"PURPOSES": "DOMESTIC",
+"SOURCE_TYPE": "GROUNDWATER",
+"SOURCE_NAME": "GROUNDWATER",
+"MEANS_OF_DIV": "WELL",
+"MAX_FLOW_CFS": 0.07798,
+"MAX_FLOW_GPM": 35.0,
+"MAX_VOL": 1.0,
+"MAX_ACRES": null,
+"URL_ABSTRACT": "https://wrqsproxy.dnrc.mt.gov/Report?/WRQS/WRD2090AR&P_WRGT_ID_SEQ=500992&P_VERS_ID_SEQ=1&rs:Command=Render&rs:Format=PDF"
+},
+"geometry": {
+"x": -111.14061357444955,
+"y": 45.75749138845045
+}
+},
+{
+"attributes": {
+"WR_NUMBER": "41H 25571 00",
+"WR_TYPE": "GROUND WATER CERTIFICATE",
+"WR_STATUS": "ACTIVE",
+"ENF_PRTY_DT_DATE": 313242060000,
+"ENF_PRTY_DT_CHAR": "1979/12/05",
+"PURPOSES": "STOCK",
+"SOURCE_TYPE": "GROUNDWATER",
+"SOURCE_NAME": "GROUNDWATER",
+"MEANS_OF_DIV": "WELL",
+"MAX_FLOW_CFS": 0.06684,
+"MAX_FLOW_GPM": 30.0,
+"MAX_VOL": 3.0,
+"MAX_ACRES": null,
+"URL_ABSTRACT": "https://wrqsproxy.dnrc.mt.gov/Report?/WRQS/WRD2090AR&P_WRGT_ID_SEQ=323135&P_VERS_ID_SEQ=1&rs:Command=Render&rs:Format=PDF"
+},
+"geometry": {
+"x": -111.16583234677421,
+"y": 45.75192921408704
+}
+},
+{
+"attributes": {
+"WR_NUMBER": "41H 30065585",
+"WR_TYPE": "GROUND WATER CERTIFICATE",
+"WR_STATUS": "ACTIVE",
+"ENF_PRTY_DT_DATE": 1360929480000,
+"ENF_PRTY_DT_CHAR": "2013/02/15",
+"PURPOSES": "LAWN AND GARDEN; DOMESTIC; STOCK",
+"SOURCE_TYPE": "GROUNDWATER",
+"SOURCE_NAME": "GROUNDWATER",
+"MEANS_OF_DIV": "WELL",
+"MAX_FLOW_CFS": 0.07798,
+"MAX_FLOW_GPM": 35.0,
+"MAX_VOL": 2.76,
+"MAX_ACRES": 0.5,
+"URL_ABSTRACT": "https://wrqsproxy.dnrc.mt.gov/Report?/WRQS/WRD2090AR&P_WRGT_ID_SEQ=402979&P_VERS_ID_SEQ=1&rs:Command=Render&rs:Format=PDF"
+},
+"geometry": {
+"x": -111.16583234677421,
+"y": 45.75192921408704
+}
+},
+{
+"attributes": {
+"WR_NUMBER": "41H 68250 00",
+"WR_TYPE": "GROUND WATER CERTIFICATE",
+"WR_STATUS": "CANCELLED",
+"ENF_PRTY_DT_DATE": 581958360000,
+"ENF_PRTY_DT_CHAR": "1988/06/10",
+"PURPOSES": "DOMESTIC",
+"SOURCE_TYPE": "GROUNDWATER",
+"SOURCE_NAME": "GROUNDWATER",
+"MEANS_OF_DIV": "WELL",
+"MAX_FLOW_CFS": 0.04456,
+"MAX_FLOW_GPM": 20.0,
+"MAX_VOL": 1.5,
+"MAX_ACRES": null,
+"URL_ABSTRACT": "https://wrqsproxy.dnrc.mt.gov/Report?/WRQS/WRD2090AR&P_WRGT_ID_SEQ=126705&P_VERS_ID_SEQ=1&rs:Command=Render&rs:Format=PDF"
+},
+"geometry": {
+"x": -111.16582294419804,
+"y": 45.75011137893301
+}
+},
+{
+"attributes": {
+"WR_NUMBER": "41H 67084 00",
+"WR_TYPE": "GROUND WATER CERTIFICATE",
+"WR_STATUS": "ACTIVE",
+"ENF_PRTY_DT_DATE": 573129600000,
+"ENF_PRTY_DT_CHAR": "1988/02/29",
+"PURPOSES": "DOMESTIC",
+"SOURCE_TYPE": "GROUNDWATER",
+"SOURCE_NAME": "GROUNDWATER",
+"MEANS_OF_DIV": "WELL",
+"MAX_FLOW_CFS": 0.026736,
+"MAX_FLOW_GPM": 12.0,
+"MAX_VOL": 1.5,
+"MAX_ACRES": null,
+"URL_ABSTRACT": "https://wrqsproxy.dnrc.mt.gov/Report?/WRQS/WRD2090AR&P_WRGT_ID_SEQ=124703&P_VERS_ID_SEQ=1&rs:Command=Render&rs:Format=PDF"
+},
+"geometry": {
+"x": -111.16582294419804,
+"y": 45.75011137893301
+}
+},
+{
+"attributes": {
+"WR_NUMBER": "41H 63872 00",
+"WR_TYPE": "GROUND WATER CERTIFICATE",
+"WR_STATUS": "ACTIVE",
+"ENF_PRTY_DT_DATE": 555255900000,
+"ENF_PRTY_DT_CHAR": "1987/08/06",
+"PURPOSES": "DOMESTIC",
+"SOURCE_TYPE": "GROUNDWATER",
+"SOURCE_NAME": "GROUNDWATER",
+"MEANS_OF_DIV": "WELL",
+"MAX_FLOW_CFS": 0.04456,
+"MAX_FLOW_GPM": 20.0,
+"MAX_VOL": 1.5,
+"MAX_ACRES": null,
+"URL_ABSTRACT": "https://wrqsproxy.dnrc.mt.gov/Report?/WRQS/WRD2090AR&P_WRGT_ID_SEQ=119161&P_VERS_ID_SEQ=1&rs:Command=Render&rs:Format=PDF"
+},
+"geometry": {
+"x": -111.16582294419804,
+"y": 45.75011137893301
+}
+},
+{
+"attributes": {
+"WR_NUMBER": "41H 58341 00",
+"WR_TYPE": "GROUND WATER CERTIFICATE",
+"WR_STATUS": "ACTIVE",
+"ENF_PRTY_DT_DATE": 475155540000,
+"ENF_PRTY_DT_CHAR": "1985/01/21",
+"PURPOSES": "DOMESTIC",
+"SOURCE_TYPE": "GROUNDWATER",
+"SOURCE_NAME": "GROUNDWATER",
+"MEANS_OF_DIV": "WELL",
+"MAX_FLOW_CFS": 0.028964,
+"MAX_FLOW_GPM": 13.0,
+"MAX_VOL": 1.5,
+"MAX_ACRES": null,
+"URL_ABSTRACT": "https://wrqsproxy.dnrc.mt.gov/Report?/WRQS/WRD2090AR&P_WRGT_ID_SEQ=109842&P_VERS_ID_SEQ=1&rs:Command=Render&rs:Format=PDF"
+},
+"geometry": {
+"x": -111.16582294419804,
+"y": 45.75011137893301
+}
+}
+],
+"exceededTransferLimit": true
+},
+"pou": {
+"objectIdFieldName": "OBJECTID",
+"globalIdFieldName": "",
+"geometryType": "esriGeometryPolygon",
+"spatialReference": {
+"wkid": 4326,
+"latestWkid": 4326
+},
+"fields": [
+{
+"name": "WR_NUMBER",
+"alias": "WR_NUMBER",
+"type": "esriFieldTypeString",
+"length": 20
+},
+{
+"name": "WR_TYPE",
+"alias": "WR_TYPE",
+"type": "esriFieldTypeString",
+"length": 30
+},
+{
+"name": "WR_STATUS",
+"alias": "WR_STATUS",
+"type": "esriFieldTypeString",
+"length": 20
+},
+{
+"name": "ENF_PRTY_DT_DATE",
+"alias": "ENF_PRTY_DT_DATE",
+"type": "esriFieldTypeDate",
+"length": 8
+},
+{
+"name": "ENF_PRTY_DT_CHAR",
+"alias": "ENF_PRTY_DT_CHAR",
+"type": "esriFieldTypeString",
+"length": 10
+},
+{
+"name": "PURPOSE",
+"alias": "PURPOSE",
+"type": "esriFieldTypeString",
+"length": 50
+},
+{
+"name": "IRR_TYPE",
+"alias": "IRR_TYPE",
+"type": "esriFieldTypeString",
+"length": 50
+},
+{
+"name": "ACREAGE",
+"alias": "ACREAGE",
+"type": "esriFieldTypeDouble"
+},
+{
+"name": "MAX_FLOW_CFS",
+"alias": "MAX_FLOW_CFS",
+"type": "esriFieldTypeDouble"
+},
+{
+"name": "MAX_VOL",
+"alias": "MAX_VOL",
+"type": "esriFieldTypeDouble"
+},
+{
+"name": "MAX_ACRES",
+"alias": "MAX_ACRES",
+"type": "esriFieldTypeDouble"
+},
+{
+"name": "URL_ABSTRACT",
+"alias": "URL_ABSTRACT",
+"type": "esriFieldTypeString",
+"length": 500
+}
+],
+"features": [
+{
+"attributes": {
+"WR_NUMBER": "41H 15823 00",
+"WR_TYPE": "STATEMENT OF CLAIM",
+"WR_STATUS": "ACTIVE",
+"ENF_PRTY_DT_DATE": -3268857600000,
+"ENF_PRTY_DT_CHAR": "1866/06/01",
+"PURPOSE": "STOCK",
+"IRR_TYPE": null,
+"ACREAGE": null,
+"MAX_FLOW_CFS": null,
+"MAX_VOL": null,
+"MAX_ACRES": null,
+"URL_ABSTRACT": "https://wrqsproxy.dnrc.mt.gov/Report?/WRQS/WRD2090AR&P_WRGT_ID_SEQ=36928&P_VERS_ID_SEQ=3&rs:Command=Render&rs:Format=PDF"
+}
+},
+{
+"attributes": {
+"WR_NUMBER": "41H 15824 00",
+"WR_TYPE": "STATEMENT OF CLAIM",
+"WR_STATUS": "ACTIVE",
+"ENF_PRTY_DT_DATE": -2700864000000,
+"ENF_PRTY_DT_CHAR": "1884/05/31",
+"PURPOSE": "IRRIGATION",
+"IRR_TYPE": "SPRINKLER/FLOOD",
+"ACREAGE": null,
+"MAX_FLOW_CFS": 14.48,
+"MAX_VOL": null,
+"MAX_ACRES": 3187.8,
+"URL_ABSTRACT": "https://wrqsproxy.dnrc.mt.gov/Report?/WRQS/WRD2090AR&P_WRGT_ID_SEQ=293529&P_VERS_ID_SEQ=3&rs:Command=Render&rs:Format=PDF"
+}
+},
+{
+"attributes": {
+"WR_NUMBER": "41H 15825 00",
+"WR_TYPE": "STATEMENT OF CLAIM",
+"WR_STATUS": "ACTIVE",
+"ENF_PRTY_DT_DATE": -3268857600000,
+"ENF_PRTY_DT_CHAR": "1866/06/01",
+"PURPOSE": "IRRIGATION",
+"IRR_TYPE": "SPRINKLER/FLOOD",
+"ACREAGE": null,
+"MAX_FLOW_CFS": 59.03,
+"MAX_VOL": null,
+"MAX_ACRES": 3187.8,
+"URL_ABSTRACT": "https://wrqsproxy.dnrc.mt.gov/Report?/WRQS/WRD2090AR&P_WRGT_ID_SEQ=36930&P_VERS_ID_SEQ=3&rs:Command=Render&rs:Format=PDF"
+}
+},
+{
+"attributes": {
+"WR_NUMBER": "41H 15819 00",
+"WR_TYPE": "STATEMENT OF CLAIM",
+"WR_STATUS": "ACTIVE",
+"ENF_PRTY_DT_DATE": -2509833600000,
+"ENF_PRTY_DT_CHAR": "1890/06/20",
+"PURPOSE": "IRRIGATION",
+"IRR_TYPE": "SPRINKLER/FLOOD",
+"ACREAGE": 422.0,
+"MAX_FLOW_CFS": 69.1,
+"MAX_VOL": null,
+"MAX_ACRES": 4559.3,
+"URL_ABSTRACT": "https://wrqsproxy.dnrc.mt.gov/Report?/WRQS/WRD2090AR&P_WRGT_ID_SEQ=36921&P_VERS_ID_SEQ=4&rs:Command=Render&rs:Format=PDF"
+}
+}
+]
+}
+}

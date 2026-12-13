@@ -1,0 +1,77 @@
+{
+ "displayFieldName": "St_Name",
+ "fieldAliases": {
+  "Add_Number": "Address Number",
+  "St_PreDir": "Street Name Pre Directional",
+  "St_Name": "Street Name",
+  "St_PosTyp": "Street Name Post Type",
+  "Post_Comm": "Postal Community Name",
+  "County": "County",
+  "ParcelID": "Parcel Identifier"
+ },
+ "geometryType": "esriGeometryPoint",
+ "spatialReference": {
+  "wkid": 4326,
+  "latestWkid": 4326
+ },
+ "fields": [
+  {
+   "name": "Add_Number",
+   "type": "esriFieldTypeInteger",
+   "alias": "Address Number"
+  },
+  {
+   "name": "St_PreDir",
+   "type": "esriFieldTypeString",
+   "alias": "Street Name Pre Directional",
+   "length": 10
+  },
+  {
+   "name": "St_Name",
+   "type": "esriFieldTypeString",
+   "alias": "Street Name",
+   "length": 254
+  },
+  {
+   "name": "St_PosTyp",
+   "type": "esriFieldTypeString",
+   "alias": "Street Name Post Type",
+   "length": 50
+  },
+  {
+   "name": "Post_Comm",
+   "type": "esriFieldTypeString",
+   "alias": "Postal Community Name",
+   "length": 40
+  },
+  {
+   "name": "County",
+   "type": "esriFieldTypeString",
+   "alias": "County",
+   "length": 100
+  },
+  {
+   "name": "ParcelID",
+   "type": "esriFieldTypeString",
+   "alias": "Parcel Identifier",
+   "length": 17
+  }
+ ],
+ "features": [
+  {
+   "attributes": {
+    "Add_Number": 12598,
+    "St_PreDir": null,
+    "St_Name": "Old Coach",
+    "St_PosTyp": "Road",
+    "Post_Comm": "Three Forks",
+    "County": "Gallatin County",
+    "ParcelID": "06120906101010000"
+   },
+   "geometry": {
+    "x": -111.3975547044203,
+    "y": 46.04569453591543
+   }
+  }
+ ]
+}

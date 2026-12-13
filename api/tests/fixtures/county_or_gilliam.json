@@ -1,0 +1,167 @@
+{
+ "type": "FeatureCollection",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "EPSG:4326"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": 1844,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -120.27608466818,
+       45.4172108068003
+      ],
+      [
+       -120.270905568597,
+       45.4171931806171
+      ],
+      [
+       -120.260762264176,
+       45.4170866978766
+      ],
+      [
+       -120.26088598676,
+       45.4026201231925
+      ],
+      [
+       -120.260609877063,
+       45.3881298811294
+      ],
+      [
+       -120.270433206502,
+       45.3881239251698
+      ],
+      [
+       -120.275665811175,
+       45.3881038542861
+      ],
+      [
+       -120.275849253974,
+       45.3953822677897
+      ],
+      [
+       -120.291274834215,
+       45.395458891077
+      ],
+      [
+       -120.296421239936,
+       45.3954777532315
+      ],
+      [
+       -120.301505784421,
+       45.3954961614635
+      ],
+      [
+       -120.301642733917,
+       45.4027858781292
+      ],
+      [
+       -120.296541035216,
+       45.4028397365503
+      ],
+      [
+       -120.296563965582,
+       45.4062619047975
+      ],
+      [
+       -120.291383876824,
+       45.4062623027956
+      ],
+      [
+       -120.286321324251,
+       45.4062408842872
+      ],
+      [
+       -120.286338915227,
+       45.4098875534177
+      ],
+      [
+       -120.281268442738,
+       45.4099097875089
+      ],
+      [
+       -120.281263767056,
+       45.4172281991539
+      ],
+      [
+       -120.27608466818,
+       45.4172108068003
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 1844,
+    "MapNumber": "02S20E",
+    "MapTaxlot": "02S20E0000-01400",
+    "MapAcres": 1667.01,
+    "MapClass": null,
+    "MapRelCode": null,
+    "Taxlot": "1400",
+    "TaxlotAcre": 1680,
+    "ACCNUM": 2013,
+    "ACCOUNT_STATUS": "A",
+    "TAX_STATUS": "A",
+    "UNIT_ID": 2013,
+    "MA": 4,
+    "SA": 0,
+    "NH": 63,
+    "PROPERTY_CLASS": 550,
+    "RMV_PROPERTY_CLASS": 500,
+    "DATE_INSPECTED": null,
+    "DOCUMENT_SOURCE": "TAX OFFICE",
+    "INST_ID_2": 26,
+    "SUBTYPE": "N",
+    "COMMENTS": null,
+    "HOUSE_NUMBER": null,
+    "STREET_NAME": "UNDETERMINED SITUS ADDRESS",
+    "STREET_TYPE": null,
+    "DIRECTION": null,
+    "UNIT_NUMBER": null,
+    "CITY": "UNDETERMINED CITY",
+    "STATE": "OR",
+    "ZIP": null,
+    "PRE_DIRECTION": null,
+    "MS_ACCOUNT_ID": null,
+    "SITUS": "UNDETERMINED SITUS ADDRESS",
+    "SA_ID": 200250,
+    "PRIMARY_SITUS": 0,
+    "Document_Reference": "TAX OFFICE 2025-26",
+    "ACCOUNT_ID": null,
+    "IMPR_ID": null,
+    "CODE_AREA": null,
+    "STAT_CLASS": null,
+    "STAT_CLASS_TYPE": null,
+    "STAT_CLASS_DESC": null,
+    "EFFECTIVE_YEAR_BUILT": null,
+    "YEAR_BUILT": null,
+    "TOTAL_SQFT": null,
+    "RMV": null,
+    "SAV": null,
+    "MSAV": null,
+    "APPRAISAL_YEAR": null,
+    "EXEMPT_PERCENT": null,
+    "IMPR_DESCRIPTION": null,
+    "EXEMPT_TITLE_NUMBER": null,
+    "X_NUMBER": null,
+    "COUNTY_STICKER": null,
+    "TITLE_NUMBER": null,
+    "MS_PARK_ID": null,
+    "PARK_NAME": null,
+    "PLUS_MINUS": null,
+    "PHYSICAL_PERCENT": null,
+    "FUNCTIONAL_PERCENT": null,
+    "COMPLETE_PERCENT": null,
+    "Shape__Area": 72725210.27294922,
+    "Shape__Length": 42114.14541580811
+   }
+  }
+ ]
+}

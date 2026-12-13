@@ -1,0 +1,243 @@
+{
+ "count": 14,
+ "results": [
+  {
+   "boundingPoints": [
+    {
+     "coordinates": [
+      -111.6981,
+      34.3494
+     ],
+     "type": "point"
+    }
+   ],
+   "stations": [
+    {
+     "id": "USC00021614",
+     "name": "CHILDS, AZ US"
+    }
+   ]
+  },
+  {
+   "boundingPoints": [
+    {
+     "coordinates": [
+      -112.165,
+      34.305
+     ],
+     "type": "point"
+    }
+   ],
+   "stations": [
+    {
+     "id": "USC00022109",
+     "name": "CORDES, AZ US"
+    }
+   ]
+  },
+  {
+   "boundingPoints": [
+    {
+     "coordinates": [
+      -112.0264,
+      34.7706
+     ],
+     "type": "point"
+    }
+   ],
+   "stations": [
+    {
+     "id": "USC00028904",
+     "name": "TUZIGOOT, AZ US"
+    }
+   ]
+  },
+  {
+   "boundingPoints": [
+    {
+     "coordinates": [
+      -111.6664,
+      35.1442
+     ],
+     "type": "point"
+    }
+   ],
+   "stations": [
+    {
+     "id": "USW00003103",
+     "name": "FLAGSTAFF PULLIAM AP, AZ US"
+    }
+   ]
+  },
+  {
+   "boundingPoints": [
+    {
+     "coordinates": [
+      -111.8381,
+      34.6106
+     ],
+     "type": "point"
+    }
+   ],
+   "stations": [
+    {
+     "id": "USC00025635",
+     "name": "MONTEZUMA CASTLE NM, AZ US"
+    }
+   ]
+  },
+  {
+   "boundingPoints": [
+    {
+     "coordinates": [
+      -112.1114,
+      34.7522
+     ],
+     "type": "point"
+    }
+   ],
+   "stations": [
+    {
+     "id": "USC00024453",
+     "name": "JEROME, AZ US"
+    }
+   ]
+  },
+  {
+   "boundingPoints": [
+    {
+     "coordinates": [
+      -112.4322,
+      34.5706
+     ],
+     "type": "point"
+    }
+   ],
+   "stations": [
+    {
+     "id": "USC00026796",
+     "name": "PRESCOTT, AZ US"
+    }
+   ]
+  },
+  {
+   "boundingPoints": [
+    {
+     "coordinates": [
+      -112.8097,
+      34.9281
+     ],
+     "type": "point"
+    }
+   ],
+   "stations": [
+    {
+     "id": "USC00029158",
+     "name": "WALNUT CREEK, AZ US"
+    }
+   ]
+  },
+  {
+   "boundingPoints": [
+    {
+     "coordinates": [
+      -111.7311,
+      35.1611
+     ],
+     "type": "point"
+    }
+   ],
+   "stations": [
+    {
+     "id": "USC00023009",
+     "name": "FLAGSTAFF 4 SW, AZ US"
+    }
+   ]
+  },
+  {
+   "boundingPoints": [
+    {
+     "coordinates": [
+      -111.6392,
+      34.9364
+     ],
+     "type": "point"
+    }
+   ],
+   "stations": [
+    {
+     "id": "USC00025780",
+     "name": "MUND'S PARK, AZ US"
+    }
+   ]
+  },
+  {
+   "boundingPoints": [
+    {
+     "coordinates": [
+      -111.7644,
+      34.8956
+     ],
+     "type": "point"
+    }
+   ],
+   "stations": [
+    {
+     "id": "USC00027708",
+     "name": "SEDONA, AZ US"
+    }
+   ]
+  },
+  {
+   "boundingPoints": [
+    {
+     "coordinates": [
+      -112.4208,
+      34.6517
+     ],
+     "type": "point"
+    }
+   ],
+   "stations": [
+    {
+     "id": "USW00023184",
+     "name": "PRESCOTT LOVE FLD, AZ US"
+    }
+   ]
+  },
+  {
+   "boundingPoints": [
+    {
+     "coordinates": [
+      -112.4567,
+      34.7569
+     ],
+     "type": "point"
+    }
+   ],
+   "stations": [
+    {
+     "id": "USC00021654",
+     "name": "CHINO VALLEY, AZ US"
+    }
+   ]
+  },
+  {
+   "boundingPoints": [
+    {
+     "coordinates": [
+      -111.7553,
+      34.96
+     ],
+     "type": "point"
+    }
+   ],
+   "stations": [
+    {
+     "id": "USC00026037",
+     "name": "OAK CREEK CANYON, AZ US"
+    }
+   ]
+  }
+ ]
+}

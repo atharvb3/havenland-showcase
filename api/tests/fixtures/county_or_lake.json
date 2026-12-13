@@ -1,0 +1,101 @@
+{
+ "type": "FeatureCollection",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "EPSG:4326"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": 11633,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -120.649893591751,
+       43.2413714201916
+      ],
+      [
+       -120.649905736434,
+       43.2395503107149
+      ],
+      [
+       -120.651146580816,
+       43.2395497451464
+      ],
+      [
+       -120.651142441933,
+       43.2413442836501
+      ],
+      [
+       -120.651142383783,
+       43.2413691123205
+      ],
+      [
+       -120.649893591751,
+       43.2413714201916
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 11633,
+    "County": 19,
+    "Town": 27,
+    "TownPart": 0,
+    "TownDir": "S",
+    "Range": 17,
+    "RangePart": 0,
+    "RangeDir": "E",
+    "SecNumber": 12,
+    "Qtr": "0",
+    "QtrQtr": "0",
+    "Anomaly": "--",
+    "MapSufType": "0",
+    "MapNumber": "27S17E12",
+    "ORMapNum": "1927.00S17.00E1200--0000",
+    "Taxlot": "2802",
+    "MapTaxlot": "27S17E120002802",
+    "ORTaxlot": "1927.00S17.00E1200--000002802",
+    "TaxlotAcre": 5,
+    "MapAcres": 5.05129485073,
+    "ReliaCode": 0,
+    "AutoDate": 1399593600000,
+    "AutoMethod": " ",
+    "AutoWho": "LCATDWC",
+    "TaxlotFeet": 0,
+    "MapClass": " ",
+    "MapRelCode": " ",
+    "MapSufNum": 0,
+    "CreatedBy": " ",
+    "CreatedDat": null,
+    "LastEdited": "taylmatt",
+    "LastEdit_1": 1331596800000,
+    "MTLBak": "27S17E120002802",
+    "REFLink": " ",
+    "SpecialInt": " ",
+    "COUNTY_1": 19,
+    "MapTaxLot_": "27S17E120002802",
+    "SIMapTax": " ",
+    "PrimAccNum": 5291,
+    "siteAddNam": "  UNDETERMINED SITUS ADDRESS",
+    "SiteAddCty": "UNDETERMINED CITY",
+    "SiteAddZip": " ",
+    "InstYear": 0,
+    "InstMonth": 0,
+    "InstID": 0,
+    "InstType": " ",
+    "Dwelling": "N",
+    "PrpClass": 400,
+    "PrpClsDsc": "VACANT TRACT",
+    "OBJECTID_1": 5044,
+    "Shape_Leng": 1990.16110175,
+    "Shape__Area": 220034.27954101562,
+    "Shape__Length": 1990.1608387269716
+   }
+  }
+ ]
+}

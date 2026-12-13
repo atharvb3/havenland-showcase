@@ -1,0 +1,2 @@
+# Offline pipeline tools (not needed to run the app).
+osmium>=4.0  # pyosmium, BSD-2-Clause; builds data/osm_index.sqlite

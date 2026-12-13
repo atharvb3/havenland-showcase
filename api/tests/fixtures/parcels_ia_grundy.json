@@ -1,0 +1,91 @@
+{
+ "type": "FeatureCollection",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "EPSG:4326"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": 9778,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -92.5975344907473,
+       42.3302493261281
+      ],
+      [
+       -92.5974479333293,
+       42.3302475330346
+      ],
+      [
+       -92.597490629546,
+       42.3293166445757
+      ],
+      [
+       -92.5974906635426,
+       42.329315884058
+      ],
+      [
+       -92.6014660550299,
+       42.3293348703675
+      ],
+      [
+       -92.6014646722638,
+       42.3297420153585
+      ],
+      [
+       -92.6005691281942,
+       42.3302622496516
+      ],
+      [
+       -92.5976546984753,
+       42.3302499136225
+      ],
+      [
+       -92.5975444219853,
+       42.3302494399087
+      ],
+      [
+       -92.5975421071378,
+       42.3302494179711
+      ],
+      [
+       -92.5975344907473,
+       42.3302493261281
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ParcelType": 0,
+    "OBJECTID": 9778,
+    "PARCELID": "871521451022",
+    "DIST1": "RBRB",
+    "ALTERNATEI": "",
+    "ADDRESS": "",
+    "CLASS": "C",
+    "CMSGROSSAC": 7.88,
+    "CMSNETAC": 7.88,
+    "CMSEXEMPT": 0,
+    "CMSSECTION": "",
+    "LEGALDESC": "21-87-15 PORTION OF PARCEL 701-A IN NW SE (BK 73-F, PG 28) ",
+    "ROW": null,
+    "TifDist": "",
+    "ParcelSurveyNumbers": "PARCEL 701-A",
+    "SchoolDist": "RB",
+    "NETACRES": null,
+    "created_user": "agolgrundy3",
+    "created_date": 1790273632422,
+    "last_edited_user": "agolgrundy3",
+    "last_edited_date": 1790273632422,
+    "Shape__Area": 343934.064453125,
+    "Shape__Length": 2714.594842945787
+   }
+  }
+ ]
+}

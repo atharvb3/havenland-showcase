@@ -1,0 +1,323 @@
+{
+ "elements": [
+  {
+   "type": "node",
+   "id": 366093180,
+   "lat": 45.8919188,
+   "lon": -111.5512926,
+   "tags": {
+    "amenity": "fire_station",
+    "name": "Three Forks Volunteer Fire Department (Station 14)"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8307978071,
+   "lat": 46.0102586,
+   "lon": -112.5407819,
+   "tags": {
+    "amenity": "hospital",
+    "name": "St. James Hospital"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8519386603,
+   "lat": 45.6732117,
+   "lon": -111.1841446,
+   "tags": {
+    "amenity": "fire_station",
+    "name": "Gallatin Gateway Fire Department"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9297895663,
+   "lat": 45.6529488,
+   "lon": -110.952013,
+   "tags": {
+    "amenity": "fire_station",
+    "name": "Fort Ellis Fire Station"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10263340243,
+   "lat": 45.6908172,
+   "lon": -111.0320827,
+   "tags": {
+    "amenity": "fire_station",
+    "name": "Bozeman Fire Department Station 1"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10652727458,
+   "lat": 45.675672,
+   "lon": -111.1911068,
+   "tags": {
+    "amenity": "fire_station",
+    "name": "Central Valley Fire District Station 3"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12740805042,
+   "lat": 45.6607088,
+   "lon": -111.0454563,
+   "tags": {
+    "amenity": "fire_station",
+    "name": "Bozeman Fire Department"
+   }
+  },
+  {
+   "type": "way",
+   "id": 264880358,
+   "center": {
+    "lat": 45.8551427,
+    "lon": -111.331091
+   },
+   "tags": {
+    "amenity": "fire_station",
+    "name": "Manhattan Volunteer Fire Deoartment"
+   }
+  },
+  {
+   "type": "way",
+   "id": 403470620,
+   "center": {
+    "lat": 45.6695958,
+    "lon": -111.0209494
+   },
+   "tags": {
+    "amenity": "hospital",
+    "emergency": "yes",
+    "name": "Bozeman Deaconess Hospital"
+   }
+  },
+  {
+   "type": "way",
+   "id": 432806690,
+   "center": {
+    "lat": 45.6746757,
+    "lon": -111.062191
+   },
+   "tags": {
+    "amenity": "fire_station",
+    "name": "Bozeman Fire Department Station 2"
+   }
+  },
+  {
+   "type": "way",
+   "id": 452961757,
+   "center": {
+    "lat": 46.0086463,
+    "lon": -112.544925
+   },
+   "tags": {
+    "amenity": "hospital",
+    "emergency": "yes",
+    "name": "Saint James Hospital"
+   }
+  },
+  {
+   "type": "way",
+   "id": 468561069,
+   "center": {
+    "lat": 45.2604248,
+    "lon": -111.3005267
+   },
+   "tags": {
+    "amenity": "hospital",
+    "emergency": "yes",
+    "name": "Big Sky Medical Center"
+   }
+  },
+  {
+   "type": "way",
+   "id": 484291192,
+   "center": {
+    "lat": 45.6954768,
+    "lon": -111.0839157
+   },
+   "tags": {
+    "amenity": "fire_station",
+    "name": "Bozeman Fire Department"
+   }
+  },
+  {
+   "type": "way",
+   "id": 499350654,
+   "center": {
+    "lat": 46.5817842,
+    "lon": -111.9894329
+   },
+   "tags": {
+    "amenity": "hospital",
+    "emergency": "no",
+    "healthcare:speciality": "psychiatry",
+    "name": "Shodair Children's Hospital"
+   }
+  },
+  {
+   "type": "way",
+   "id": 499350658,
+   "center": {
+    "lat": 46.5828294,
+    "lon": -111.9966817
+   },
+   "tags": {
+    "amenity": "hospital",
+    "emergency": "yes",
+    "name": "Saint Peter's Health"
+   }
+  },
+  {
+   "type": "way",
+   "id": 499739264,
+   "center": {
+    "lat": 45.6751396,
+    "lon": -110.5261414
+   },
+   "tags": {
+    "amenity": "hospital",
+    "emergency": "yes",
+    "name": "Livingston HealthCare"
+   }
+  },
+  {
+   "type": "way",
+   "id": 500288379,
+   "center": {
+    "lat": 45.8280909,
+    "lon": -109.9519404
+   },
+   "tags": {
+    "amenity": "hospital",
+    "emergency": "yes",
+    "name": "Pioneer Medical Center"
+   }
+  },
+  {
+   "type": "way",
+   "id": 500497812,
+   "center": {
+    "lat": 45.3516773,
+    "lon": -111.7320146
+   },
+   "tags": {
+    "amenity": "hospital",
+    "emergency": "yes",
+    "name": "Madison Valley Medical Center"
+   }
+  },
+  {
+   "type": "way",
+   "id": 500530425,
+   "center": {
+    "lat": 45.4528456,
+    "lon": -112.1921346
+   },
+   "tags": {
+    "amenity": "hospital",
+    "emergency": "yes",
+    "name": "Ruby Valley Hospital"
+   }
+  },
+  {
+   "type": "way",
+   "id": 500713646,
+   "center": {
+    "lat": 46.5474429,
+    "lon": -110.9044284
+   },
+   "tags": {
+    "amenity": "hospital",
+    "emergency": "yes",
+    "name": "Mountainview Medical Center"
+   }
+  },
+  {
+   "type": "way",
+   "id": 777735596,
+   "center": {
+    "lat": 45.5957465,
+    "lon": -111.1038583
+   },
+   "tags": {
+    "amenity": "fire_station"
+   }
+  },
+  {
+   "type": "way",
+   "id": 919021813,
+   "center": {
+    "lat": 45.7713909,
+    "lon": -111.1591128
+   },
+   "tags": {
+    "amenity": "fire_station",
+    "name": "Central Valley Fire District Station 1"
+   }
+  },
+  {
+   "type": "way",
+   "id": 923004261,
+   "center": {
+    "lat": 45.7514221,
+    "lon": -111.1780501
+   },
+   "tags": {
+    "amenity": "fire_station",
+    "name": "Central Valley Fire District Station 6"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1127611338,
+   "center": {
+    "lat": 45.7521364,
+    "lon": -111.1788298
+   },
+   "tags": {
+    "amenity": "fire_station",
+    "name": "Central Valley Fire District Training Facility"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1279178747,
+   "center": {
+    "lat": 45.7651185,
+    "lon": -111.1815433
+   },
+   "tags": {
+    "amenity": "hospital"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1420776043,
+   "center": {
+    "lat": 45.629827,
+    "lon": -111.0532007
+   },
+   "tags": {
+    "amenity": "fire_station",
+    "name": "Sourdough Fire Station"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1452155108,
+   "center": {
+    "lat": 45.5913545,
+    "lon": -111.2008843
+   },
+   "tags": {
+    "amenity": "fire_station",
+    "name": "Gallatin Gateway Fire Department"
+   }
+  }
+ ]
+}

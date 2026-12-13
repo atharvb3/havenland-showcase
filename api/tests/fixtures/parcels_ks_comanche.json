@@ -1,0 +1,73 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "id": 704405,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -99.24071412411784,
+       37.22321424845292
+      ],
+      [
+       -99.24061677738004,
+       37.23760711782791
+      ],
+      [
+       -99.24646632683431,
+       37.2375438454831
+      ],
+      [
+       -99.25547020907149,
+       37.23743547895042
+      ],
+      [
+       -99.25543745277939,
+       37.22307335958846
+      ],
+      [
+       -99.24071412411784,
+       37.22321424845292
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 704405,
+    "KSPID": "0170872600000001000",
+    "CO_ABBR": "CM",
+    "DATEPARCELS": 1788825600000,
+    "PROPERTYADDRESS": "00000 COUNTY RD, Coldwater, KS  67029",
+    "TAXYR1": 2026,
+    "PROPERTYTYPECODE": "A",
+    "PROPERTYTYPEDESC": "Agricultural Use",
+    "PROPERTYSTATUSDESC": "Active",
+    "TAXINGUNITGROUPDESC": "COLDWATER TWP. - 020",
+    "NEIGHBORHOODCODE": "411",
+    "LEGALDESCRIPTION": "S26, T32, R18, ACRES 517.6, ALL EX THAT PART E OF A LINE B EG 980.5'W SE COR SEC, N TO POB INT 978.5' W NE COR SEC & LESS R\\W",
+    "ACRES": "517.6",
+    "PROPERTYID": 1637,
+    "QUICKREFID": "R1637",
+    "TOWNSHIPSECTION": "26",
+    "TOWNSHIPRANGE": "18",
+    "TOWNSHIP": "32",
+    "STREETNUMBER": "00000",
+    "SUBDIVISION": null,
+    "COUNTYCODE": "017",
+    "TAXUNIT": "020",
+    "CITY": null,
+    "LBCS": "9010",
+    "LBCSDESC": "Farming / ranch land (no improvements)",
+    "SHAPE.AREA": 0.00021264681738536201,
+    "SHAPE.LEN": 0.0583337719034706,
+    "FINALLAND": 15000,
+    "FINALBUILDING": 0,
+    "FINALTOTAL": 15000,
+    "FUTILITIES": "8"
+   }
+  }
+ ]
+}

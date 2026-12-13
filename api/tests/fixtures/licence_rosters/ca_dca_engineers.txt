@@ -1,0 +1,4 @@
+Agency Name	License Type	Speciality Code	License Number	Indiv/Org	Org/Last Name	First Name	Middle Name	Suffix	Address Line 1	Address Line 2	City	County	State	Zip	Country	Original Issue Date	Expiration Date	School	Year Graduated	Degree	License Status
+Board For Prof Engineers, Land Surveyors, And Geologists	Civil Engineer		10056	I	SMITH7	ALEX			1 MAIN ST		SACRAMENTO	San Diego	CA	95814		04-14-1956	12-31-2026				Active
+Board For Prof Engineers, Land Surveyors, And Geologists	Electrical Engineer		1798	I	SMITH8	ALEX			1 MAIN ST		SACRAMENTO	Los Angeles	CA	95814		10-09-1948	06-30-2024				Delinquent
+Board For Prof Engineers, Land Surveyors, And Geologists	Land Surveyor		10056	I	SMITH9	ALEX			1 MAIN ST		SACRAMENTO	Sonoma	CA	95814		12-12-2025	03-31-2028				Active

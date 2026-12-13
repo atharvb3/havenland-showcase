@@ -1,0 +1,21 @@
+{
+"results": [
+{
+"stations": [
+{
+"id": "USW00023184",
+"name": "PRESCOTT LOVE FLD, AZ US"
+}
+],
+"boundingPoints": [
+{
+"coordinates": [
+-112.4208,
+34.6517
+],
+"type": "point"
+}
+]
+}
+]
+}

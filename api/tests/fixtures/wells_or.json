@@ -1,0 +1,724 @@
+{
+ "features": [
+  {
+   "attributes": {
+    "completed_depth": 625.0,
+    "post_static_water_level": 300.0,
+    "yield_gpm": 0.0,
+    "complete_date": 304646400000,
+    "primary_use": "Domestic",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 433,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=433",
+    "coordinate_source": "OWRD - GPS"
+   },
+   "geometry": {
+    "x": -121.22722749271257,
+    "y": 44.62228160526599
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 106.0,
+    "post_static_water_level": 80.0,
+    "yield_gpm": 15.0,
+    "complete_date": -212112000000,
+    "primary_use": "Domestic",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 456,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=456",
+    "coordinate_source": "well_report_plss"
+   },
+   "geometry": {
+    "x": -121.1168561845893,
+    "y": 44.62325431608047
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 1000.0,
+    "post_static_water_level": 850.0,
+    "yield_gpm": 10.0,
+    "complete_date": 1205971200000,
+    "primary_use": "Domestic",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 51026,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=51026",
+    "coordinate_source": "well_report_plss"
+   },
+   "geometry": {
+    "x": -121.23189925217339,
+    "y": 44.56943953098169
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 193.0,
+    "post_static_water_level": null,
+    "yield_gpm": null,
+    "complete_date": 415065600000,
+    "primary_use": "Other",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 51072,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=51072",
+    "coordinate_source": "well_report_plss"
+   },
+   "geometry": {
+    "x": -121.1193697891288,
+    "y": 44.64297668681795
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 300.0,
+    "post_static_water_level": null,
+    "yield_gpm": null,
+    "complete_date": 248054400000,
+    "primary_use": "Irrigation",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 439,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=439",
+    "coordinate_source": "USGS - 1:24,000 MAP"
+   },
+   "geometry": {
+    "x": -121.13829291804305,
+    "y": 44.62349276375144
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 451.0,
+    "post_static_water_level": 326.0,
+    "yield_gpm": 470.0,
+    "complete_date": -123638400000,
+    "primary_use": "Community",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 427,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=427",
+    "coordinate_source": "USGS - 1:24,000 MAP"
+   },
+   "geometry": {
+    "x": -121.12542030029154,
+    "y": 44.64664819713535
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 632.0,
+    "post_static_water_level": 360.0,
+    "yield_gpm": 10.0,
+    "complete_date": -86140800000,
+    "primary_use": "Irrigation",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 467,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=467",
+    "coordinate_source": "USGS - 1:24,000 MAP"
+   },
+   "geometry": {
+    "x": -121.11579119075142,
+    "y": 44.6050512050074
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 415.0,
+    "post_static_water_level": 343.0,
+    "yield_gpm": null,
+    "complete_date": -505008000000,
+    "primary_use": "Community",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 424,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=424",
+    "coordinate_source": "USGS - WATER RIGHT UNKNOWN SOURCE"
+   },
+   "geometry": {
+    "x": -121.12423005987499,
+    "y": 44.64687172704501
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 49.0,
+    "post_static_water_level": 20.0,
+    "yield_gpm": 10.0,
+    "complete_date": 11232000000,
+    "primary_use": "Irrigation",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 447,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=447",
+    "coordinate_source": "well_report_plss"
+   },
+   "geometry": {
+    "x": -121.11175852424617,
+    "y": 44.626861317012164
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 438.0,
+    "post_static_water_level": 388.0,
+    "yield_gpm": 8.0,
+    "complete_date": 297302400000,
+    "primary_use": "Domestic",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 329,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=329",
+    "coordinate_source": "well_report_plss"
+   },
+   "geometry": {
+    "x": -121.19157069431832,
+    "y": 44.66262145103862
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 0.0,
+    "post_static_water_level": null,
+    "yield_gpm": null,
+    "complete_date": -48902400000,
+    "primary_use": "Other",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 459,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=459",
+    "coordinate_source": "well_report_plss"
+   },
+   "geometry": {
+    "x": -121.22747769104022,
+    "y": 44.61625199490048
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 0.0,
+    "post_static_water_level": 0.0,
+    "yield_gpm": null,
+    "complete_date": 583200000000,
+    "primary_use": "Other",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 969,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=969",
+    "coordinate_source": "well_report_plss"
+   },
+   "geometry": {
+    "x": -121.13209226003023,
+    "y": 44.64138869556681
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 520.0,
+    "post_static_water_level": null,
+    "yield_gpm": null,
+    "complete_date": 307411200000,
+    "primary_use": "Domestic",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 430,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=430",
+    "coordinate_source": "well_report_plss"
+   },
+   "geometry": {
+    "x": -121.22711859723526,
+    "y": 44.64855891715714
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 73.0,
+    "post_static_water_level": 41.0,
+    "yield_gpm": 7.0,
+    "complete_date": -231120000000,
+    "primary_use": "Domestic",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 453,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=453",
+    "coordinate_source": "USGS - 1:24,000 MAP"
+   },
+   "geometry": {
+    "x": -121.1112085537585,
+    "y": 44.62647353714955
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 392.0,
+    "post_static_water_level": 343.0,
+    "yield_gpm": 150.0,
+    "complete_date": -1862006400000,
+    "primary_use": "Community",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 823,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=823",
+    "coordinate_source": "OWRD - GPS"
+   },
+   "geometry": {
+    "x": -121.1245487306676,
+    "y": 44.64686439650077
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 0.0,
+    "post_static_water_level": 26.0,
+    "yield_gpm": null,
+    "complete_date": 1374105600000,
+    "primary_use": "Domestic",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 51208,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=51208",
+    "coordinate_source": "well_report_plss"
+   },
+   "geometry": {
+    "x": -121.26256915550627,
+    "y": 44.55858931753709
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 600.0,
+    "post_static_water_level": null,
+    "yield_gpm": null,
+    "complete_date": 429753600000,
+    "primary_use": "Domestic",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 436,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=436",
+    "coordinate_source": "USGS - 1:24,000 MAP"
+   },
+   "geometry": {
+    "x": -121.22749734194379,
+    "y": 44.62309336482953
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 460.0,
+    "post_static_water_level": 120.0,
+    "yield_gpm": 10.0,
+    "complete_date": 684374400000,
+    "primary_use": "Other",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 79,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=79",
+    "coordinate_source": "USGS - 1:24,000 MAP"
+   },
+   "geometry": {
+    "x": -121.11184023413031,
+    "y": 44.57363904347625
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 175.0,
+    "post_static_water_level": 115.0,
+    "yield_gpm": 20.0,
+    "complete_date": -204336000000,
+    "primary_use": "Domestic",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 490,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=490",
+    "coordinate_source": "USGS - 1:24,000 MAP"
+   },
+   "geometry": {
+    "x": -121.10649724633855,
+    "y": 44.592208424566245
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 520.0,
+    "post_static_water_level": 200.0,
+    "yield_gpm": null,
+    "complete_date": -681264000000,
+    "primary_use": "Other",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 450,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=450",
+    "coordinate_source": "well_report_plss"
+   },
+   "geometry": {
+    "x": -121.1270421479687,
+    "y": 44.6305181257971
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 0.0,
+    "post_static_water_level": null,
+    "yield_gpm": null,
+    "complete_date": 964656000000,
+    "primary_use": "Unknown",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 50656,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=50656",
+    "coordinate_source": "well_report_plss"
+   },
+   "geometry": {
+    "x": -121.11940263648448,
+    "y": 44.62868449579349
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 0.0,
+    "post_static_water_level": 0.0,
+    "yield_gpm": null,
+    "complete_date": 583200000000,
+    "primary_use": "Other",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 970,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=970",
+    "coordinate_source": "well_report_plss"
+   },
+   "geometry": {
+    "x": -121.13209226003023,
+    "y": 44.64138869556681
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 91.0,
+    "post_static_water_level": null,
+    "yield_gpm": null,
+    "complete_date": 280886400000,
+    "primary_use": "Domestic",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 431,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=431",
+    "coordinate_source": "well_report_plss"
+   },
+   "geometry": {
+    "x": -121.22711859723526,
+    "y": 44.64855891715714
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 68.0,
+    "post_static_water_level": 42.0,
+    "yield_gpm": 2.0,
+    "complete_date": -235958400000,
+    "primary_use": "Domestic",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 454,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=454",
+    "coordinate_source": "well_report_plss"
+   },
+   "geometry": {
+    "x": -121.11175852424617,
+    "y": 44.626861317012164
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 1300.0,
+    "post_static_water_level": 750.0,
+    "yield_gpm": null,
+    "complete_date": -183254400000,
+    "primary_use": "Other",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 826,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=826",
+    "coordinate_source": "USGS - 1:24,000 MAP"
+   },
+   "geometry": {
+    "x": -121.22670140339729,
+    "y": 44.57890096241699
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 231.0,
+    "post_static_water_level": null,
+    "yield_gpm": 12.0,
+    "complete_date": -446947200000,
+    "primary_use": "Domestic",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 485,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=485",
+    "coordinate_source": "well_report_plss"
+   },
+   "geometry": {
+    "x": -121.10255846872647,
+    "y": 44.608792876346236
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 760.0,
+    "post_static_water_level": 639.0,
+    "yield_gpm": 15.0,
+    "complete_date": 906336000000,
+    "primary_use": "Domestic",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 50486,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=50486",
+    "coordinate_source": "well_report_plss"
+   },
+   "geometry": {
+    "x": -121.22745620498848,
+    "y": 44.6379637857274
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 52.0,
+    "post_static_water_level": 14.0,
+    "yield_gpm": 14.0,
+    "complete_date": -341539200000,
+    "primary_use": "Domestic",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 445,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=445",
+    "coordinate_source": "well_report_plss"
+   },
+   "geometry": {
+    "x": -121.11940263648448,
+    "y": 44.62868449579349
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 90.0,
+    "post_static_water_level": 58.0,
+    "yield_gpm": 20.0,
+    "complete_date": -51321600000,
+    "primary_use": "Irrigation",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 451,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=451",
+    "coordinate_source": "well_report_plss"
+   },
+   "geometry": {
+    "x": -121.11175353493446,
+    "y": 44.63047507665566
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 680.0,
+    "post_static_water_level": 480.0,
+    "yield_gpm": 10.0,
+    "complete_date": 1386806400000,
+    "primary_use": "Domestic",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 51247,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=51247",
+    "coordinate_source": "well_report_plss"
+   },
+   "geometry": {
+    "x": -121.21294213322842,
+    "y": 44.64157307805207
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 1000.0,
+    "post_static_water_level": 310.0,
+    "yield_gpm": 95.0,
+    "complete_date": -53481600000,
+    "primary_use": "Irrigation",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 465,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=465",
+    "coordinate_source": "well_report_plss"
+   },
+   "geometry": {
+    "x": -121.11949256984326,
+    "y": 44.59980065433392
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 1000.0,
+    "post_static_water_level": 825.0,
+    "yield_gpm": 10.0,
+    "complete_date": 1226880000000,
+    "primary_use": "Domestic",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 51055,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=51055",
+    "coordinate_source": "well_report_plss"
+   },
+   "geometry": {
+    "x": -121.23189925217339,
+    "y": 44.56943953098169
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 0.0,
+    "post_static_water_level": 32.0,
+    "yield_gpm": 2.0,
+    "complete_date": -55728000000,
+    "primary_use": "Other",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 482,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=482",
+    "coordinate_source": "well_report_plss"
+   },
+   "geometry": {
+    "x": -121.10717287191129,
+    "y": 44.61597065616285
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 477.0,
+    "post_static_water_level": 216.0,
+    "yield_gpm": 329.0,
+    "complete_date": 85190400000,
+    "primary_use": "Community",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 428,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=428",
+    "coordinate_source": "USGS - 1:24,000 MAP"
+   },
+   "geometry": {
+    "x": -121.13466083974437,
+    "y": 44.636239565095664
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 127.0,
+    "post_static_water_level": null,
+    "yield_gpm": null,
+    "complete_date": 1602460800000,
+    "primary_use": "Other",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 51567,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=51567",
+    "coordinate_source": "OWRD - WELL LOG GPS"
+   },
+   "geometry": {
+    "x": -121.13407866671366,
+    "y": 44.61813257392301
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 52.0,
+    "post_static_water_level": 30.0,
+    "yield_gpm": 10.0,
+    "complete_date": -336441600000,
+    "primary_use": "Domestic",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 442,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=442",
+    "coordinate_source": "well_report_plss"
+   },
+   "geometry": {
+    "x": -121.11940263648448,
+    "y": 44.62868449579349
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 430.0,
+    "post_static_water_level": 315.0,
+    "yield_gpm": 15.0,
+    "complete_date": 1051660800000,
+    "primary_use": "Domestic",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 50833,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=50833",
+    "coordinate_source": "well_report_plss"
+   },
+   "geometry": {
+    "x": -121.14689653347645,
+    "y": 44.54020090798445
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 503.0,
+    "post_static_water_level": 433.0,
+    "yield_gpm": 10.0,
+    "complete_date": 272073600000,
+    "primary_use": "Domestic",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 27,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=27",
+    "coordinate_source": "USGS - 1:24,000 MAP"
+   },
+   "geometry": {
+    "x": -121.12861178285857,
+    "y": 44.602178613231594
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 0.0,
+    "post_static_water_level": 0.0,
+    "yield_gpm": null,
+    "complete_date": 583200000000,
+    "primary_use": "Other",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 967,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=967",
+    "coordinate_source": "well_report_plss"
+   },
+   "geometry": {
+    "x": -121.13209226003023,
+    "y": 44.64138869556681
+   }
+  },
+  {
+   "attributes": {
+    "completed_depth": 60.0,
+    "post_static_water_level": 32.0,
+    "yield_gpm": 4.0,
+    "complete_date": -3801600000,
+    "primary_use": "Domestic",
+    "type_of_log": "Water Well",
+    "wl_county_code": "JEFF",
+    "wl_nbr": 448,
+    "well_log_url": "https://apps.wrd.state.or.us/apps/misc/vault/vault.aspx?wl_county_code=JEFF&wl_nbr=448",
+    "coordinate_source": "well_report_plss"
+   },
+   "geometry": {
+    "x": -121.1168561845893,
+    "y": 44.62325431608047
+   }
+  }
+ ]
+}

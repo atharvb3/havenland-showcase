@@ -1,0 +1,253 @@
+{
+"type": "FeatureCollection",
+"features": [
+{
+"type": "Feature",
+"id": 16039,
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[
+-92.4245620543724,
+36.37492647794027
+],
+[
+-92.4245608113502,
+36.374977784917576
+],
+[
+-92.42454324362195,
+36.37570140705876
+],
+[
+-92.42903731461877,
+36.37574304418929
+],
+[
+-92.42905611931408,
+36.375019438853855
+],
+[
+-92.42905654660592,
+36.37500292135948
+],
+[
+-92.4245620543724,
+36.37492647794027
+]
+]
+]
+},
+"properties": {
+"objectid": 16039,
+"countyfips": "005",
+"countyid": "005-002-11087-000",
+"parcelid": "002-11087-000",
+"parcellgl": "LOT 11 NORTH RANCH ESTS BLK 2",
+"sourceref": "2025/L202503443",
+"sourcedate": 789372000000,
+"ownername": "REDACTED OWNER",
+"adrnum": null,
+"predir": null,
+"pstrnam": "WEBBER",
+"pstrtype": "RD",
+"psufdir": null,
+"adrcity": "MOUNTAIN HOME",
+"adrzip5": 72653,
+"adrlabel": "  WEBBER RD",
+"parceltype": "RI",
+"assessvalue": 4409,
+"impvalue": 2545,
+"landvalue": 19500,
+"totalvalue": 22045,
+"subdivision": "NORTH RANCH ESTATES BLOCK 2",
+"nbhd": "1 - RE",
+"section": 25,
+"township": "20",
+"range": "14",
+"str": "25-20-14",
+"taxcode": "00509R",
+"taxarea": 8,
+"camakey": 25101,
+"camaprov": "AIS",
+"county": "Baxter",
+"dataprov": "DataScout OneMap",
+"camadate": 1783314000000,
+"pubdate": 1790830800000,
+"natcoordsys": "North",
+"globalid": "{379A9A87-FB57-4D33-A035-E8CE89C2210C}",
+"Shape__Area": 33886.8267271,
+"Shape__Length": 974.4953917065043
+}
+},
+{
+"type": "Feature",
+"id": 24739,
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[
+-92.42460104473044,
+36.373320889223784
+],
+[
+-92.42459008267907,
+36.37377213242452
+],
+[
+-92.4245620543724,
+36.37492647794027
+],
+[
+-92.42905654660592,
+36.37500292135948
+],
+[
+-92.42908700123716,
+36.37383088198475
+],
+[
+-92.42911005610321,
+36.3729433399936
+],
+[
+-92.42461724588667,
+36.372889056706555
+],
+[
+-92.42460104473044,
+36.373320889223784
+]
+]
+]
+},
+"properties": {
+"objectid": 24739,
+"countyfips": "005",
+"countyid": "005-002-11087-012",
+"parcelid": "002-11087-012",
+"parcellgl": "LOT 12 NORTH RANCH ESTS BLK 2",
+"sourceref": "05/199",
+"sourcedate": 724312800000,
+"ownername": "REDACTED OWNER",
+"adrnum": null,
+"predir": null,
+"pstrnam": "WEBBER",
+"pstrtype": "RD",
+"psufdir": null,
+"adrcity": "MOUNTAIN HOME",
+"adrzip5": 72653,
+"adrlabel": "  WEBBER RD",
+"parceltype": "RV",
+"assessvalue": 4150,
+"impvalue": 0,
+"landvalue": 42000,
+"totalvalue": 42000,
+"subdivision": "NORTH RANCH ESTATES BLOCK 2",
+"nbhd": "1 - RE",
+"section": 25,
+"township": "20",
+"range": "14",
+"str": "25-20-14",
+"taxcode": "00509R",
+"taxarea": 23,
+"camakey": 25103,
+"camaprov": "AIS",
+"county": "Baxter",
+"dataprov": "DataScout OneMap",
+"camadate": 1783314000000,
+"pubdate": 1790830800000,
+"natcoordsys": "North",
+"globalid": "{C1D49033-7534-4CA1-832C-1B1C9A655A2A}",
+"Shape__Area": 91676.372249755,
+"Shape__Length": 1260.8906418885258
+}
+},
+{
+"type": "Feature",
+"id": 24805,
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[
+-92.4195610880991,
+36.37417643096942
+],
+[
+-92.41904198061262,
+36.37436205304774
+],
+[
+-92.41896220021268,
+36.37555067438148
+],
+[
+-92.41956293834326,
+36.37553650094253
+],
+[
+-92.42437043419604,
+36.37571944790649
+],
+[
+-92.42442354662981,
+36.373711263393865
+],
+[
+-92.42101222609372,
+36.37365751538872
+],
+[
+-92.4195610880991,
+36.37417643096942
+]
+]
+]
+},
+"properties": {
+"objectid": 24805,
+"countyfips": "005",
+"countyid": "005-001-06822-000",
+"parcelid": "001-06822-000",
+"parcellgl": "A PART OF THE NORTHWEST QUARTER (NW1/4) OF THE SOUTHWEST QUARTER (SW1/4), AND A PART OF THE NORTHEAST QUARTER (NE1/4) OF THE SOUTHWEST QUARTER (SW1/4) OF SECTION 30, TOWNSHIP 20 NORTH, RANGE 13 WEST, BAXTER COUNTY, ARKANSAS, DESCRIBED AS FOLLOWS: BEGI...",
+"sourceref": "2023/L202309406",
+"sourcedate": 1696568400000,
+"ownername": "REDACTED OWNER",
+"adrnum": 1371,
+"predir": null,
+"pstrnam": "WEBBER",
+"pstrtype": "RD",
+"psufdir": null,
+"adrcity": "MOUNTAIN HOME",
+"adrzip5": 72653,
+"adrlabel": "1371  WEBBER RD",
+"parceltype": "AI",
+"assessvalue": 91292,
+"impvalue": 537815,
+"landvalue": 12680,
+"totalvalue": 550495,
+"subdivision": null,
+"nbhd": "1 - RE",
+"section": 30,
+"township": "20",
+"range": "13",
+"str": "30-20-13",
+"taxcode": "00509R",
+"taxarea": 24.52,
+"camakey": 9360,
+"camaprov": "AIS",
+"county": "Baxter",
+"dataprov": "DataScout OneMap",
+"camadate": 1783314000000,
+"pubdate": 1790830800000,
+"natcoordsys": "North",
+"globalid": "{002DEB32-6DC5-4FA2-90ED-CACA86CE5C46}",
+"Shape__Area": 97242.59433058,
+"Shape__Length": 1339.787140132096
+}
+}
+]
+}

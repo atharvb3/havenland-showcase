@@ -1,0 +1,69 @@
+{
+ "type": "FeatureCollection",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "EPSG:4326"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": 54922278,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -84.4585898218081,
+       38.1512247840911
+      ],
+      [
+       -84.4591728176645,
+       38.1486197126827
+      ],
+      [
+       -84.4710729987614,
+       38.1526645167334
+      ],
+      [
+       -84.4698251369328,
+       38.1550395221722
+      ],
+      [
+       -84.4697911205946,
+       38.1550294814507
+      ],
+      [
+       -84.4585898218081,
+       38.1512247840911
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "PVANUM": "38308540",
+    "NUM1": "4100",
+    "NUM2": null,
+    "DIR": null,
+    "NAME": "MT HOREB",
+    "TYPE": "PIKE",
+    "ADDRESS": "4100 MT HOREB PIKE",
+    "UNIT": null,
+    "TAX": "02",
+    "CLASS": "F",
+    "PVA_ACRE": 77.66,
+    "CONDO": null,
+    "CAB_SLIDE": "S-551",
+    "DATEENTRD": 1733702400000,
+    "OBJECTID": 54922278,
+    "created_date": 1793043959482,
+    "created_by": "gis_lfucg",
+    "last_edited_by": "gis_lfucg",
+    "last_edited_date": 1793043959482,
+    "Shape__Area": 3393920.6255493164,
+    "Shape__Length": 9142.17731226871
+   }
+  }
+ ]
+}

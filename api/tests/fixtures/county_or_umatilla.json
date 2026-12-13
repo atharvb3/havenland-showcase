@@ -1,0 +1,86 @@
+{
+ "type": "FeatureCollection",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "EPSG:4326"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": 310401,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -118.69410861227,
+       45.54807840486
+      ],
+      [
+       -118.704441276697,
+       45.5481317382384
+      ],
+      [
+       -118.704467726749,
+       45.5514389199758
+      ],
+      [
+       -118.699342319882,
+       45.551442769026
+      ],
+      [
+       -118.694099904696,
+       45.5514468793271
+      ],
+      [
+       -118.69410861227,
+       45.54807840486
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "FID": 310401,
+    "GlobalID": null,
+    "StatedArea": null,
+    "StatedAr_1": null,
+    "Calculated": null,
+    "ID": 90430,
+    "TLID": "1N33000005100",
+    "MapClass": "R",
+    "account_id": 102641,
+    "tax_status": "A",
+    "ACCOUNT_ST": "A",
+    "map_tax": "1N33000005100",
+    "MAP": "1N330000",
+    "Taxlot": 5100,
+    "S_I_TYPE": null,
+    "SI_NUMBER": null,
+    "YEAR": 2026,
+    "ma": 7,
+    "sa": 90,
+    "nh": 0,
+    "RMV_PROPER": 500,
+    "PROPERTY_C": 550,
+    "CODE_AREA": 901,
+    "SUM_OF_ACR": 73.3,
+    "SUM_OF_SQF": 0,
+    "SITUS_HOUS": null,
+    "SITUS_STRE": null,
+    "SITUS_ST_1": null,
+    "SITUS_DIRE": null,
+    "SITUS_UNIT": null,
+    "SITUS_CITY": null,
+    "SITUS_STAT": null,
+    "SITUS_ZIP": null,
+    "SITUS_PRE_": null,
+    "Shape_Leng": 7737.089723634687,
+    "Shape__Area": 299776.4243774414,
+    "Shape__Length": 2358.2649477650693,
+    "GlobalID_2": "7842df40-fafd-459f-901d-88ea99eed425"
+   }
+  }
+ ]
+}

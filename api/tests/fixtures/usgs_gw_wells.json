@@ -1,0 +1,127 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "AZ014-343408112252901",
+    "monitoring_location_name": "B-14-02 25BBD2",
+    "well_constructed_depth": null
+   },
+   "id": "AZ014-343408112252901",
+   "geometry": null
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "AZ014-343408112253101",
+    "monitoring_location_name": "B-14-02 25BBD1",
+    "well_constructed_depth": null
+   },
+   "id": "AZ014-343408112253101",
+   "geometry": null
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "USGS-343418112261701",
+    "monitoring_location_name": "B-14-02 23CDD",
+    "well_constructed_depth": 205.0
+   },
+   "id": "USGS-343418112261701",
+   "geometry": null
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "USGS-343423112250101",
+    "monitoring_location_name": "B-14-02 24DCD1",
+    "well_constructed_depth": 91.0
+   },
+   "id": "USGS-343423112250101",
+   "geometry": null
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "USGS-343502112265001",
+    "monitoring_location_name": "B-14-02 22AAA",
+    "well_constructed_depth": null
+   },
+   "id": "USGS-343502112265001",
+   "geometry": null
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "USGS-343520112262201",
+    "monitoring_location_name": "B-14-02 14CDA",
+    "well_constructed_depth": 305.0
+   },
+   "id": "USGS-343520112262201",
+   "geometry": null
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "USGS-343522112255101",
+    "monitoring_location_name": "B-14-02 14DDB",
+    "well_constructed_depth": 223.0
+   },
+   "id": "USGS-343522112255101",
+   "geometry": null
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "USGS-343543112240001",
+    "monitoring_location_name": "B-14-01 18ACA",
+    "well_constructed_depth": 265.0
+   },
+   "id": "USGS-343543112240001",
+   "geometry": null
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "USGS-343549112261801",
+    "monitoring_location_name": "B-14-02 14BAD",
+    "well_constructed_depth": 110.0
+   },
+   "id": "USGS-343549112261801",
+   "geometry": null
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "USGS-343558112270201",
+    "monitoring_location_name": "B-14-02 15AAB1",
+    "well_constructed_depth": 305.0
+   },
+   "id": "USGS-343558112270201",
+   "geometry": null
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "USGS-343625112250001",
+    "monitoring_location_name": "B-14-02 12DBA",
+    "well_constructed_depth": null
+   },
+   "id": "USGS-343625112250001",
+   "geometry": null
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "USGS-343656112250601",
+    "monitoring_location_name": "B-14-02 01DCC",
+    "well_constructed_depth": 171.0
+   },
+   "id": "USGS-343656112250601",
+   "geometry": null
+  }
+ ],
+ "numberReturned": 168,
+ "timeStamp": "2026-10-25T06:59:03.097768Z"
+}

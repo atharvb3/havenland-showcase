@@ -1,0 +1,5 @@
+PN.PROFESSION_NAME||'%'||CIL.ITEM_TEXT||'%'||L.LICENSE_NO||'%'||CI.ITEM_TEXT||'%'||L.ISSUE_DATE||'%'||L.EXPIRATION_DATE||'%'||L.DATE_LAST_RENEWAL||'%'||CIS.ITEM_TEXT||'%'||P.IS_ORGANIZATION||'%'||P.FIRST_NAME||'%'||P.MIDDLE_NAME||'%'||P.LAST_NAME||'%'||P.
+Electrical Contractors%Class A Electrical Apprentice%34EA00000500%Active%28-OCT-25%31-DEC-27%%Application%N%ALEX%%SMITH13%%ALEX SMITH13%1 MAIN ST%%%TRENTON NJ  08608%TRENTON%NJ%08608%Essex%1%x@example.com
+Engineers & Land Surveyors%Engineer-In-Training%0117-EIT-03058%Active%05-JAN-17%05-JAN-27%%Examination%N%ALEX%%SMITH14%%ALEX SMITH14%1 MAIN ST%%%TRENTON NJ  08608%TRENTON%NJ%08608%Somerset%1%x@example.com
+Engineers & Land Surveyors%Professional Engineer%24GE01512700%Active%01-JAN-67%30-APR-28%23-MAR-26%Reciprocity%N%ALEX%%SMITH15%%ALEX SMITH15%1 MAIN ST%%%TRENTON NJ  08608%TRENTON%NJ%08608%Warren%1%x@example.com
+Master Plumbers%Master Plumber%36BI00060000%Active%01-MAY-69%30-JUN-27%28-APR-25%Grandfathered%N%ALEX%%SMITH16%%ALEX SMITH16%1 MAIN ST%%%TRENTON NJ  08608%TRENTON%NJ%08608%Somerset%1%

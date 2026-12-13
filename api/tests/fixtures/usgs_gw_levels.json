@@ -1,0 +1,259 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "monitoring_location_id": "USGS-343656112250601",
+    "value": "129.00",
+    "unit_of_measure": "ft",
+    "time": "1943-09-01T12:00:00+00:00",
+    "qualifier": [
+     "Static"
+    ],
+    "approval_status": "Approved"
+   },
+   "id": "a5d8ae10-00ce-4f94-9d5f-86bd3580033c",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.419057071485,
+     34.6155794726593
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "monitoring_location_id": "USGS-343558112270201",
+    "value": "30.50",
+    "unit_of_measure": "ft",
+    "time": "1981-03-10T12:00:00+00:00",
+    "qualifier": [
+     "Static"
+    ],
+    "approval_status": "Approved"
+   },
+   "id": "4abc2bdc-e60e-4eca-8d27-a07a48d977a0",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.45128006254,
+     34.5994683625816
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "monitoring_location_id": "USGS-343418112261701",
+    "value": "96.10",
+    "unit_of_measure": "ft",
+    "time": "1982-03-04T12:00:00+00:00",
+    "qualifier": [
+     "Static"
+    ],
+    "approval_status": "Approved"
+   },
+   "id": "52defe77-e01c-440a-8ca3-cb5b97c299cb",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.438779612356,
+     34.571690822845
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "monitoring_location_id": "AZ014-343408112253101",
+    "value": "74.50",
+    "unit_of_measure": "ft",
+    "time": "1983-09-07T12:00:00+00:00",
+    "qualifier": [
+     "Static"
+    ],
+    "approval_status": "Approved"
+   },
+   "id": "021ea4f6-a8cb-4420-8e1f-42d7cf9443d8",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.426001476742,
+     34.5689131148076
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "monitoring_location_id": "AZ014-343408112252901",
+    "value": "75.00",
+    "unit_of_measure": "ft",
+    "time": "1983-09-07T12:00:00+00:00",
+    "qualifier": [
+     "Static"
+    ],
+    "approval_status": "Approved"
+   },
+   "id": "b59e9635-3871-4d5d-a201-ea5a0ba45857",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.425445906157,
+     34.5689131169989
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "monitoring_location_id": "USGS-343502112265001",
+    "value": "144.20",
+    "unit_of_measure": "ft",
+    "time": "1982-03-03T12:00:00+00:00",
+    "qualifier": [
+     "Static"
+    ],
+    "approval_status": "Approved"
+   },
+   "id": "9f5f7a14-59e0-4282-8950-e146375af2ca",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.44794657706,
+     34.5839129254926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "monitoring_location_id": "USGS-343543112240001",
+    "value": "11.21",
+    "unit_of_measure": "ft",
+    "time": "1982-03-03T12:00:00+00:00",
+    "qualifier": [
+     "Static"
+    ],
+    "approval_status": "Approved"
+   },
+   "id": "adc578c4-82c2-4e25-9a12-877365f34fc2",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.400723155548,
+     34.5953019073587
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "monitoring_location_id": "USGS-343423112250101",
+    "value": "84.42",
+    "unit_of_measure": "ft",
+    "time": "1982-03-04T12:00:00+00:00",
+    "qualifier": [
+     "Static"
+    ],
+    "approval_status": "Approved"
+   },
+   "id": "4c86d03c-b528-447e-87d1-653b7a53ab1f",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.41766793838,
+     34.573079784254
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "monitoring_location_id": "USGS-343625112250001",
+    "value": "3.94",
+    "unit_of_measure": "ft",
+    "time": "1982-03-04T12:00:00+00:00",
+    "qualifier": [
+     "Static"
+    ],
+    "approval_status": "Approved"
+   },
+   "id": "a3f3d1ce-b9f5-4ebf-9c3a-a9a12f1c2b81",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.417390319409,
+     34.6069684293833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "monitoring_location_id": "USGS-343549112261801",
+    "value": "16.50",
+    "unit_of_measure": "ft",
+    "time": "1993-03-04T12:00:00+00:00",
+    "qualifier": [
+     "Static"
+    ],
+    "approval_status": "Approved"
+   },
+   "id": "846aa125-e074-4ae7-8ef5-cd0e1b05be02",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.439057508038,
+     34.5969684236153
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "monitoring_location_id": "USGS-343520112262201",
+    "value": "118.50",
+    "unit_of_measure": "ft",
+    "time": "1982-03-04T12:00:00+00:00",
+    "qualifier": [
+     "Static"
+    ],
+    "approval_status": "Approved"
+   },
+   "id": "b594b94a-0014-4af2-81ef-3cbfdfabe10b",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.440168613471,
+     34.5889129200122
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "monitoring_location_id": "USGS-343522112255101",
+    "value": "52.80",
+    "unit_of_measure": "ft",
+    "time": "1982-03-04T12:00:00+00:00",
+    "qualifier": [
+     "Static"
+    ],
+    "approval_status": "Approved"
+   },
+   "id": "a466811b-530d-4300-8bd4-6e3d4cb3340b",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.431557276215,
+     34.5894685035061
+    ]
+   }
+  }
+ ],
+ "numberReturned": 136,
+ "timeStamp": "2026-10-25T06:59:02.158384Z"
+}

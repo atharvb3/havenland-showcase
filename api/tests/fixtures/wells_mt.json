@@ -1,0 +1,524 @@
+{
+ "features": [
+  {
+   "attributes": {
+    "gwicid": 181684,
+    "total_depth_ft_bgs": 580.0,
+    "static_water_level_ft_bgs": 462.0,
+    "date_completed": 953856000000,
+    "geomethod": "TRS-SEC"
+   },
+   "geometry": {
+    "x": -111.39317450117287,
+    "y": 46.058872624336395
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 320380,
+    "total_depth_ft_bgs": 200.0,
+    "static_water_level_ft_bgs": 107.0,
+    "date_completed": 1653350400000,
+    "geomethod": "TRS-SEC"
+   },
+   "geometry": {
+    "x": -111.39424949950053,
+    "y": 46.04720862276789
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 299186,
+    "total_depth_ft_bgs": 200.0,
+    "static_water_level_ft_bgs": 54.0,
+    "date_completed": 1536278400000,
+    "geomethod": "NAV-GPS"
+   },
+   "geometry": {
+    "x": -111.39469409171251,
+    "y": 46.0370559521191
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 256379,
+    "total_depth_ft_bgs": 40.0,
+    "static_water_level_ft_bgs": 15.0,
+    "date_completed": 1276560000000,
+    "geomethod": "TRS-SEC"
+   },
+   "geometry": {
+    "x": -111.40334149825301,
+    "y": 46.033549621041324
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 14547,
+    "total_depth_ft_bgs": 282.0,
+    "static_water_level_ft_bgs": 90.0,
+    "date_completed": 462067200000,
+    "geomethod": "TRS-SEC"
+   },
+   "geometry": {
+    "x": -111.39688349963029,
+    "y": 46.047208622406444
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 335139,
+    "total_depth_ft_bgs": 200.0,
+    "static_water_level_ft_bgs": 100.0,
+    "date_completed": 1730073600000,
+    "geomethod": "TRS-SEC"
+   },
+   "geometry": {
+    "x": -111.39161484994895,
+    "y": 46.04169568946794
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 342686,
+    "total_depth_ft_bgs": 97.0,
+    "static_water_level_ft_bgs": 15.0,
+    "date_completed": 1781136000000,
+    "geomethod": "NAV-GPS"
+   },
+   "geometry": {
+    "x": -111.40533909124213,
+    "y": 46.03938895211069
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 323212,
+    "total_depth_ft_bgs": 178.0,
+    "static_water_level_ft_bgs": 10.0,
+    "date_completed": 1659052800000,
+    "geomethod": "TRS-SEC"
+   },
+   "geometry": {
+    "x": -111.40334116166444,
+    "y": 46.033549570017044
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 329247,
+    "total_depth_ft_bgs": 79.0,
+    "static_water_level_ft_bgs": 32.0,
+    "date_completed": 1700006400000,
+    "geomethod": "TRS-SEC"
+   },
+   "geometry": {
+    "x": -111.40083549911947,
+    "y": 46.04261462163289
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 176934,
+    "total_depth_ft_bgs": 498.0,
+    "static_water_level_ft_bgs": 288.0,
+    "date_completed": 938995200000,
+    "geomethod": "TRS-SEC"
+   },
+   "geometry": {
+    "x": -111.39709062999049,
+    "y": 46.05252140911932
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 308310,
+    "total_depth_ft_bgs": 31.0,
+    "static_water_level_ft_bgs": 5.0,
+    "date_completed": 1592956800000,
+    "geomethod": "NAV-GPS"
+   },
+   "geometry": {
+    "x": -111.40754009074269,
+    "y": 46.035899952351606
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 262027,
+    "total_depth_ft_bgs": 96.0,
+    "static_water_level_ft_bgs": 10.0,
+    "date_completed": 1308787200000,
+    "geomethod": "NAV-GPS"
+   },
+   "geometry": {
+    "x": -111.40526709125108,
+    "y": 46.03859995232895
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 290553,
+    "total_depth_ft_bgs": 304.0,
+    "static_water_level_ft_bgs": 21.0,
+    "date_completed": 1475798400000,
+    "geomethod": "TRS-SEC"
+   },
+   "geometry": {
+    "x": -111.40676322996231,
+    "y": 46.04583006412614
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 328320,
+    "total_depth_ft_bgs": 47.0,
+    "static_water_level_ft_bgs": 8.0,
+    "date_completed": 1690243200000,
+    "geomethod": "TRS-SEC"
+   },
+   "geometry": {
+    "x": -111.40083549911947,
+    "y": 46.04261462163289
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 236604,
+    "total_depth_ft_bgs": 205.0,
+    "static_water_level_ft_bgs": 160.0,
+    "date_completed": 1181779200000,
+    "geomethod": "NAV-GPS"
+   },
+   "geometry": {
+    "x": -111.39377009113083,
+    "y": 46.0565999519476
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 280191,
+    "total_depth_ft_bgs": 125.0,
+    "static_water_level_ft_bgs": 73.0,
+    "date_completed": 1412640000000,
+    "geomethod": "NAV-GPS"
+   },
+   "geometry": {
+    "x": -111.40741709091219,
+    "y": 46.047249952019136
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 344275,
+    "total_depth_ft_bgs": 460.0,
+    "static_water_level_ft_bgs": 76.0,
+    "date_completed": 1789689600000,
+    "geomethod": "TRS-SEC"
+   },
+   "geometry": {
+    "x": -111.3968834990034,
+    "y": 46.04537062225762
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 294508,
+    "total_depth_ft_bgs": 60.0,
+    "static_water_level_ft_bgs": 25.0,
+    "date_completed": 1462752000000,
+    "geomethod": "MAP"
+   },
+   "geometry": {
+    "x": -111.40255549878117,
+    "y": 46.039063621343075
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 180336,
+    "total_depth_ft_bgs": 60.0,
+    "static_water_level_ft_bgs": 35.0,
+    "date_completed": 941500800000,
+    "geomethod": "TRS-SEC"
+   },
+   "geometry": {
+    "x": -111.40478735333261,
+    "y": 46.04353318871165
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 321110,
+    "total_depth_ft_bgs": 140.0,
+    "static_water_level_ft_bgs": 55.0,
+    "date_completed": 1650326400000,
+    "geomethod": "TRS-SEC"
+   },
+   "geometry": {
+    "x": -111.39290649610733,
+    "y": 46.0335496222837
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 313011,
+    "total_depth_ft_bgs": 35.0,
+    "static_water_level_ft_bgs": 7.0,
+    "date_completed": 1615766400000,
+    "geomethod": "NAV-GPS"
+   },
+   "geometry": {
+    "x": -111.40716709126552,
+    "y": 46.03481695264028
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 326355,
+    "total_depth_ft_bgs": 132.0,
+    "static_water_level_ft_bgs": 85.0,
+    "date_completed": 1682985600000,
+    "geomethod": "TRS-SEC"
+   },
+   "geometry": {
+    "x": -111.40083549911947,
+    "y": 46.04261462163289
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 263839,
+    "total_depth_ft_bgs": 159.0,
+    "static_water_level_ft_bgs": 21.0,
+    "date_completed": 1320883200000,
+    "geomethod": "NAV-GPS"
+   },
+   "geometry": {
+    "x": -111.40943309102751,
+    "y": 46.03499995225055
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 170855,
+    "total_depth_ft_bgs": 270.0,
+    "static_water_level_ft_bgs": 41.0,
+    "date_completed": 897782400000,
+    "geomethod": "TRS-SEC"
+   },
+   "geometry": {
+    "x": -111.39951835267169,
+    "y": 46.04353318948674
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 341426,
+    "total_depth_ft_bgs": 80.0,
+    "static_water_level_ft_bgs": 25.0,
+    "date_completed": 1473897600000,
+    "geomethod": "NAV-GPS"
+   },
+   "geometry": {
+    "x": -111.39300009108761,
+    "y": 46.03299995208798
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 292126,
+    "total_depth_ft_bgs": 182.0,
+    "static_water_level_ft_bgs": 100.0,
+    "date_completed": 1493337600000,
+    "geomethod": "NAV-GPS"
+   },
+   "geometry": {
+    "x": -111.3878830904619,
+    "y": 46.03304995196002
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 14546,
+    "total_depth_ft_bgs": 263.0,
+    "static_water_level_ft_bgs": 152.0,
+    "date_completed": 197164800000,
+    "geomethod": "TRS-SEC"
+   },
+   "geometry": {
+    "x": -111.39293210186514,
+    "y": 46.04812693980535
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 234282,
+    "total_depth_ft_bgs": 62.0,
+    "static_water_level_ft_bgs": 13.0,
+    "date_completed": 1170633600000,
+    "geomethod": "NAV-GPS"
+   },
+   "geometry": {
+    "x": -111.4080000912432,
+    "y": 46.040899952697465
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 292661,
+    "total_depth_ft_bgs": 168.0,
+    "static_water_level_ft_bgs": 102.0,
+    "date_completed": 1496880000000,
+    "geomethod": "NAV-GPS"
+   },
+   "geometry": {
+    "x": -111.40715009146844,
+    "y": 46.048499952571646
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 299316,
+    "total_depth_ft_bgs": 178.0,
+    "static_water_level_ft_bgs": 67.0,
+    "date_completed": 1530835200000,
+    "geomethod": "TRS-SEC"
+   },
+   "geometry": {
+    "x": -111.3982011018006,
+    "y": 46.040776939339665
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 342648,
+    "total_depth_ft_bgs": 140.0,
+    "static_water_level_ft_bgs": 60.0,
+    "date_completed": 1778716800000,
+    "geomethod": "TRS-SEC"
+   },
+   "geometry": {
+    "x": -111.39160178424186,
+    "y": 46.03447800936444
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 307904,
+    "total_depth_ft_bgs": 50.0,
+    "static_water_level_ft_bgs": 32.0,
+    "date_completed": 1591833600000,
+    "geomethod": "NAV-GPS"
+   },
+   "geometry": {
+    "x": -111.40695650111832,
+    "y": 46.04117062087889
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 297407,
+    "total_depth_ft_bgs": 93.0,
+    "static_water_level_ft_bgs": 20.0,
+    "date_completed": 1520553600000,
+    "geomethod": "NAV-GPS"
+   },
+   "geometry": {
+    "x": -111.39345249794503,
+    "y": 46.040606622201786
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 177029,
+    "total_depth_ft_bgs": 42.0,
+    "static_water_level_ft_bgs": 9.0,
+    "date_completed": 926294400000,
+    "geomethod": "TRS-SEC"
+   },
+   "geometry": {
+    "x": -111.4137533592533,
+    "y": 46.04073754528817
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 325933,
+    "total_depth_ft_bgs": 140.0,
+    "static_water_level_ft_bgs": 35.0,
+    "date_completed": 1680566400000,
+    "geomethod": "TRS-SEC"
+   },
+   "geometry": {
+    "x": -111.3968194965384,
+    "y": 46.034477621921525
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 287079,
+    "total_depth_ft_bgs": 51.0,
+    "static_water_level_ft_bgs": 25.0,
+    "date_completed": 1460419200000,
+    "geomethod": "NAV-GPS"
+   },
+   "geometry": {
+    "x": -111.40271249918851,
+    "y": 46.039006621410955
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 14534,
+    "total_depth_ft_bgs": 48.5,
+    "static_water_level_ft_bgs": 8.5,
+    "date_completed": 419126400000,
+    "geomethod": "TRS-SEC"
+   },
+   "geometry": {
+    "x": -111.41375335893042,
+    "y": 46.044386296025976
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 292755,
+    "total_depth_ft_bgs": 332.0,
+    "static_water_level_ft_bgs": 102.0,
+    "date_completed": 1498089600000,
+    "geomethod": "NAV-GPS"
+   },
+   "geometry": {
+    "x": -111.39991709142734,
+    "y": 46.04816695197553
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 336748,
+    "total_depth_ft_bgs": 363.0,
+    "static_water_level_ft_bgs": 293.0,
+    "date_completed": 1742515200000,
+    "geomethod": "TRS-SEC"
+   },
+   "geometry": {
+    "x": -111.41014350429552,
+    "y": 46.05615062200892
+   }
+  },
+  {
+   "attributes": {
+    "gwicid": 303159,
+    "total_depth_ft_bgs": 260.0,
+    "static_water_level_ft_bgs": 10.0,
+    "date_completed": 1566777600000,
+    "geomethod": "NAV-GPS"
+   },
+   "geometry": {
+    "x": -111.41063309076654,
+    "y": 46.03478295268902
+   }
+  }
+ ]
+}

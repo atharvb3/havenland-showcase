@@ -1,0 +1,17 @@
+{
+  "name": "ASCE7-22 Web Services",
+  "request": {
+    "referenceDocument": "ASCE7-22",
+    "status": "error",
+    "date": "2026-10-27T05:11:34Z",
+    "url": "https://earthquake.usgs.gov/ws/building-codes/asce7-22/calculate?latitude=45.62&longitude=1.73&riskCategory=II&siteClass=Default&title=Havenland",
+    "parameters": {
+      "latitude": "45.62",
+      "longitude": "1.73",
+      "riskCategory": "II",
+      "siteClass": "Default",
+      "title": "Havenland"
+    }
+  },
+  "response": "Location [1.73, 45.62] out of bounds"
+}

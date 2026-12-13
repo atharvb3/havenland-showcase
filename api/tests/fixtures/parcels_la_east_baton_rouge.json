@@ -1,0 +1,74 @@
+{
+ "type": "FeatureCollection",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "EPSG:4326"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": 20867,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -91.0998405358689,
+       30.6038942916612
+      ],
+      [
+       -91.0998324780594,
+       30.6024945941544
+      ],
+      [
+       -91.0998624557338,
+       30.5967173460288
+      ],
+      [
+       -91.101006654895,
+       30.596713882441
+      ],
+      [
+       -91.1009767249061,
+       30.6024943447543
+      ],
+      [
+       -91.1009848137841,
+       30.603896578743
+      ],
+      [
+       -91.0998405358689,
+       30.6038942916612
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ID": 20867,
+    "ID1": 21668,
+    "ASSESSMENT_NUM": "012-9030-4",
+    "PRONO": 1290304,
+    "PHYSICAL_ADDRESS": null,
+    "SUBDIVISION": "DAVIS, HARRISON ESTATE",
+    "LOT": "B",
+    "BLOCK": null,
+    "WARD_SECTION": "2-1",
+    "LEGAL_DESCRIPTION": "21.95 ACRES, AS LOT B OF HARRISON DAVIS ESTATE, SEC 58, T5S, R1E.",
+    "FLOOD_ZONE": "AE",
+    "STATUS": "AC",
+    "SUM_FAIR_MARKET_VALUE": 0,
+    "SUM_ASSESSED_VALUE": 1320,
+    "SUM_HOMESTEAD_EXEMPTION": 0,
+    "SUM_TOTAL_ASSESSMENT": 1320,
+    "SUM_LAND_VALUE": 1320,
+    "SUM_IMPROVEMENT_VALUE": null,
+    "SUM_LOT_VALUE": 0,
+    "SALE_YEAR": 2024,
+    "Shape__Area": 940112.6298828125,
+    "Shape__Length": 5942.8843763225295
+   }
+  }
+ ]
+}

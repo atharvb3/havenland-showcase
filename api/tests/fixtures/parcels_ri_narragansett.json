@@ -1,0 +1,101 @@
+{
+ "type": "FeatureCollection",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "EPSG:4326"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": 2860,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -71.4558382611407,
+       41.4303854973243
+      ],
+      [
+       -71.4557341543282,
+       41.4299304707488
+      ],
+      [
+       -71.4564965274234,
+       41.4300292249747
+      ],
+      [
+       -71.4566048431626,
+       41.4300432554217
+      ],
+      [
+       -71.456527135508,
+       41.4301800538581
+      ],
+      [
+       -71.4565665072192,
+       41.4303740305928
+      ],
+      [
+       -71.456088478592,
+       41.4303815493857
+      ],
+      [
+       -71.4558382611407,
+       41.4303854973243
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "FID": 2860,
+    "OBJECTID": 17852,
+    "Shape_Leng": 735.979381302,
+    "ParcelID": "D-53",
+    "PropertyID": "593",
+    "Map": "D",
+    "Block": " ",
+    "Lot": "53",
+    "LotCut": " ",
+    "Comments": " ",
+    "ParcelType": "PARCEL",
+    "ParcelOwne": "PRIVATE",
+    "ParcelInte": "FEE SIMPLE",
+    "UpdateDate": 1430784000000,
+    "Automation": "NON-COORDINATED COGO",
+    "Automati_1": "PARCEL LINEWORK ADJUSTED",
+    "Automati_2": "COGO'ed per Survey 2013-00000057 and 2011 RIDEM",
+    "Editor": "AppGeo",
+    "SourceID": "\\Plans\\2013-00000057.pdf",
+    "SourceType": "SURVEY",
+    "SourceDate": 1372636800000,
+    "StreetName": " ",
+    "ParcelArea": 0.69327,
+    "ParcelAr_1": "AC",
+    "GISArea": 0.693247146353,
+    "GISAreaUni": "AcC",
+    "MapDiffere": 2.2853647104e-05,
+    "MapDiffPct": 3.29650022415e-05,
+    "LocationID": " ",
+    "Location_1": " ",
+    "CommonName": " ",
+    "Subdivison": "Hopewell Plat",
+    "CondoAssoc": " ",
+    "OtherDistr": " ",
+    "CAMAMatch": "MATCH",
+    "EntityID": " ",
+    "AddressNum": "41",
+    "CondoUnit": " ",
+    "Shape__Area": 30197.72490310669,
+    "Shape__Length": 735.9793812981666,
+    "GlobalID": "d5c76ba1-0afa-47cb-94d6-f20302f5b58f",
+    "CreationDate": 1773671982134,
+    "Creator": "OliviaKoch4",
+    "EditDate": 1773671982134,
+    "Editor_1": "OliviaKoch4"
+   }
+  }
+ ]
+}

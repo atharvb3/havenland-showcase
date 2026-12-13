@@ -1,0 +1,4 @@
+multiple_license_ind,lastname_primary,firstname_secondary,name_suffix,lic_number,lic_type,lic_status,lic_effective_date,lic_expiration_date,original_date_of_license,related_lic_number,related_lastname_primary,related_firstname_secondary,related_name_suffix,related_lic_type,address_1,address_2,city,state,zip_code,foreign_nation,foreign_postal_info,county_name,restricted_flag,ethics_and_agency_ind
+N,SMITH3,ALEX,,00054705,Salesperson,Licensed NBA,20221220,20261219,19690301,,,,,,1 MAIN ST,,SACRAMENTO,CA,95814,,,RIVERSIDE,N,N
+N,SMITH3,ALEX,,00054705,Salesperson,Licensed NBA,20221220,20261219,19690301,,,,,,1 MAIN ST,,SACRAMENTO,CA,95814,,,RIVERSIDE,N,N
+N,SMITH4,ALEX,,00129114,Salesperson,Licensed,20260318,20300317,19700406,01481919,EXAMPLE,,,Corporation,1 MAIN ST,,SACRAMENTO,CA,95814,,,SAN DIEGO,N,N

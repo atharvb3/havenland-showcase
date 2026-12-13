@@ -1,0 +1,11 @@
+{
+ "features": [
+  {
+   "attributes": {
+    "ZONING": "INC",
+    "ZONE_USE": "INC",
+    "ZONE_DENSE": " "
+   }
+  }
+ ]
+}

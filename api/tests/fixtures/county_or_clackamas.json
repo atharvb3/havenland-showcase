@@ -1,0 +1,86 @@
+{
+ "type": "FeatureCollection",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "EPSG:4326"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": 13363,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.547972439347,
+       45.1216000767888
+      ],
+      [
+       -122.548030296616,
+       45.116833122721
+      ],
+      [
+       -122.557745897932,
+       45.1167709442649
+      ],
+      [
+       -122.558818952655,
+       45.1167640265165
+      ],
+      [
+       -122.558762427838,
+       45.1216087407301
+      ],
+      [
+       -122.558762444624,
+       45.1216111446958
+      ],
+      [
+       -122.551168760687,
+       45.1216034620283
+      ],
+      [
+       -122.547972439347,
+       45.1216000767888
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 13363,
+    "MAPNUMBER": "52E22",
+    "MAPACRES": 112.04108183,
+    "PARCEL_NUMBER": "01109865",
+    "TLNO": "52E22  01200",
+    "SITUS_CITY": "MOLALLA",
+    "SITUS_ZIP": 97038,
+    "SITUS": "33726 S ADAMS RD",
+    "ASSESSEDVAL": 276993,
+    "BLDGVAL": 432910,
+    "LANDVAL": 768143,
+    "TOTALVAL": 1201053,
+    "BEDROOMS": 4,
+    "FULL_BATHS": 1,
+    "LANDCLASS": "551",
+    "FP_ACRES": 10.53,
+    "YEARBLT": 1900,
+    "YR_ASSESSED": null,
+    "SALE_PRICE": 0,
+    "DOC_DATE": "2016-09-26 00:00",
+    "DOC_NUMBER": "2016-065437",
+    "DOC_TYPE": "S ",
+    "LIVING_AREA": 2022,
+    "TAXCODE": "035007",
+    "JURNAME": "Clackamas County",
+    "LINK": "https://www.clackamas.us/",
+    "SITUS_FULL": "33726 S ADAMS RD, MOLALLA, 97038",
+    "TRACT": "024000",
+    "Shape__Area": 910799.328125,
+    "Shape__Length": 3918.9274386996044
+   }
+  }
+ ]
+}

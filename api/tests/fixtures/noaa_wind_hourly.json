@@ -1,0 +1,242 @@
+[
+{
+"DATE": "01-15T00:00:00",
+"STATION": "USW00023184",
+"HLY-WIND-2NDPCT": "    20.1",
+"HLY-WIND-1STPCT": "    42.9",
+"HLY-WIND-AVGSPD": "     5.6",
+"HLY-WIND-2NDDIR": "     6.0",
+"HLY-WIND-PCTCLM": "    14.8",
+"HLY-WIND-1STDIR": "     5.0"
+},
+{
+"DATE": "01-15T12:00:00",
+"STATION": "USW00023184",
+"HLY-WIND-2NDPCT": "    13.2",
+"HLY-WIND-1STPCT": "    32.0",
+"HLY-WIND-AVGSPD": "     6.8",
+"HLY-WIND-2NDDIR": "     8.0",
+"HLY-WIND-PCTCLM": "    15.2",
+"HLY-WIND-1STDIR": "     1.0"
+},
+{
+"DATE": "02-15T00:00:00",
+"STATION": "USW00023184",
+"HLY-WIND-2NDPCT": "    22.4",
+"HLY-WIND-1STPCT": "    42.9",
+"HLY-WIND-AVGSPD": "     6.2",
+"HLY-WIND-2NDDIR": "     6.0",
+"HLY-WIND-PCTCLM": "    10.0",
+"HLY-WIND-1STDIR": "     5.0"
+},
+{
+"DATE": "02-15T12:00:00",
+"STATION": "USW00023184",
+"HLY-WIND-2NDPCT": "    15.9",
+"HLY-WIND-1STPCT": "    19.2",
+"HLY-WIND-AVGSPD": "     8.5",
+"HLY-WIND-2NDDIR": "     6.0",
+"HLY-WIND-PCTCLM": "    11.9",
+"HLY-WIND-1STDIR": "     1.0"
+},
+{
+"DATE": "03-15T00:00:00",
+"STATION": "USW00023184",
+"HLY-WIND-2NDPCT": "    19.2",
+"HLY-WIND-1STPCT": "    47.1",
+"HLY-WIND-AVGSPD": "     6.4",
+"HLY-WIND-2NDDIR": "     6.0",
+"HLY-WIND-PCTCLM": "    10.9",
+"HLY-WIND-1STDIR": "     5.0"
+},
+{
+"DATE": "03-15T12:00:00",
+"STATION": "USW00023184",
+"HLY-WIND-2NDPCT": "    16.2",
+"HLY-WIND-1STPCT": "    23.0",
+"HLY-WIND-AVGSPD": "     9.5",
+"HLY-WIND-2NDDIR": "     1.0",
+"HLY-WIND-PCTCLM": "     5.0",
+"HLY-WIND-1STDIR": "     6.0"
+},
+{
+"DATE": "04-15T00:00:00",
+"STATION": "USW00023184",
+"HLY-WIND-2NDPCT": "    27.0",
+"HLY-WIND-1STPCT": "    44.1",
+"HLY-WIND-AVGSPD": "     6.7",
+"HLY-WIND-2NDDIR": "     6.0",
+"HLY-WIND-PCTCLM": "     8.7",
+"HLY-WIND-1STDIR": "     5.0"
+},
+{
+"DATE": "04-15T12:00:00",
+"STATION": "USW00023184",
+"HLY-WIND-2NDPCT": "    19.5",
+"HLY-WIND-1STPCT": "    27.2",
+"HLY-WIND-AVGSPD": "    11.5",
+"HLY-WIND-2NDDIR": "     5.0",
+"HLY-WIND-PCTCLM": "     5.6",
+"HLY-WIND-1STDIR": "     6.0"
+},
+{
+"DATE": "05-15T00:00:00",
+"STATION": "USW00023184",
+"HLY-WIND-2NDPCT": "    27.9",
+"HLY-WIND-1STPCT": "    49.3",
+"HLY-WIND-AVGSPD": "     6.7",
+"HLY-WIND-2NDDIR": "     6.0",
+"HLY-WIND-PCTCLM": "     9.4",
+"HLY-WIND-1STDIR": "     5.0"
+},
+{
+"DATE": "05-15T12:00:00",
+"STATION": "USW00023184",
+"HLY-WIND-2NDPCT": "    28.8",
+"HLY-WIND-1STPCT": "    29.2",
+"HLY-WIND-AVGSPD": "    11.6",
+"HLY-WIND-2NDDIR": "     6.0",
+"HLY-WIND-PCTCLM": "     3.1",
+"HLY-WIND-1STDIR": "     5.0"
+},
+{
+"DATE": "06-15T00:00:00",
+"STATION": "USW00023184",
+"HLY-WIND-2NDPCT": "    26.6",
+"HLY-WIND-1STPCT": "    58.4",
+"HLY-WIND-AVGSPD": "     7.0",
+"HLY-WIND-2NDDIR": "     6.0",
+"HLY-WIND-PCTCLM": "     6.5",
+"HLY-WIND-1STDIR": "     5.0"
+},
+{
+"DATE": "06-15T12:00:00",
+"STATION": "USW00023184",
+"HLY-WIND-2NDPCT": "    30.3",
+"HLY-WIND-1STPCT": "    40.2",
+"HLY-WIND-AVGSPD": "    11.6",
+"HLY-WIND-2NDDIR": "     5.0",
+"HLY-WIND-PCTCLM": "     2.7",
+"HLY-WIND-1STDIR": "     6.0"
+},
+{
+"DATE": "07-15T00:00:00",
+"STATION": "USW00023184",
+"HLY-WIND-2NDPCT": "    22.5",
+"HLY-WIND-1STPCT": "    52.2",
+"HLY-WIND-AVGSPD": "     6.3",
+"HLY-WIND-2NDDIR": "     6.0",
+"HLY-WIND-PCTCLM": "     7.6",
+"HLY-WIND-1STDIR": "     5.0"
+},
+{
+"DATE": "07-15T12:00:00",
+"STATION": "USW00023184",
+"HLY-WIND-2NDPCT": "    19.4",
+"HLY-WIND-1STPCT": "    29.3",
+"HLY-WIND-AVGSPD": "     8.5",
+"HLY-WIND-2NDDIR": "     5.0",
+"HLY-WIND-PCTCLM": "     7.0",
+"HLY-WIND-1STDIR": "     6.0"
+},
+{
+"DATE": "08-15T00:00:00",
+"STATION": "USW00023184",
+"HLY-WIND-2NDPCT": "    18.8",
+"HLY-WIND-1STPCT": "    53.9",
+"HLY-WIND-AVGSPD": "     6.0",
+"HLY-WIND-2NDDIR": "     6.0",
+"HLY-WIND-PCTCLM": "    12.3",
+"HLY-WIND-1STDIR": "     5.0"
+},
+{
+"DATE": "08-15T12:00:00",
+"STATION": "USW00023184",
+"HLY-WIND-2NDPCT": "    19.4",
+"HLY-WIND-1STPCT": "    20.0",
+"HLY-WIND-AVGSPD": "     7.5",
+"HLY-WIND-2NDDIR": "     6.0",
+"HLY-WIND-PCTCLM": "     9.2",
+"HLY-WIND-1STDIR": "     5.0"
+},
+{
+"DATE": "09-15T00:00:00",
+"STATION": "USW00023184",
+"HLY-WIND-2NDPCT": "    17.7",
+"HLY-WIND-1STPCT": "    58.6",
+"HLY-WIND-AVGSPD": "     6.4",
+"HLY-WIND-2NDDIR": "     6.0",
+"HLY-WIND-PCTCLM": "     8.8",
+"HLY-WIND-1STDIR": "     5.0"
+},
+{
+"DATE": "09-15T12:00:00",
+"STATION": "USW00023184",
+"HLY-WIND-2NDPCT": "    19.4",
+"HLY-WIND-1STPCT": "    23.0",
+"HLY-WIND-AVGSPD": "     8.9",
+"HLY-WIND-2NDDIR": "     6.0",
+"HLY-WIND-PCTCLM": "     9.2",
+"HLY-WIND-1STDIR": "     5.0"
+},
+{
+"DATE": "10-15T00:00:00",
+"STATION": "USW00023184",
+"HLY-WIND-2NDPCT": "    17.7",
+"HLY-WIND-1STPCT": "    57.1",
+"HLY-WIND-AVGSPD": "     5.9",
+"HLY-WIND-2NDDIR": "     6.0",
+"HLY-WIND-PCTCLM": "    11.9",
+"HLY-WIND-1STDIR": "     5.0"
+},
+{
+"DATE": "10-15T12:00:00",
+"STATION": "USW00023184",
+"HLY-WIND-2NDPCT": "    14.9",
+"HLY-WIND-1STPCT": "    18.6",
+"HLY-WIND-AVGSPD": "     8.3",
+"HLY-WIND-2NDDIR": "     6.0",
+"HLY-WIND-PCTCLM": "    10.8",
+"HLY-WIND-1STDIR": "     4.0"
+},
+{
+"DATE": "11-15T00:00:00",
+"STATION": "USW00023184",
+"HLY-WIND-2NDPCT": "    20.1",
+"HLY-WIND-1STPCT": "    50.7",
+"HLY-WIND-AVGSPD": "     5.9",
+"HLY-WIND-2NDDIR": "     6.0",
+"HLY-WIND-PCTCLM": "    11.9",
+"HLY-WIND-1STDIR": "     5.0"
+},
+{
+"DATE": "11-15T12:00:00",
+"STATION": "USW00023184",
+"HLY-WIND-2NDPCT": "    14.1",
+"HLY-WIND-1STPCT": "    26.8",
+"HLY-WIND-AVGSPD": "     7.4",
+"HLY-WIND-2NDDIR": "     5.0",
+"HLY-WIND-PCTCLM": "    12.0",
+"HLY-WIND-1STDIR": "     1.0"
+},
+{
+"DATE": "12-15T00:00:00",
+"STATION": "USW00023184",
+"HLY-WIND-2NDPCT": "    18.1",
+"HLY-WIND-1STPCT": "    43.6",
+"HLY-WIND-AVGSPD": "     5.8",
+"HLY-WIND-2NDDIR": "     6.0",
+"HLY-WIND-PCTCLM": "    14.5",
+"HLY-WIND-1STDIR": "     5.0"
+},
+{
+"DATE": "12-15T12:00:00",
+"STATION": "USW00023184",
+"HLY-WIND-2NDPCT": "    17.9",
+"HLY-WIND-1STPCT": "    29.5",
+"HLY-WIND-AVGSPD": "     7.3",
+"HLY-WIND-2NDDIR": "     8.0",
+"HLY-WIND-PCTCLM": "    13.8",
+"HLY-WIND-1STDIR": "     1.0"
+}
+]

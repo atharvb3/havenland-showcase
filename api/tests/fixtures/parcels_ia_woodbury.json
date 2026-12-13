@@ -1,0 +1,108 @@
+{
+ "type": "FeatureCollection",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "EPSG:4326"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": 15990,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -95.9464753483485,
+       42.4509771272555
+      ],
+      [
+       -95.9464797991087,
+       42.4473374215958
+      ],
+      [
+       -95.9513709271936,
+       42.4473625542434
+      ],
+      [
+       -95.9513666686877,
+       42.4509961208778
+      ],
+      [
+       -95.9464753483485,
+       42.4509771272555
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 15990,
+    "Name": "884410400001",
+    "StatedArea": null,
+    "IsSeed": 0,
+    "PBAID": null,
+    "TSCID": null,
+    "PIN": "884410400001",
+    "parcel": "792465",
+    "addr_num": "",
+    "addr_unit": "",
+    "addr_city": "",
+    "deed_roll": "711",
+    "deed_image": "4904",
+    "sale_price": 0,
+    "sale_ratio": 0,
+    "nutc": "",
+    "sales_date": "",
+    "contr_roll": "",
+    "legal": "NWSE 10-88-44",
+    "land_class": "A",
+    "tax_dist": "56",
+    "addition": "",
+    "occupancy": "000",
+    "land_sq_ft": 1742400,
+    "land_acres": 40,
+    "con_tax": 1347,
+    "net_tax": 1264,
+    "ZONING": "AP - AGRICULTURAL PRESERVATION",
+    "CreatedByRecord": "{B098DB88-3962-468A-9222-FCE063663C35}",
+    "RetiredByRecord": null,
+    "StatedAreaUnit": null,
+    "CalculatedArea": null,
+    "MiscloseRatio": null,
+    "MiscloseDistance": null,
+    "created_user": "VO89265",
+    "created_date": 1688161731000,
+    "last_edited_user": "VO89265",
+    "last_edited_date": 1689371185000,
+    "VALIDATIONSTATUS": 2,
+    "OBJECTID_2": 15919,
+    "city1_county2": "2",
+    "pin_2": "884410400001",
+    "addr_stname": "",
+    "addr_township": "Wolf Creek          ",
+    "photo_sketch": "https://beacon.schneidercorp.com/Application.aspx?AppID=10&PageTypeID=4&KeyValue=884410400001",
+    "deed_filed_date": "2010-08-09",
+    "contr_filed_date": "",
+    "contr_image": "",
+    "vcs_recording": "",
+    "land_class_descr": "Ag_Land",
+    "tax_dist_descr": "WOLF CREEK WDBY CENTRAL COMM",
+    "addition_descr": "",
+    "occupancy_descr": "UNKNOWN",
+    "school_district": "WOODBURY CENTRAL",
+    "school_dist": "309",
+    "school_dist_descr": "WOLF CREEK WDBY CENTRAL COMM",
+    "hmstd_app_date": -2208988799000,
+    "hmstd_app_date_conv": "",
+    "military_app_date": -2208988799000,
+    "military_app_date_conv": "",
+    "ExcemptionNumber": 0,
+    "ExcemptionCode": "",
+    "Shape__Area": 1749478.45703125,
+    "Shape__Length": 5290.760966507479
+   }
+  }
+ ]
+}

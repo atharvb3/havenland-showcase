@@ -1,0 +1,237 @@
+{
+ "type": "FeatureCollection",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "EPSG:4326"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -112.526828425422,
+       34.6832915422246
+      ],
+      [
+       -112.52692099232,
+       34.6832892079526
+      ],
+      [
+       -112.526924875737,
+       34.6833943491119
+      ],
+      [
+       -112.526832308839,
+       34.6833966819036
+      ],
+      [
+       -112.526828425422,
+       34.6832915422246
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "BUILD_ID": 52549925,
+    "OCC_CLS": "Residential",
+    "PRIM_OCC": "Single Family Dwelling",
+    "OUTBLDG": null,
+    "HEIGHT": null,
+    "SQMETERS": 99.0003,
+    "SOURCE": "ORNL",
+    "IMAGE_DATE": 1727136000000,
+    "PROD_DATE": 1750118400000,
+    "VAL_METHOD": "Spatial Intersect"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -112.53257194343,
+       34.6795123657129
+      ],
+      [
+       -112.532631557428,
+       34.6794160348688
+      ],
+      [
+       -112.532748166837,
+       34.6794652806943
+      ],
+      [
+       -112.532688553737,
+       34.6795616107425
+      ],
+      [
+       -112.53257194343,
+       34.6795123657129
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "BUILD_ID": 52547470,
+    "OCC_CLS": "Residential",
+    "PRIM_OCC": "Single Family Dwelling",
+    "OUTBLDG": null,
+    "HEIGHT": null,
+    "SQMETERS": 144.0004,
+    "SOURCE": "ORNL",
+    "IMAGE_DATE": 1727136000000,
+    "PROD_DATE": 1750118400000,
+    "VAL_METHOD": "Spatial Intersect"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -112.528155577558,
+       34.6826897351792
+      ],
+      [
+       -112.528031233654,
+       34.6827755970773
+      ],
+      [
+       -112.527994111674,
+       34.6827389133135
+      ],
+      [
+       -112.528118455577,
+       34.6826530499
+      ],
+      [
+       -112.528155577558,
+       34.6826897351792
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "BUILD_ID": 52549445,
+    "OCC_CLS": "Residential",
+    "PRIM_OCC": "Single Family Dwelling",
+    "OUTBLDG": null,
+    "HEIGHT": null,
+    "SQMETERS": 78.74914,
+    "SOURCE": "ORNL",
+    "IMAGE_DATE": 1727136000000,
+    "PROD_DATE": 1750118400000,
+    "VAL_METHOD": "Spatial Intersect"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -112.531564065122,
+       34.6845041492147
+      ],
+      [
+       -112.531556938787,
+       34.6845374409049
+      ],
+      [
+       -112.5315972426,
+       34.6845433282046
+      ],
+      [
+       -112.531570163784,
+       34.6846698400418
+      ],
+      [
+       -112.531344463866,
+       34.6846368749021
+      ],
+      [
+       -112.531370117954,
+       34.6845170222396
+      ],
+      [
+       -112.531418480554,
+       34.6845240862621
+      ],
+      [
+       -112.531427034312,
+       34.6844841353395
+      ],
+      [
+       -112.531564065122,
+       34.6845041492147
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "BUILD_ID": 52550794,
+    "OCC_CLS": "Residential",
+    "PRIM_OCC": "Single Family Dwelling",
+    "OUTBLDG": null,
+    "HEIGHT": null,
+    "SQMETERS": 343.6879,
+    "SOURCE": "ORNL",
+    "IMAGE_DATE": 1727136000000,
+    "PROD_DATE": 1750118400000,
+    "VAL_METHOD": "Spatial Intersect"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -112.533682951027,
+       34.6780509683481
+      ],
+      [
+       -112.533810815428,
+       34.6780743598211
+      ],
+      [
+       -112.533800197341,
+       34.6781139710611
+      ],
+      [
+       -112.533672333839,
+       34.6780905788606
+      ],
+      [
+       -112.533682951027,
+       34.6780509683481
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "BUILD_ID": 52546684,
+    "OCC_CLS": "Residential",
+    "PRIM_OCC": "Single Family Dwelling",
+    "OUTBLDG": null,
+    "HEIGHT": null,
+    "SQMETERS": 53.99949,
+    "SOURCE": "ORNL",
+    "IMAGE_DATE": 1727136000000,
+    "PROD_DATE": 1750118400000,
+    "VAL_METHOD": "Unverified"
+   }
+  }
+ ]
+}

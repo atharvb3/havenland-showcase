@@ -1,0 +1,54 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "id": 3849,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.79690819780652,
+       44.70067457956148
+      ],
+      [
+       -122.8042519512828,
+       44.70066235930547
+      ],
+      [
+       -122.80423149453748,
+       44.69588084527103
+      ],
+      [
+       -122.79684415721549,
+       44.69593390192609
+      ],
+      [
+       -122.79690819780652,
+       44.70067457956148
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 3849,
+    "PIN": "10S01W15  00400",
+    "ACTNUM": 28981,
+    "TXID": "28981",
+    "TaxlotAcre": 75.34,
+    "ACRES": "75.34",
+    "ZONING": "EFU",
+    "taxmap_link": "https://secure.co.linn.or.us/Maptiffs/10s-01w/101W15.tif",
+    "GlobalID": "{9F913F22-A044-4BFA-A79B-886ABEEEE1CF}",
+    "created_user": "SQLMGMT",
+    "created_date": 1793266267000,
+    "last_edited_user": "SQLMGMT",
+    "last_edited_date": 1793266267000,
+    "DATECHGD": 1224710004000,
+    "Shape.STArea()": 3324323.236809904,
+    "Shape.STLength()": 7301.967253599956
+   }
+  }
+ ]
+}

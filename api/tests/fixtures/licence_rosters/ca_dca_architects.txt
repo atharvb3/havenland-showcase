@@ -1,0 +1,3 @@
+Agency Name	License Type	Speciality Code	License Number	Indiv/Org	Org/Last Name	First Name	Middle Name	Suffix	Address Line 1	Address Line 2	City	County	State	Zip	Country	Original Issue Date	Expiration Date	School	Year Graduated	Degree	License Status
+California Architects Board	Business Entity (dummy)		2950	O	EXAMPLE ARCHITECTS INC				1 MAIN ST		SACRAMENTO	Orange	CA	95814		05-05-2003	05-05-2024				Delinquent
+California Architects Board	Architect		2950	I	SMITH6	ALEX			1 MAIN ST		SACRAMENTO	Orange	CA	95814		04-20-1960	05-31-2027				Active

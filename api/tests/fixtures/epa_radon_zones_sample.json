@@ -1,0 +1,53 @@
+{
+ "data": [
+  {
+   "County,State": "UNITED STATES",
+   "COUNTY LABEL": "no data",
+   "STATE": "no data",
+   "Region": ".",
+   "Zone": "."
+  },
+  {
+   "County,State": "ARIZONA",
+   "COUNTY LABEL": "no data",
+   "STATE": "no data",
+   "Region": ".",
+   "Zone": "."
+  },
+  {
+   "County,State": "Coconino, AZ",
+   "COUNTY LABEL": "Coconino County",
+   "STATE": "Arizona",
+   "Region": "9",
+   "Zone": "2"
+  },
+  {
+   "County,State": "Yavapai, AZ",
+   "COUNTY LABEL": "Yavapai County",
+   "STATE": "Arizona",
+   "Region": "9",
+   "Zone": "2"
+  },
+  {
+   "County,State": "Baxter, AR",
+   "COUNTY LABEL": "Baxter County",
+   "STATE": "Arkansas",
+   "Region": "6",
+   "Zone": "2"
+  },
+  {
+   "County,State": "Gallatin, MT",
+   "COUNTY LABEL": "Gallatin County",
+   "STATE": "Montana",
+   "Region": "8",
+   "Zone": "1"
+  },
+  {
+   "County,State": "Alexandria, VA",
+   "COUNTY LABEL": "Alexandria, VA",
+   "STATE": "VA-CITY",
+   "Region": ".",
+   "Zone": "3"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "id": 12123,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -84.61954060488831,
+       38.359555646967365
+      ],
+      [
+       -84.61980521465667,
+       38.3619894678952
+      ],
+      [
+       -84.62053968499293,
+       38.362066252983944
+      ],
+      [
+       -84.62086628962167,
+       38.36209781035714
+      ],
+      [
+       -84.62057882633863,
+       38.35947545055222
+      ],
+      [
+       -84.61954060488831,
+       38.359555646967365
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "gscrep.DBO.Parcels_P.OBJECTID": 12123,
+    "gscrep.DBO.Parcels_P.GIS_MapID": "101-00-007.000",
+    "gscrep.DBO.Parcels_P.Acres": 6.35,
+    "gscrep.DBO.Parcels_P.GlobalID": "{3826C9F7-58FE-4E17-AFB7-D5818E428C3D}",
+    "gscrep.DBO.Parcels_P.FacilityID": "12123",
+    "gscrep.DBO.Parcels_P.Edited": 1791984977000,
+    "gscrep.DBO.Parcels_P.L_FacilityID": null,
+    "gscrep.DBO.PVAOwnership.OBJECTID": 6431709,
+    "gscrep.DBO.PVAOwnership.MapNumber": "101-00-007.000",
+    "gscrep.DBO.PVAOwnership.Class": "2",
+    "gscrep.DBO.PVAOwnership.Complete_A": "INDIAN CREEK RD",
+    "gscrep.DBO.PVAOwnership.YearBuilt": "",
+    "gscrep.DBO.PVAOwnership.DeedBook": "329/453",
+    "gscrep.DBO.PVAOwnership.DeedPage": null,
+    "gscrep.DBO.PVAOwnership.SalePrice": 1,
+    "gscrep.DBO.PVAOwnership.SaleDate": "01/27/2010",
+    "gscrep.DBO.PVAOwnership.Description": "FARM",
+    "gscrep.DBO.PVAOwnership.TaxDist": "00",
+    "gscrep.DBO.PVAOwnership.Acre_PVA": 6.5,
+    "gscrep.DBO.PVAOwnership.PlatRef": "",
+    "gscrep.DBO.PVAOwnership.Lot": "15",
+    "gscrep.DBO.PVAOwnership.Block": "",
+    "gscrep.DBO.PVAOwnership.Phase": "",
+    "gscrep.DBO.PVAOwnership.Unit": "",
+    "gscrep.DBO.PVAOwnership.Section_": "",
+    "gscrep.DBO.PVAOwnership.FacilityID": null,
+    "gscrep.DBO.PVAOwnership.sqft": 0,
+    "gscrep.DBO.PVAOwnership.fcv": 97500,
+    "gscrep.DBO.PVAOwnership.res_land": 0,
+    "gscrep.DBO.PVAOwnership.farm_land": 97500,
+    "gscrep.DBO.PVAOwnership.com_land": 0,
+    "gscrep.DBO.PVAOwnership.exempt_land": 0,
+    "gscrep.DBO.Parcels_P.Zone": "A-1",
+    "Shape.area": 276784.5038653642,
+    "Shape.len": 2454.0253159269805
+   }
+  }
+ ]
+}

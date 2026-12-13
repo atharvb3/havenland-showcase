@@ -1,0 +1,153 @@
+{
+ "type": "FeatureCollection",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "EPSG:4326"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": 39252,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -88.7992857731739,
+       39.9504945341003
+      ],
+      [
+       -88.7992538183327,
+       39.9457844952882
+      ],
+      [
+       -88.8033441173518,
+       39.9457762207211
+      ],
+      [
+       -88.803344257086,
+       39.9457915104157
+      ],
+      [
+       -88.8033769406492,
+       39.9494401795598
+      ],
+      [
+       -88.8033933556435,
+       39.9512715807814
+      ],
+      [
+       -88.8032756528835,
+       39.9512721957577
+      ],
+      [
+       -88.8032912437014,
+       39.953013530807
+      ],
+      [
+       -88.7992952291344,
+       39.9530392418815
+      ],
+      [
+       -88.7992857731739,
+       39.9504945341003
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "FID": 39252,
+    "GlobalID": "{3E23C73C-CB27-40C1-AF4C-724A7B4A9702}",
+    "Name": "09-07-100-003",
+    "CreatedByR": "{D73AF44A-1360-4F1D-B0CE-EDBC16FDF731}",
+    "RetiredByR": " ",
+    "StatedArea": 64.51,
+    "StatedAr_1": 109402,
+    "Calculated": 0,
+    "MiscloseRa": 100000,
+    "MiscloseDi": 0.00168072,
+    "IsSeed": 0,
+    "created_us": " ",
+    "created_da": null,
+    "last_edite": "JWATSON",
+    "last_edi_1": 1589932800000,
+    "VALIDATION": 2,
+    "Type": 7,
+    "LegalStart": null,
+    "LegalEndDa": null,
+    "Accuracy": 4,
+    "Unclosed": 0,
+    "MiscloseBe": 359.30364789,
+    "BacksightB": 0.047479,
+    "Conveyance": " ",
+    "Conveyan_1": " ",
+    "SimConDivT": " ",
+    "BlockDesig": " ",
+    "Encumbranc": " ",
+    "SeparatedR": " ",
+    "HistoryTyp": " ",
+    "FloorDesig": 0,
+    "PrincipalM": " ",
+    "TownshipNu": " ",
+    "TownshipFr": " ",
+    "TownshipDi": " ",
+    "RangeNumbe": " ",
+    "RangeFract": " ",
+    "RangeDirec": " ",
+    "TownshipDu": " ",
+    "PLSSID": " ",
+    "FirstDivis": " ",
+    "FirstDiv_1": " ",
+    "SecondDivi": " ",
+    "SecondDi_1": " ",
+    "SecondDi_2": " ",
+    "SpecialSur": " ",
+    "SpecialS_1": " ",
+    "SpecialS_2": " ",
+    "SpecialS_3": " ",
+    "PIN": "09-07-100-003",
+    "Twp": 0,
+    "Sect": 0,
+    "Blk": 0,
+    "PARC": 0,
+    "CRTOPO_ID": 0,
+    "TNUM": 0,
+    "RNUM": 0,
+    "TDIR": " ",
+    "RDIR": " ",
+    "MERIDIAN": 0,
+    "Calculat_1": 69.16565041,
+    "Angle": 0,
+    "FlipAngle": 180,
+    "VerticalAl": 2,
+    "Horizontal": 0,
+    "StatedAr_2": 64.51,
+    "OriginalFe": 128225,
+    "OriginalSt": "64.51",
+    "TSC_ID": 0,
+    "Shape__Are": 3012845.97266,
+    "Shape__Len": 7579.23489688,
+    "PBA_NUM": "0907100003",
+    "ParcelNumb": "18-09-07-100-003",
+    "AlternateP": "09-07-100-003",
+    "SiteAddres": "00000",
+    "SectionLot": "07",
+    "RangeBlock": "4E",
+    "LegalTowns": "17",
+    "RangeBlo_1": 4,
+    "LegalTow_1": 17,
+    "LegalDescr": "W1/2 NW1/4                    ~(EX E487)                    ~",
+    "TaxCode": 18322,
+    "Acreage": 64.51,
+    "UseCode": 21,
+    "Subdivisio": " ",
+    "TownshipNa": "WHITMORE",
+    "Zoning": "A-1",
+    "Shape__Area": 3012845.972595215,
+    "Shape__Length": 7579.234896875055
+   }
+  }
+ ]
+}

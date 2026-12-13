@@ -1,0 +1,58 @@
+{
+ "name": "ASCE7-22 Web Services",
+ "request": {
+  "referenceDocument": "ASCE7-22",
+  "status": "success",
+  "date": "2026-10-25T23:28:03Z",
+  "url": "https://earthquake.usgs.gov/ws/building-codes/asce7-22/calculate?latitude=34.62&longitude=-112.31&riskCategory=II&siteClass=Default&title=Havenland",
+  "parameters": {
+   "title": "Havenland",
+   "riskCategory": "II",
+   "siteClass": "DEFAULT",
+   "latitude": 34.62,
+   "longitude": -112.31
+  }
+ },
+ "response": {
+  "data": {
+   "pgam": 0.19,
+   "sms": 0.48,
+   "sm1": 0.25,
+   "sds": 0.32,
+   "sd1": 0.17,
+   "sdc": "C",
+   "ss": 0.34,
+   "s1": 0.092,
+   "tl": 6,
+   "ts": 0.519,
+   "t0": 0.104,
+   "cv": null
+  },
+  "metadata": {
+   "spatialInterpolationMethod": "linearloglinear",
+   "modelVersion": "v5.0.x",
+   "pgadPercentileFactor": null,
+   "pgadFloor": null,
+   "vs30": 260,
+   "sadFloor": null,
+   "sadPercentileFactor": null,
+   "maxDirectionFactor": null
+  }
+ },
+ "metadata": {
+  "repositories": [
+   {
+    "projectName": "erp-design-ws",
+    "url": "https://code.usgs.gov/ghsc/erp/erp-design-ws.git",
+    "version": "1.2.4",
+    "gitHash": "2cd90b001f1b659a44b11a1f059998709d8d8e53"
+   },
+   {
+    "projectName": "nshmp-utils-py",
+    "url": "https://code.usgs.gov/ghsc/nshmp/nshmp-utils-py",
+    "version": "1.3.0",
+    "gitHash": "82bbe7b36feb6a9e28686b3ee43dfa2d2af1d8c6"
+   }
+  ]
+ }
+}

@@ -1,0 +1,242 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "id": 36840706,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -124.35804509995107,
+       42.57442469898485
+      ],
+      [
+       -124.36285900030688,
+       42.57439509873914
+      ],
+      [
+       -124.36283469961351,
+       42.570896599089224
+      ],
+      [
+       -124.36764339969544,
+       42.57086329915098
+      ],
+      [
+       -124.3676139003646,
+       42.56736109926162
+      ],
+      [
+       -124.36281030035887,
+       42.5673980988358
+      ],
+      [
+       -124.35800679989953,
+       42.56743489940243
+      ],
+      [
+       -124.35802589959931,
+       42.57092979912366
+      ],
+      [
+       -124.35804509995107,
+       42.57442469898485
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 36840706,
+    "CurryTaxlots_MapTaxlot": "3514-00  -01100-00",
+    "CurryTaxlots_MapNumber": "35S14W",
+    "CurryTaxlots_Taxlot": "1100",
+    "CurryTaxlots_ORTaxlot": "0835.00S14.00W0000--000001100",
+    "CurryAssessmentRollExport_Property": "M31829",
+    "CurryAssessmentRollExport_Situs_addr": "96059 EUCHRE CREEK RD ",
+    "CurryAssessmentRollExport_Situs_City": "GOLD BEACH",
+    "CurryAssessmentRollExport_Situs_State": "OR",
+    "CurryAssessmentRollExport_Situs_Zip": 97444,
+    "CurryAssessmentRollExport_P_class": "5019",
+    "CurryAssessmentRollExport_Co_Prop_Cls": 19,
+    "CurryAssessmentRollExport_Code_Area": "12-4",
+    "CurryAssessmentRollExport_Exemptions": null,
+    "CurryAssessmentRollExport_Curr_Ex_Val": 0,
+    "CurryAssessmentRollExport_Roll_Land_Mkt": 0,
+    "CurryAssessmentRollExport_Roll_Total_Imp": 40370,
+    "CurryAssessmentRollExport_Roll_Rmv_Value": 40370,
+    "CurryAssessmentRollExport_Roll_Use_Value": 0,
+    "CurryAssessmentRollExport_Roll_Assd_Val": 40370,
+    "CurryAssessmentRollExport_Current_Levy": 397.86,
+    "CurryAssessmentRollExport_Ca_rate": 9.6695,
+    "CurryAssessmentRollExport_Yrblt": 1991,
+    "CurryAssessmentRollExport_Living_Area": 1612,
+    "CurryAssessmentRollExport_Prop_Code": "MD5",
+    "CurryAssessmentRollExport_Tot_Acres": null,
+    "CurryAssessmentRollExport_Deed_Date": 1758870000000,
+    "CurryAssessmentRollExport_Sale_Price": 100000,
+    "CurryAssessmentRollExport_F1st_Inst": null,
+    "CurryAssessmentRollExport_Deed_Type_": null
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 36840707,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -124.35804509995107,
+       42.57442469898485
+      ],
+      [
+       -124.36285900030688,
+       42.57439509873914
+      ],
+      [
+       -124.36283469961351,
+       42.570896599089224
+      ],
+      [
+       -124.36764339969544,
+       42.57086329915098
+      ],
+      [
+       -124.3676139003646,
+       42.56736109926162
+      ],
+      [
+       -124.36281030035887,
+       42.5673980988358
+      ],
+      [
+       -124.35800679989953,
+       42.56743489940243
+      ],
+      [
+       -124.35802589959931,
+       42.57092979912366
+      ],
+      [
+       -124.35804509995107,
+       42.57442469898485
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 36840707,
+    "CurryTaxlots_MapTaxlot": "3514-00  -01100-00",
+    "CurryTaxlots_MapNumber": "35S14W",
+    "CurryTaxlots_Taxlot": "1100",
+    "CurryTaxlots_ORTaxlot": "0835.00S14.00W0000--000001100",
+    "CurryAssessmentRollExport_Property": "R16262",
+    "CurryAssessmentRollExport_Situs_addr": "96071 EUCHRE CREEK RD ",
+    "CurryAssessmentRollExport_Situs_City": "GOLD BEACH",
+    "CurryAssessmentRollExport_Situs_State": "OR",
+    "CurryAssessmentRollExport_Situs_Zip": 97444,
+    "CurryAssessmentRollExport_P_class": "541",
+    "CurryAssessmentRollExport_Co_Prop_Cls": 541,
+    "CurryAssessmentRollExport_Code_Area": "12-4",
+    "CurryAssessmentRollExport_Exemptions": null,
+    "CurryAssessmentRollExport_Curr_Ex_Val": 0,
+    "CurryAssessmentRollExport_Roll_Land_Mkt": 0,
+    "CurryAssessmentRollExport_Roll_Total_Imp": 8660,
+    "CurryAssessmentRollExport_Roll_Rmv_Value": 314300,
+    "CurryAssessmentRollExport_Roll_Use_Value": 305640,
+    "CurryAssessmentRollExport_Roll_Assd_Val": 21310,
+    "CurryAssessmentRollExport_Current_Levy": 294.28,
+    "CurryAssessmentRollExport_Ca_rate": 9.6695,
+    "CurryAssessmentRollExport_Yrblt": 2005,
+    "CurryAssessmentRollExport_Living_Area": 0,
+    "CurryAssessmentRollExport_Prop_Code": "MD5",
+    "CurryAssessmentRollExport_Tot_Acres": 10,
+    "CurryAssessmentRollExport_Deed_Date": null,
+    "CurryAssessmentRollExport_Sale_Price": null,
+    "CurryAssessmentRollExport_F1st_Inst": "92-00503BS",
+    "CurryAssessmentRollExport_Deed_Type_": null
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 36840708,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -124.35804509995107,
+       42.57442469898485
+      ],
+      [
+       -124.36285900030688,
+       42.57439509873914
+      ],
+      [
+       -124.36283469961351,
+       42.570896599089224
+      ],
+      [
+       -124.36764339969544,
+       42.57086329915098
+      ],
+      [
+       -124.3676139003646,
+       42.56736109926162
+      ],
+      [
+       -124.36281030035887,
+       42.5673980988358
+      ],
+      [
+       -124.35800679989953,
+       42.56743489940243
+      ],
+      [
+       -124.35802589959931,
+       42.57092979912366
+      ],
+      [
+       -124.35804509995107,
+       42.57442469898485
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 36840708,
+    "CurryTaxlots_MapTaxlot": "3514-00  -01100-00",
+    "CurryTaxlots_MapNumber": "35S14W",
+    "CurryTaxlots_Taxlot": "1100",
+    "CurryTaxlots_ORTaxlot": "0835.00S14.00W0000--000001100",
+    "CurryAssessmentRollExport_Property": "R17541",
+    "CurryAssessmentRollExport_Situs_addr": null,
+    "CurryAssessmentRollExport_Situs_City": null,
+    "CurryAssessmentRollExport_Situs_State": null,
+    "CurryAssessmentRollExport_Situs_Zip": null,
+    "CurryAssessmentRollExport_P_class": "541",
+    "CurryAssessmentRollExport_Co_Prop_Cls": 541,
+    "CurryAssessmentRollExport_Code_Area": "12-1",
+    "CurryAssessmentRollExport_Exemptions": null,
+    "CurryAssessmentRollExport_Curr_Ex_Val": 0,
+    "CurryAssessmentRollExport_Roll_Land_Mkt": 0,
+    "CurryAssessmentRollExport_Roll_Total_Imp": 0,
+    "CurryAssessmentRollExport_Roll_Rmv_Value": 749130,
+    "CurryAssessmentRollExport_Roll_Use_Value": 749130,
+    "CurryAssessmentRollExport_Roll_Assd_Val": 66650,
+    "CurryAssessmentRollExport_Current_Levy": 905.6,
+    "CurryAssessmentRollExport_Ca_rate": 8.9827,
+    "CurryAssessmentRollExport_Yrblt": null,
+    "CurryAssessmentRollExport_Living_Area": null,
+    "CurryAssessmentRollExport_Prop_Code": null,
+    "CurryAssessmentRollExport_Tot_Acres": 110,
+    "CurryAssessmentRollExport_Deed_Date": null,
+    "CurryAssessmentRollExport_Sale_Price": null,
+    "CurryAssessmentRollExport_F1st_Inst": "94-02919WD",
+    "CurryAssessmentRollExport_Deed_Type_": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "id": 76628,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -87.64993738086314,
+       30.501722070309583
+      ],
+      [
+       -87.65324035860209,
+       30.501713642986928
+      ],
+      [
+       -87.6533205565974,
+       30.49817851645298
+      ],
+      [
+       -87.65332685468584,
+       30.496509589273156
+      ],
+      [
+       -87.65333428105829,
+       30.49454124683489
+      ],
+      [
+       -87.64911492021993,
+       30.494589596812602
+      ],
+      [
+       -87.64906698521806,
+       30.498207957420856
+      ],
+      [
+       -87.64903154937504,
+       30.50088305818545
+      ],
+      [
+       -87.64903118106578,
+       30.50091057879642
+      ],
+      [
+       -87.64993613489985,
+       30.50090954085245
+      ],
+      [
+       -87.64993738086314,
+       30.501722070309583
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 76628,
+    "PIN": "29551",
+    "PINPAD": "029551",
+    "PID": "05-48-08-27-0-000-007.000",
+    "Shape.STArea()": 425180.915992435,
+    "Shape.STLength()": 2786.5463558844376,
+    "CalcAcre": 77.74,
+    "pcliID": 5528233,
+    "PPIN": 29551,
+    "PARCELID": "4808270000007000",
+    "TTV": 44594,
+    "TAV": 5200,
+    "TimberAcres": null,
+    "UserValue": 37094,
+    "TaxDist": "02",
+    "FLAG1": null,
+    "FLAG2": null,
+    "FLAG3": null,
+    "FLAG4": null,
+    "FLAG5": null,
+    "FLAG6": null,
+    "SitusAddID": null,
+    "SitusAddName": "COUNTY RD 36",
+    "SitusAddNumber": 21770,
+    "SitusAddCity": null,
+    "ImpDescrip": "Manuf Home, Utility",
+    "PropertyClass": null,
+    "PropertySubClass": null,
+    "SubLot": "",
+    "SubBlock": "",
+    "DeededAcres": 0,
+    "CalcAcres": 78,
+    "PIN_PID": "29551.00000000, 4808270000007000",
+    "Neighborhood": "CBALDAC",
+    "NeighborhoodSub": "CBALDAC",
+    "Subdivision": null,
+    "LegalDescription": "78 AC(C) COM AT THE NE COR OF NE1/4 SEC 27 TH RUN S 40'(S) T\r\nO S R/W OF CO HWY 36, TH W 289'(S) FOR POB, TH S 295'(S), TH\r\n E 285'(S), TH S 2299'(S), TH W 1329'(S), TH N 2609'(S), TH\r\nE 1040'(S) TO POB SEC 27-T6S-R4E (ST WD) IN#1869186\r\n\r\n",
+    "TaxYearDue": 2027,
+    "TotalTaxDue": 145.6,
+    "CImpValue": 1100,
+    "CLandValue": 43494,
+    "DeedBook": "",
+    "DeedPage": "1547343",
+    "DeedRecorded": 1447826400000,
+    "DeedSigned": 1447826400000,
+    "acctNum": "169313",
+    "exemption": null,
+    "AssessedRate": "12.00%",
+    "SubdivisionCode": null,
+    "ZoningCode": null,
+    "ZoningDesc": null,
+    "HasCurrentUse": "True",
+    "CurrentUseValue": 37094,
+    "StatedArea": null,
+    "AcreageAnno": "78 Ac(c)",
+    "SubType": 2,
+    "IsSeed": 0
+   }
+  }
+ ]
+}

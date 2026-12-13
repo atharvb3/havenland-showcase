@@ -1,0 +1,11 @@
+{
+ "features": [
+  {
+   "attributes": {
+    "ZONING": "R1L-175",
+    "ZONE_USE": "R1L",
+    "ZONE_DENSE": "175"
+   }
+  }
+ ]
+}

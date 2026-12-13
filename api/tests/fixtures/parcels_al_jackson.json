@@ -1,0 +1,169 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "id": 16641,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -86.00078411137036,
+       34.751639050448624
+      ],
+      [
+       -86.00167147888611,
+       34.751635765977625
+      ],
+      [
+       -86.00165498312253,
+       34.74914950279531
+      ],
+      [
+       -86.00165379105816,
+       34.74897195203972
+      ],
+      [
+       -86.00145176174739,
+       34.748971874538476
+      ],
+      [
+       -86.00047639616471,
+       34.74897013924844
+      ],
+      [
+       -86.00047039991018,
+       34.74805930402927
+      ],
+      [
+       -85.99742116749294,
+       34.74805278942296
+      ],
+      [
+       -85.99795970121757,
+       34.74882107319694
+      ],
+      [
+       -85.99810783700117,
+       34.74882155961045
+      ],
+      [
+       -85.99839764069836,
+       34.7493366795212
+      ],
+      [
+       -85.99668325358934,
+       34.74933316688451
+      ],
+      [
+       -85.9969619603978,
+       34.749828741683544
+      ],
+      [
+       -85.99727097366902,
+       34.750379558432854
+      ],
+      [
+       -85.9975407404438,
+       34.750861762353246
+      ],
+      [
+       -85.9977963102438,
+       34.75131854303471
+      ],
+      [
+       -85.99798279061531,
+       34.751649382138794
+      ],
+      [
+       -86.00078411137036,
+       34.751639050448624
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "STR": "28-03S-06E",
+    "Section_": "28",
+    "Township": "03S",
+    "Range": "06E",
+    "OBJECTID": 16641,
+    "Join_Count": 1,
+    "TARGET_FID": 16796,
+    "CreatedByRecord": "{9BF00FDD-01E0-4153-8639-0403FEFFA5C8}",
+    "RetiredByRecord": null,
+    "StatedArea": null,
+    "StatedAreaUnit": 109403,
+    "CalculatedArea": null,
+    "MiscloseRatio": null,
+    "MiscloseDistance": null,
+    "IsSeed": 0,
+    "created_user": "RCHANEY",
+    "created_date": 1689112766000,
+    "last_edited_user": "RCHANEY",
+    "last_edited_date": 1689119905000,
+    "VALIDATIONSTATUS": 2,
+    "Join_Count_1": 1,
+    "TARGET_FID_1": 16641,
+    "PRODNO": "20-08-28-0-000-011.000",
+    "SubType": 1,
+    "FEAT_SEQ": null,
+    "PARCEL_NUM": "2008280000011000",
+    "ACRES": 34.37656549756849,
+    "Anno_Acreage": "37Ac(c)",
+    "Lot_Anno": null,
+    "TextString": "37Ac(c)",
+    "FTR_CODE": "PARCEL-ACREAGE",
+    "MAPNAME": " ",
+    "ORIG_FID": 140473,
+    "offdir": null,
+    "TextString_1": null,
+    "ORIG_FID_1": null,
+    "pcliID": 1280439,
+    "PPIN": 13365,
+    "PIN": "13365",
+    "PARCELID": "2008280000011000",
+    "TTV": 101300,
+    "TAV": 10140,
+    "TimberAcres": null,
+    "UserValue": null,
+    "TaxDist": "C2",
+    "FLAG1": null,
+    "FLAG2": null,
+    "FLAG3": null,
+    "FLAG4": null,
+    "FLAG5": null,
+    "FLAG6": null,
+    "SitusAddID": null,
+    "SitusAddName": "COUNTY 33",
+    "SitusAddNumber": 0,
+    "SitusAddCity": null,
+    "ImpDescrip": ", ",
+    "PropertyClass": null,
+    "PropertySubClass": null,
+    "SubLot": "",
+    "SubBlock": "",
+    "DeededAcres": 0,
+    "CalcAcres": 37,
+    "PIN_PID": "13365.00000000, 2008280000011000",
+    "Neighborhood": "CY",
+    "NeighborhoodSub": "CY",
+    "Subdivision": null,
+    "LegalDescription": "S28 T3 R6 PT NE1/4 OF SW1/4 PT NW1/4 OF SE1/4 BEG WHERE N\r\nLINE INT W ROW CO 33 TH SE 940 W 515 SE 260 E 50 SE 258.6 W\r\n940 N 331.5 W 366.1 N 960 E 1190 POB\r\n\r\n",
+    "TaxYearDue": 2027,
+    "TotalTaxDue": 283.92,
+    "CImpValue": 0,
+    "CLandValue": 101300,
+    "DeedBook": "2023",
+    "DeedPage": "1128717",
+    "DeedRecorded": null,
+    "DeedSigned": null,
+    "acctNum": "161105",
+    "exemption": null,
+    "Shape_Length": 2115.334424848448,
+    "Shape_Area": 206570.35345606515
+   }
+  }
+ ]
+}

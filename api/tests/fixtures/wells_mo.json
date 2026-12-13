@@ -1,0 +1,564 @@
+{
+ "features": [
+  {
+   "attributes": {
+    "TOTAL_DPTH": 386.0,
+    "SWL": 255.0,
+    "WELL_YIELD": 30,
+    "DATE_COMPL": 1656460800000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "11258589"
+   },
+   "geometry": {
+    "x": -92.54402421056672,
+    "y": 36.976636643729556
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 340.0,
+    "SWL": 90.0,
+    "WELL_YIELD": 25,
+    "DATE_COMPL": 1565136000000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "00520932"
+   },
+   "geometry": {
+    "x": -92.51270200910078,
+    "y": 37.03131776719367
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 330.0,
+    "SWL": 100.0,
+    "WELL_YIELD": 40,
+    "DATE_COMPL": 1104537600000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "00341297"
+   },
+   "geometry": {
+    "x": -92.54053404712616,
+    "y": 37.01770692314222
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 425.0,
+    "SWL": 120.0,
+    "WELL_YIELD": 35,
+    "DATE_COMPL": 1494892800000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "00524429"
+   },
+   "geometry": {
+    "x": -92.4877996600419,
+    "y": 37.04053407839719
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 485.0,
+    "SWL": 274.0,
+    "WELL_YIELD": 35,
+    "DATE_COMPL": 1333929600000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "00451673"
+   },
+   "geometry": {
+    "x": -92.51959898400914,
+    "y": 37.028082902905766
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 265.0,
+    "SWL": 164.0,
+    "WELL_YIELD": 35,
+    "DATE_COMPL": 1336521600000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "00451674"
+   },
+   "geometry": {
+    "x": -92.50110532083457,
+    "y": 36.960883183911896
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 460.0,
+    "SWL": 390.0,
+    "WELL_YIELD": 30,
+    "DATE_COMPL": 1278374400000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "00442272"
+   },
+   "geometry": {
+    "x": -92.4926824687098,
+    "y": 36.984931040938015
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 426.0,
+    "SWL": 287.0,
+    "WELL_YIELD": 30,
+    "DATE_COMPL": 1662595200000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "11261756"
+   },
+   "geometry": {
+    "x": -92.50251707704057,
+    "y": 36.9818866125371
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 420.0,
+    "SWL": 255.0,
+    "WELL_YIELD": 25,
+    "DATE_COMPL": 1648166400000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "11256804"
+   },
+   "geometry": {
+    "x": -92.51500357468832,
+    "y": 37.024747156758444
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 505.0,
+    "SWL": 330.0,
+    "WELL_YIELD": 40,
+    "DATE_COMPL": 1525737600000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "00532570"
+   },
+   "geometry": {
+    "x": -92.49170590686673,
+    "y": 36.987921763481744
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 270.0,
+    "SWL": 180.0,
+    "WELL_YIELD": 12,
+    "DATE_COMPL": 800755200000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "00119592"
+   },
+   "geometry": {
+    "x": -92.50171567455878,
+    "y": 36.978705453083165
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 417.0,
+    "SWL": 160.0,
+    "WELL_YIELD": 25,
+    "DATE_COMPL": 1121212800000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "00351051"
+   },
+   "geometry": {
+    "x": -92.5340032795585,
+    "y": 36.96948914092723
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 275.0,
+    "SWL": 154.0,
+    "WELL_YIELD": 20,
+    "DATE_COMPL": 1745452800000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "11285183"
+   },
+   "geometry": {
+    "x": -92.47113463892322,
+    "y": 37.01995822013373
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 425.0,
+    "SWL": 220.0,
+    "WELL_YIELD": 55,
+    "DATE_COMPL": 1237939200000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "00432882"
+   },
+   "geometry": {
+    "x": -92.47663022093333,
+    "y": 37.00629335032962
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 266.0,
+    "SWL": 125.0,
+    "WELL_YIELD": 50,
+    "DATE_COMPL": 940377600000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "00227453"
+   },
+   "geometry": {
+    "x": -92.5325994750309,
+    "y": 37.01312928608618
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 146.0,
+    "SWL": null,
+    "WELL_YIELD": 12,
+    "DATE_COMPL": 939772800000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "00227455"
+   },
+   "geometry": {
+    "x": -92.5325994750309,
+    "y": 37.01312928608618
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 386.0,
+    "SWL": 250.0,
+    "WELL_YIELD": 30,
+    "DATE_COMPL": 1539129600000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "00540095"
+   },
+   "geometry": {
+    "x": -92.50189878006184,
+    "y": 36.97931580458778
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 505.0,
+    "SWL": 400.0,
+    "WELL_YIELD": 40,
+    "DATE_COMPL": 1343260800000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "00451692"
+   },
+   "geometry": {
+    "x": -92.49701597111866,
+    "y": 37.03870302318566
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 525.0,
+    "SWL": 242.0,
+    "WELL_YIELD": null,
+    "DATE_COMPL": 1412553600000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "00491864"
+   },
+   "geometry": {
+    "x": -92.49219418949059,
+    "y": 37.0095282128012
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 447.0,
+    "SWL": 290.0,
+    "WELL_YIELD": 40,
+    "DATE_COMPL": 1407974400000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "00491867"
+   },
+   "geometry": {
+    "x": -92.49780942259767,
+    "y": 36.975104378319976
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 507.0,
+    "SWL": null,
+    "WELL_YIELD": 50,
+    "DATE_COMPL": 964051200000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "00252524"
+   },
+   "geometry": {
+    "x": -92.48609067458789,
+    "y": 37.036933003822206
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 485.0,
+    "SWL": 300.0,
+    "WELL_YIELD": 45,
+    "DATE_COMPL": 1757894400000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "11288971"
+   },
+   "geometry": {
+    "x": -92.47687317408882,
+    "y": 37.02979415503477
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 325.0,
+    "SWL": 193.0,
+    "WELL_YIELD": 50,
+    "DATE_COMPL": 1346976000000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "00467168"
+   },
+   "geometry": {
+    "x": -92.54773619592375,
+    "y": 36.99811463408103
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 425.0,
+    "SWL": 280.0,
+    "WELL_YIELD": 30,
+    "DATE_COMPL": 586396800000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "00008797"
+   },
+   "geometry": {
+    "x": -92.46100521646107,
+    "y": 37.012091691924574
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 540.0,
+    "SWL": 90.0,
+    "WELL_YIELD": 30,
+    "DATE_COMPL": 1179964800000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "00404799"
+   },
+   "geometry": {
+    "x": -92.50263120562845,
+    "y": 37.02490907513633
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 360.0,
+    "SWL": 237.0,
+    "WELL_YIELD": 60,
+    "DATE_COMPL": 1718064000000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "11279365"
+   },
+   "geometry": {
+    "x": -92.47960435293078,
+    "y": 37.03520676290851
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 500.0,
+    "SWL": 400.0,
+    "WELL_YIELD": 40,
+    "DATE_COMPL": 1185321600000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "00404811"
+   },
+   "geometry": {
+    "x": -92.48841001152906,
+    "y": 37.04169374633319
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 240.0,
+    "SWL": 150.0,
+    "WELL_YIELD": 30,
+    "DATE_COMPL": 1065484800000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "00320729"
+   },
+   "geometry": {
+    "x": -92.47919369554384,
+    "y": 36.97467713303801
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 340.0,
+    "SWL": 250.0,
+    "WELL_YIELD": 30,
+    "DATE_COMPL": 1066953600000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "00320730"
+   },
+   "geometry": {
+    "x": -92.49280453788616,
+    "y": 36.96228699344607
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 507.0,
+    "SWL": null,
+    "WELL_YIELD": 30,
+    "DATE_COMPL": 897264000000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "00208421"
+   },
+   "geometry": {
+    "x": -92.54682066884648,
+    "y": 37.002692271228234
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 330.0,
+    "SWL": 125.0,
+    "WELL_YIELD": 120,
+    "DATE_COMPL": 787363200000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "00126586"
+   },
+   "geometry": {
+    "x": -92.53229430022503,
+    "y": 37.0275335853708
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 450.0,
+    "SWL": 200.0,
+    "WELL_YIELD": 20,
+    "DATE_COMPL": 1668384000000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "11265263"
+   },
+   "geometry": {
+    "x": -92.52946581535147,
+    "y": 37.03000559607059
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 470.0,
+    "SWL": 290.0,
+    "WELL_YIELD": 40,
+    "DATE_COMPL": 644198400000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "00041852"
+   },
+   "geometry": {
+    "x": -92.51801206871536,
+    "y": 37.02130799912236
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 265.0,
+    "SWL": 100.0,
+    "WELL_YIELD": 30,
+    "DATE_COMPL": 644198400000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "00041854"
+   },
+   "geometry": {
+    "x": -92.49298764930873,
+    "y": 37.04273134424765
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 330.0,
+    "SWL": 160.0,
+    "WELL_YIELD": 30,
+    "DATE_COMPL": 644198400000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "00041855"
+   },
+   "geometry": {
+    "x": -92.51801206871536,
+    "y": 37.02130799912236
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 140.0,
+    "SWL": 25.0,
+    "WELL_YIELD": 30,
+    "DATE_COMPL": 644198400000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "00041856"
+   },
+   "geometry": {
+    "x": -92.50250913493569,
+    "y": 37.020697648375624
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 190.0,
+    "SWL": 20.0,
+    "WELL_YIELD": 50,
+    "DATE_COMPL": 1183593600000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "00379822"
+   },
+   "geometry": {
+    "x": -92.51331235637588,
+    "y": 36.968695684613444
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 525.0,
+    "SWL": 360.0,
+    "WELL_YIELD": 40,
+    "DATE_COMPL": 1631145600000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "01015728"
+   },
+   "geometry": {
+    "x": -92.46301937816814,
+    "y": 37.01489930918808
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 386.0,
+    "SWL": 198.0,
+    "WELL_YIELD": 30,
+    "DATE_COMPL": 1667520000000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "11263693"
+   },
+   "geometry": {
+    "x": -92.49139492566667,
+    "y": 36.96637073700326
+   }
+  },
+  {
+   "attributes": {
+    "TOTAL_DPTH": 350.0,
+    "SWL": 160.0,
+    "WELL_YIELD": 50,
+    "DATE_COMPL": 1147910400000,
+    "WELL_TYPE": "Domestic",
+    "REF_NUM": "00369377"
+   },
+   "geometry": {
+    "x": -92.55121520177195,
+    "y": 37.001532602860244
+   }
+  }
+ ]
+}

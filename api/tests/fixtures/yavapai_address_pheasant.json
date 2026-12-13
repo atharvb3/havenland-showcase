@@ -1,0 +1,55 @@
+{
+ "objectIdFieldName": "OBJECTID",
+ "uniqueIdField": {
+  "name": "OBJECTID",
+  "isSystemMaintained": true
+ },
+ "globalIdFieldName": "",
+ "geometryType": "esriGeometryPoint",
+ "spatialReference": {
+  "wkid": 4326,
+  "latestWkid": 4326
+ },
+ "fields": [
+  {
+   "name": "PARLABEL",
+   "type": "esriFieldTypeString",
+   "alias": "PARLABEL",
+   "sqlType": "sqlTypeOther",
+   "length": 12,
+   "domain": null,
+   "defaultValue": null
+  },
+  {
+   "name": "L_FULLADDRWUNIT",
+   "type": "esriFieldTypeString",
+   "alias": "L_FULLADDRWUNIT",
+   "sqlType": "sqlTypeOther",
+   "length": 200,
+   "domain": null,
+   "defaultValue": null
+  },
+  {
+   "name": "POST_COMM",
+   "type": "esriFieldTypeString",
+   "alias": "POST_COMM",
+   "sqlType": "sqlTypeOther",
+   "length": 40,
+   "domain": null,
+   "defaultValue": null
+  }
+ ],
+ "features": [
+  {
+   "attributes": {
+    "PARLABEL": "300-28-092C",
+    "L_FULLADDRWUNIT": "13655 N PHEASANT RUN RD",
+    "POST_COMM": "PRESCOTT"
+   },
+   "geometry": {
+    "x": -112.60834899426084,
+    "y": 34.74282962066096
+   }
+  }
+ ]
+}

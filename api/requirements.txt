@@ -1,0 +1,12 @@
+fastapi>=0.115
+uvicorn[standard]>=0.32
+httpx>=0.28
+numpy>=2.1
+python-dotenv>=1.0
+pillow>=11
+rasterio>=1.4  # canopy height map windows (BSD-3; wheels bundle GDAL)
+laspy>=2.5  # lidar point clouds (BSD-2)
+lazrs>=0.6  # LAZ decompression for laspy (MIT)
+mcp==2.3.0  # Havenland as an MCP server (MIT)
+pypdf>=5  # text from deed, plat and listing PDFs (BSD-3)
+anthropic>=1.17,<2  # Claude, only when HAVENLAND_LLM=claude (MIT)

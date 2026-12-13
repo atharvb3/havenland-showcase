@@ -1,0 +1,98 @@
+[
+{
+"DATE": "01",
+"MLY-TAVG-NORMAL": "    39.7",
+"STATION": "USW00023184",
+"MLY-PRCP-NORMAL": "    1.21",
+"MLY-HTDD-NORMAL": "   782.8",
+"MLY-CLDD-NORMAL": "     0.0"
+},
+{
+"DATE": "02",
+"MLY-TAVG-NORMAL": "    42.3",
+"STATION": "USW00023184",
+"MLY-PRCP-NORMAL": "    1.28",
+"MLY-HTDD-NORMAL": "   637.0",
+"MLY-CLDD-NORMAL": "     0.0"
+},
+{
+"DATE": "03",
+"MLY-TAVG-NORMAL": "    47.8",
+"STATION": "USW00023184",
+"MLY-PRCP-NORMAL": "    0.96",
+"MLY-HTDD-NORMAL": "   533.2",
+"MLY-CLDD-NORMAL": "     0.0"
+},
+{
+"DATE": "04",
+"MLY-TAVG-NORMAL": "    53.5",
+"STATION": "USW00023184",
+"MLY-PRCP-NORMAL": "    0.47",
+"MLY-HTDD-NORMAL": "   344.5",
+"MLY-CLDD-NORMAL": "     1.0"
+},
+{
+"DATE": "05",
+"MLY-TAVG-NORMAL": "    62.0",
+"STATION": "USW00023184",
+"MLY-PRCP-NORMAL": "    0.47",
+"MLY-HTDD-NORMAL": "   138.0",
+"MLY-CLDD-NORMAL": "    45.1"
+},
+{
+"DATE": "06",
+"MLY-TAVG-NORMAL": "    71.7",
+"STATION": "USW00023184",
+"MLY-PRCP-NORMAL": "    0.35",
+"MLY-HTDD-NORMAL": "    13.6",
+"MLY-CLDD-NORMAL": "   216.0"
+},
+{
+"DATE": "07",
+"MLY-TAVG-NORMAL": "    76.5",
+"STATION": "USW00023184",
+"MLY-PRCP-NORMAL": "    1.87",
+"MLY-HTDD-NORMAL": "     0.1",
+"MLY-CLDD-NORMAL": "   356.5"
+},
+{
+"DATE": "08",
+"MLY-TAVG-NORMAL": "    74.8",
+"STATION": "USW00023184",
+"MLY-PRCP-NORMAL": "    2.46",
+"MLY-HTDD-NORMAL": "     0.8",
+"MLY-CLDD-NORMAL": "   303.0"
+},
+{
+"DATE": "09",
+"MLY-TAVG-NORMAL": "    68.7",
+"STATION": "USW00023184",
+"MLY-PRCP-NORMAL": "    1.27",
+"MLY-HTDD-NORMAL": "    25.1",
+"MLY-CLDD-NORMAL": "   137.5"
+},
+{
+"DATE": "10",
+"MLY-TAVG-NORMAL": "    57.8",
+"STATION": "USW00023184",
+"MLY-PRCP-NORMAL": "    0.83",
+"MLY-HTDD-NORMAL": "   233.6",
+"MLY-CLDD-NORMAL": "     8.9"
+},
+{
+"DATE": "11",
+"MLY-TAVG-NORMAL": "    47.1",
+"STATION": "USW00023184",
+"MLY-PRCP-NORMAL": "    0.69",
+"MLY-HTDD-NORMAL": "   537.0",
+"MLY-CLDD-NORMAL": "     0.0"
+},
+{
+"DATE": "12",
+"MLY-TAVG-NORMAL": "    38.9",
+"STATION": "USW00023184",
+"MLY-PRCP-NORMAL": "    0.99",
+"MLY-HTDD-NORMAL": "   810.6",
+"MLY-CLDD-NORMAL": "     0.0"
+}
+]

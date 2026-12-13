@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wfs:FeatureCollection timeStamp="2026-10-27T00:46:54.905+01:00" numberReturned="1" numberMatched="unknown" xmlns="http://repository.gdi-de.org/schemas/adv/produkt/alkis-vereinfacht/2.0" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:wfs="http://www.opengis.net/wfs/2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://repository.gdi-de.org/schemas/adv/produkt/alkis-vereinfacht/2.0 https://www.wfs.nrw.de/aaa-suite/schema/AAA-vereinfacht/2.0/schema/ALKIS-vereinfacht.xsd http://www.opengis.net/wfs/2.0 https://www.wfs.nrw.de/aaa-suite/schema/ogc/wfs/2.0/wfs.xsd http://www.opengis.net/gml/3.2 https://www.wfs.nrw.de/aaa-suite/schema/NAS/6.0.1/schema/gml/3.2.1/gml.xsd http://www.isotc211.org/2005/gco https://www.wfs.nrw.de/aaa-suite/schema/NAS/6.0.1/schema/iso/19139/20070417/gco/gco.xsd http://www.isotc211.org/2005/gmd https://www.wfs.nrw.de/aaa-suite/schema/NAS/6.0.1/schema/iso/19139/20070417/gmd/gmd.xsd">
+<wfs:boundedBy>
+<gml:Envelope srsName="urn:ogc:def:crs:EPSG::4326" srsDimension="2">
+<gml:lowerCorner>51.5988039190694 7.89954446591387</gml:lowerCorner>
+<gml:upperCorner>51.6005010966226 7.90245333798296</gml:upperCorner>
+</gml:Envelope>
+</wfs:boundedBy>
+<wfs:member>
+<Flurstueck gml:id="DENW04AL1000ASDPFL">
+<gml:identifier codeSpace="urn:adv:oid:">urn:adv:oid:DENW04AL1000ASDPFL</gml:identifier>
+<idflurst>DENW04AL1000ASDP</idflurst>
+<flstkennz>05139300300083______</flstkennz>
+<land>Nordrhein-Westfalen</land>
+<landschl>05</landschl>
+<gemarkung>Wambeln</gemarkung>
+<gemaschl>051393</gemaschl>
+<flur>3</flur>
+<flurschl>051393003</flurschl>
+<flstnrzae>83</flstnrzae>
+<regbezirk>Arnsberg</regbezirk>
+<regbezschl>059</regbezschl>
+<kreis>Hamm</kreis>
+<kreisschl>05915</kreisschl>
+<gemeinde>Hamm</gemeinde>
+<gmdschl>05915000</gmdschl>
+<oid>DENW04AL1000ASDPFL</oid>
+<aktualit>2025-06-11Z</aktualit>
+<geometrie>
+<gml:MultiSurface gml:id="flurstueck.id.86211867.geometrie.Geom_0" srsName="urn:ogc:def:crs:EPSG::4326" srsDimension="2">
+<gml:surfaceMember>
+<gml:Polygon gml:id="flurstueck.id.86211867.geometrie.Geom_1">
+<gml:exterior>
+<gml:LinearRing>
+<gml:posList>51.6003566643993 7.89954446591387 51.5990004728265 7.89963191209572 51.5988126994474 7.89964401628998 51.5988113858242 7.8996573602679 51.5988090712329 7.89968095084205 51.5988090217588 7.89968142850579 51.5988053965524 7.89971580737815 51.5988039190694 7.89995439470764 51.5989300858256 7.90099888546488 51.5991962423516 7.90245333798296 51.5993686903505 7.90239952621116 51.6003941072063 7.90207955603897 51.6004313689942 7.90206792924921 51.6005010966226 7.90154455354607 51.6004811830153 7.90114719756957 51.6004690534934 7.90090523365382 51.6004440393822 7.90040613466609 51.6004403008252 7.90033148900794 51.6004333590104 7.90026621942126 51.6004083422605 7.90003097825278 51.6003894070633 7.89985271075212 51.6003829964418 7.89979233770524 51.6003651951344 7.89962475666919 51.6003566643993 7.89954446591387</gml:posList>
+</gml:LinearRing>
+</gml:exterior>
+</gml:Polygon>
+</gml:surfaceMember>
+</gml:MultiSurface>
+</geometrie>
+<flaeche>31027.0</flaeche>
+<abwrecht>Kein abweichender Rechtszustand</abwrecht>
+<lagebeztxt>Im Hagenkamp</lagebeztxt>
+<tntxt>Landwirtschaft;31004|Fließgewässer;23</tntxt>
+</Flurstueck>
+</wfs:member>
+</wfs:FeatureCollection>

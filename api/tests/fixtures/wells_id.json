@@ -1,0 +1,124 @@
+{
+ "features": [
+  {
+   "attributes": {
+    "TotalDepth": null,
+    "StaticWaterLevel": 212.0,
+    "ProductionRate": 120.0,
+    "ConstructionDate": 743126400000,
+    "WellUse": null,
+    "WellDocs": "https://research.idwr.idaho.gov/apps/Shared/LfRelatedDocs/Home/SearchWcGet?WellID=303633",
+    "WellID": 303633
+   },
+   "geometry": {
+    "x": -116.44806865198969,
+    "y": 43.460005962732154
+   }
+  },
+  {
+   "attributes": {
+    "TotalDepth": null,
+    "StaticWaterLevel": 225.0,
+    "ProductionRate": 30.0,
+    "ConstructionDate": 713836800000,
+    "WellUse": null,
+    "WellDocs": "https://research.idwr.idaho.gov/apps/Shared/LfRelatedDocs/Home/SearchWcGet?WellID=302662",
+    "WellID": 302662
+   },
+   "geometry": {
+    "x": -116.45619899007325,
+    "y": 43.46101255253364
+   }
+  },
+  {
+   "attributes": {
+    "TotalDepth": 38,
+    "StaticWaterLevel": 15.0,
+    "ProductionRate": 30.0,
+    "ConstructionDate": 545616000000,
+    "WellUse": null,
+    "WellDocs": "https://research.idwr.idaho.gov/apps/Shared/LfRelatedDocs/Home/SearchWcGet?WellID=350940",
+    "WellID": 350940
+   },
+   "geometry": {
+    "x": -116.44613509692523,
+    "y": 43.453559143835854
+   }
+  },
+  {
+   "attributes": {
+    "TotalDepth": null,
+    "StaticWaterLevel": 12.0,
+    "ProductionRate": 30.0,
+    "ConstructionDate": 446947200000,
+    "WellUse": null,
+    "WellDocs": "https://research.idwr.idaho.gov/apps/Shared/LfRelatedDocs/Home/SearchWcGet?WellID=306612",
+    "WellID": 306612
+   },
+   "geometry": {
+    "x": -116.44117683246684,
+    "y": 43.461031448731035
+   }
+  },
+  {
+   "attributes": {
+    "TotalDepth": 221,
+    "StaticWaterLevel": 177.0,
+    "ProductionRate": 10.0,
+    "ConstructionDate": 247276800000,
+    "WellUse": null,
+    "WellDocs": "https://research.idwr.idaho.gov/apps/Shared/LfRelatedDocs/Home/SearchWcGet?WellID=372543",
+    "WellID": 372543
+   },
+   "geometry": {
+    "x": -116.4561271147852,
+    "y": 43.45357371475464
+   }
+  },
+  {
+   "attributes": {
+    "TotalDepth": 350,
+    "StaticWaterLevel": 223.0,
+    "ProductionRate": null,
+    "ConstructionDate": 108864000000,
+    "WellUse": null,
+    "WellDocs": "https://research.idwr.idaho.gov/apps/Shared/LfRelatedDocs/Home/SearchWcGet?WellID=372473",
+    "WellID": 372473
+   },
+   "geometry": {
+    "x": -116.44902437027316,
+    "y": 43.4596139845286
+   }
+  },
+  {
+   "attributes": {
+    "TotalDepth": 320,
+    "StaticWaterLevel": 202.0,
+    "ProductionRate": 20.0,
+    "ConstructionDate": 1036713600000,
+    "WellUse": "Domestic-Single Residence",
+    "WellDocs": "https://research.idwr.idaho.gov/apps/Shared/LfRelatedDocs/Home/SearchWcGet?WellID=359974",
+    "WellID": 359974
+   },
+   "geometry": {
+    "x": -116.4460315386849,
+    "y": 43.43904621521943
+   }
+  },
+  {
+   "attributes": {
+    "TotalDepth": null,
+    "StaticWaterLevel": 260.0,
+    "ProductionRate": 30.0,
+    "ConstructionDate": 741916800000,
+    "WellUse": null,
+    "WellDocs": "https://research.idwr.idaho.gov/apps/Shared/LfRelatedDocs/Home/SearchWcGet?WellID=302088",
+    "WellID": 302088
+   },
+   "geometry": {
+    "x": -116.44117683246684,
+    "y": 43.461031448731035
+   }
+  }
+ ]
+}

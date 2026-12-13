@@ -1,0 +1,339 @@
+{
+"pod": {
+"objectIdFieldName": "OBJECTID",
+"globalIdFieldName": "",
+"geometryType": "esriGeometryPoint",
+"spatialReference": {
+"wkid": 4326,
+"latestWkid": 4326
+},
+"fields": [
+{
+"name": "WaterRightNumber",
+"alias": "WaterRightNumber",
+"type": "esriFieldTypeString",
+"length": 50
+},
+{
+"name": "Status",
+"alias": "Status",
+"type": "esriFieldTypeString",
+"length": 100
+},
+{
+"name": "Basis",
+"alias": "Basis",
+"type": "esriFieldTypeString",
+"length": 100
+},
+{
+"name": "PriorityDate",
+"alias": "PriorityDate",
+"type": "esriFieldTypeDate",
+"length": 8
+},
+{
+"name": "OverallMaxDiversionRate",
+"alias": "OverallMaxDiversionRate",
+"type": "esriFieldTypeDouble"
+},
+{
+"name": "OverallMaxDiversionVolume",
+"alias": "OverallMaxDiversionVolume",
+"type": "esriFieldTypeDouble"
+},
+{
+"name": "Source",
+"alias": "Source",
+"type": "esriFieldTypeString",
+"length": 100
+},
+{
+"name": "TributaryOf",
+"alias": "TributaryOf",
+"type": "esriFieldTypeString",
+"length": 100
+},
+{
+"name": "DiversionType",
+"alias": "DiversionType",
+"type": "esriFieldTypeString",
+"length": 1
+},
+{
+"name": "Uses",
+"alias": "Use",
+"type": "esriFieldTypeString",
+"length": 1000
+},
+{
+"name": "WRReport",
+"alias": "WRReport",
+"type": "esriFieldTypeString",
+"length": 1073741822
+}
+],
+"features": [
+{
+"attributes": {
+"WaterRightNumber": "63-4916  ",
+"Status": "Active",
+"Basis": "Statutory Claim",
+"PriorityDate": -1491152400000,
+"OverallMaxDiversionRate": 0.16,
+"OverallMaxDiversionVolume": null,
+"Source": "GROUND WATER",
+"TributaryOf": null,
+"DiversionType": null,
+"Uses": "DOMESTIC,STOCKWATER",
+"WRReport": "https://research.idwr.idaho.gov/apps/shared/WrExtSearch/Reports/WaterRightReport?basin=63&seq=4916&suffix="
+},
+"geometry": {
+"x": -116.46116239465029,
+"y": 43.55935980669649
+}
+},
+{
+"attributes": {
+"WaterRightNumber": "63-10987  ",
+"Status": "Active",
+"Basis": "License",
+"PriorityDate": 620550000000,
+"OverallMaxDiversionRate": 0.13,
+"OverallMaxDiversionVolume": 15.3,
+"Source": "GROUND WATER",
+"TributaryOf": null,
+"DiversionType": null,
+"Uses": "IRRIGATION,STOCKWATER,DOMESTIC",
+"WRReport": "https://research.idwr.idaho.gov/apps/shared/WrExtSearch/Reports/WaterRightReport?basin=63&seq=10987&suffix="
+},
+"geometry": {
+"x": -116.43630366654014,
+"y": 43.55930397291526
+}
+},
+{
+"attributes": {
+"WaterRightNumber": "63-27559  ",
+"Status": "Active",
+"Basis": "Decreed",
+"PriorityDate": -1009904400000,
+"OverallMaxDiversionRate": 0.04,
+"OverallMaxDiversionVolume": null,
+"Source": "GROUND WATER",
+"TributaryOf": null,
+"DiversionType": null,
+"Uses": "DOMESTIC",
+"WRReport": "https://research.idwr.idaho.gov/apps/shared/WrExtSearch/Reports/WaterRightReport?basin=63&seq=27559&suffix="
+},
+"geometry": {
+"x": -116.4462899847786,
+"y": 43.54839806679114
+}
+},
+{
+"attributes": {
+"WaterRightNumber": "63-27686  ",
+"Status": "Active",
+"Basis": "Decreed",
+"PriorityDate": -1533229200000,
+"OverallMaxDiversionRate": 0.07,
+"OverallMaxDiversionVolume": null,
+"Source": "GROUND WATER",
+"TributaryOf": null,
+"DiversionType": null,
+"Uses": "STOCKWATER,DOMESTIC",
+"WRReport": "https://research.idwr.idaho.gov/apps/shared/WrExtSearch/Reports/WaterRightReport?basin=63&seq=27686&suffix="
+},
+"geometry": {
+"x": -116.44743636794999,
+"y": 43.56200516369002
+}
+},
+{
+"attributes": {
+"WaterRightNumber": "63-18782  ",
+"Status": "Active",
+"Basis": "Decreed",
+"PriorityDate": -788979600000,
+"OverallMaxDiversionRate": 0.06,
+"OverallMaxDiversionVolume": null,
+"Source": "GROUND WATER",
+"TributaryOf": null,
+"DiversionType": null,
+"Uses": "DOMESTIC,STOCKWATER",
+"WRReport": "https://research.idwr.idaho.gov/apps/shared/WrExtSearch/Reports/WaterRightReport?basin=63&seq=18782&suffix="
+},
+"geometry": {
+"x": -116.43630366654014,
+"y": 43.55930397291526
+}
+},
+{
+"attributes": {
+"WaterRightNumber": "63-18783  ",
+"Status": "Active",
+"Basis": "Decreed",
+"PriorityDate": 181292400000,
+"OverallMaxDiversionRate": 0.04,
+"OverallMaxDiversionVolume": null,
+"Source": "GROUND WATER",
+"TributaryOf": null,
+"DiversionType": null,
+"Uses": "DOMESTIC",
+"WRReport": "https://research.idwr.idaho.gov/apps/shared/WrExtSearch/Reports/WaterRightReport?basin=63&seq=18783&suffix="
+},
+"geometry": {
+"x": -116.43630366654014,
+"y": 43.55930397291526
+}
+},
+{
+"attributes": {
+"WaterRightNumber": "63-22758  ",
+"Status": "Active",
+"Basis": "Decreed",
+"PriorityDate": -912531600000,
+"OverallMaxDiversionRate": 0.06,
+"OverallMaxDiversionVolume": null,
+"Source": "GROUND WATER",
+"TributaryOf": null,
+"DiversionType": null,
+"Uses": "DOMESTIC,STOCKWATER",
+"WRReport": "https://research.idwr.idaho.gov/apps/shared/WrExtSearch/Reports/WaterRightReport?basin=63&seq=22758&suffix="
+},
+"geometry": {
+"x": -116.45484910439981,
+"y": 43.554791862329964
+}
+},
+{
+"attributes": {
+"WaterRightNumber": "63-16595  ",
+"Status": "Active",
+"Basis": "Decreed",
+"PriorityDate": -1658509200000,
+"OverallMaxDiversionRate": 0.04,
+"OverallMaxDiversionVolume": null,
+"Source": "GROUND WATER",
+"TributaryOf": null,
+"DiversionType": null,
+"Uses": "DOMESTIC",
+"WRReport": "https://research.idwr.idaho.gov/apps/shared/WrExtSearch/Reports/WaterRightReport?basin=63&seq=16595&suffix="
+},
+"geometry": {
+"x": -116.43631679448634,
+"y": 43.552031690655944
+}
+}
+],
+"exceededTransferLimit": true
+},
+"pou": {
+"objectIdFieldName": "OBJECTID",
+"globalIdFieldName": "",
+"geometryType": "esriGeometryPolygon",
+"spatialReference": {
+"wkid": 102605,
+"latestWkid": 8826
+},
+"fields": [
+{
+"name": "WaterRightNumber",
+"alias": "WaterRightNumber",
+"type": "esriFieldTypeString",
+"length": 63
+},
+{
+"name": "Status",
+"alias": "Status",
+"type": "esriFieldTypeString",
+"length": 100
+},
+{
+"name": "PriorityDate",
+"alias": "PriorityDate",
+"type": "esriFieldTypeDate",
+"length": 8
+},
+{
+"name": "WaterUse",
+"alias": "WaterUse",
+"type": "esriFieldTypeString",
+"length": 255
+},
+{
+"name": "TotalAcres",
+"alias": "TotalAcres",
+"type": "esriFieldTypeDouble"
+},
+{
+"name": "Source",
+"alias": "Source",
+"type": "esriFieldTypeString",
+"length": 100
+},
+{
+"name": "WRReport",
+"alias": "WRReport",
+"type": "esriFieldTypeString",
+"length": 1073741822
+},
+{
+"name": "LargePOU",
+"alias": "LargePOU",
+"type": "esriFieldTypeSmallInteger"
+}
+],
+"features": [
+{
+"attributes": {
+"WaterRightNumber": "63-2968",
+"Status": "Active",
+"PriorityDate": -508611600000,
+"WaterUse": "IRRIGATION",
+"TotalAcres": 0.0,
+"Source": "GROUND WATER",
+"WRReport": "https://research.idwr.idaho.gov/apps/shared/WrExtSearch/Reports/WaterRightReport?basin=63&seq=2968&suffix=",
+"LargePOU": 1
+}
+},
+{
+"attributes": {
+"WaterRightNumber": "63-32695B",
+"Status": "Active",
+"PriorityDate": 136796400000,
+"WaterUse": "IRRIGATION",
+"TotalAcres": 0.0,
+"Source": "GROUND WATER",
+"WRReport": "https://research.idwr.idaho.gov/apps/shared/WrExtSearch/Reports/WaterRightReport?basin=63&seq=32695&suffix=B",
+"LargePOU": 1
+}
+},
+{
+"attributes": {
+"WaterRightNumber": "63-31481",
+"Status": "Active",
+"PriorityDate": 1017212400000,
+"WaterUse": "MUNICIPAL",
+"TotalAcres": 0.0,
+"Source": "GROUND WATER",
+"WRReport": "https://research.idwr.idaho.gov/apps/shared/WrExtSearch/Reports/WaterRightReport?basin=63&seq=31481&suffix=",
+"LargePOU": 1
+}
+},
+{
+"attributes": {
+"WaterRightNumber": "63-3266",
+"Status": "Active",
+"PriorityDate": -245610000000,
+"WaterUse": "MUNICIPAL",
+"TotalAcres": 0.0,
+"Source": "GROUND WATER",
+"WRReport": "https://research.idwr.idaho.gov/apps/shared/WrExtSearch/Reports/WaterRightReport?basin=63&seq=3266&suffix=",
+"LargePOU": 1
+}
+}
+]
+}
+}

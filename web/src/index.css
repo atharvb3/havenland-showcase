@@ -1,0 +1,204 @@
+@import "tailwindcss";
+@import "@fontsource-variable/fraunces";
+@import "@fontsource-variable/inter";
+
+@theme {
+  --color-paper: #eef1eb;
+  --color-sheet: #f7f9f5;
+  --color-ink: #1b2a23;
+  --color-muted: #56665d;
+  --color-rule: #c7d0c6;
+  --color-contour: #2e6b59;
+  --color-contour-soft: #dce8e1;
+  /* Dark enough for small caps to read at 4.5:1 on paper, sheet and brass-soft. */
+  --color-brass: #835a1c;
+  --color-brass-soft: #f2e7d3;
+  /* Raised surfaces (inputs, popovers, buttons), a neutral tint, and text on contour. */
+  --color-card: #ffffff;
+  --color-tint: #efeadf;
+  --color-on-contour: #ffffff;
+  /* Status: text, and the soft fills behind it. */
+  --color-good: #1c6b4c;
+  --color-good-soft: #dcefe4;
+  --color-warn: #8a6116;
+  --color-warn-soft: #f6ebcf;
+  --color-bad: #93351f;
+  --color-bad-soft: #f6dcd3;
+  --font-sans: "Inter Variable", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-serif: "Fraunces Variable", Georgia, "Times New Roman", serif;
+}
+
+/*
+ * Dark mode: the system's setting unless the person picked one (data-theme on <html>, set
+ * before first paint in index.html). Paper documents (the land report, the permit packet) and
+ * print stay light: .paper pins the light values.
+ */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --color-paper: #101512;
+    --color-sheet: #182019;
+    --color-ink: #e4ebe6;
+    --color-muted: #a3b3a9;
+    --color-rule: #36433c;
+    --color-contour: #7cc2aa;
+    --color-contour-soft: #1d3a30;
+    --color-brass: #e0b46a;
+    --color-brass-soft: #3b301d;
+    --color-card: #1d2621;
+    --color-tint: #242e28;
+    --color-on-contour: #0f1512;
+    --color-good: #8fd5b8;
+    --color-good-soft: #1b3a2e;
+    --color-warn: #f0c27a;
+    --color-warn-soft: #3d321b;
+    --color-bad: #f2a08c;
+    --color-bad-soft: #3f2420;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-paper: #101512;
+  --color-sheet: #182019;
+  --color-ink: #e4ebe6;
+  --color-muted: #a3b3a9;
+  --color-rule: #36433c;
+  --color-contour: #7cc2aa;
+  --color-contour-soft: #1d3a30;
+  --color-brass: #e0b46a;
+  --color-brass-soft: #3b301d;
+  --color-card: #1d2621;
+  --color-tint: #242e28;
+  --color-on-contour: #0f1512;
+  --color-good: #8fd5b8;
+  --color-good-soft: #1b3a2e;
+  --color-warn: #f0c27a;
+  --color-warn-soft: #3d321b;
+  --color-bad: #f2a08c;
+  --color-bad-soft: #3f2420;
+}
+.paper,
+:root[data-theme] .paper {
+  color-scheme: light;
+  --color-paper: #eef1eb;
+  --color-sheet: #f7f9f5;
+  --color-ink: #1b2a23;
+  --color-muted: #56665d;
+  --color-rule: #c7d0c6;
+  --color-contour: #2e6b59;
+  --color-contour-soft: #dce8e1;
+  --color-brass: #835a1c;
+  --color-brass-soft: #f2e7d3;
+  --color-card: #ffffff;
+  --color-tint: #efeadf;
+  --color-on-contour: #ffffff;
+  --color-good: #1c6b4c;
+  --color-good-soft: #dcefe4;
+  --color-warn: #8a6116;
+  --color-warn-soft: #f6ebcf;
+  --color-bad: #93351f;
+  --color-bad-soft: #f6dcd3;
+  color: var(--color-ink);
+}
+@media print {
+  :root {
+    color-scheme: light;
+  }
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-feature-settings: "cv11", "ss01";
+}
+
+@layer components {
+  .input {
+    @apply rounded border border-rule bg-card px-2 py-1 text-sm;
+  }
+}
+
+/* Landing page motion: content rises in as it scrolls into view; the hero settles in. */
+.landing [data-reveal] {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 0.9s cubic-bezier(0.2, 0.7, 0.2, 1),
+    transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.landing [data-reveal].is-in {
+  opacity: 1;
+  transform: none;
+}
+@keyframes landing-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.landing-in {
+  animation: landing-in 1s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+@keyframes landing-zoom {
+  from {
+    transform: scale(1.08);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+.landing-hero-img {
+  animation: landing-zoom 2.4s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+html:has(.landing) {
+  scroll-behavior: smooth;
+}
+@media (prefers-reduced-motion: reduce) {
+  .landing-in,
+  .landing-hero-img {
+    animation: none;
+  }
+  .landing [data-reveal] {
+    transition: none;
+  }
+  html:has(.landing) {
+    scroll-behavior: auto;
+  }
+}
+
+/* MapLibre's own controls on the theme's surfaces (the same white as before in light mode). */
+.maplibregl-ctrl-group,
+.maplibregl-ctrl-attrib,
+.maplibregl-ctrl-scale {
+  background-color: var(--color-card) !important;
+  color: var(--color-ink);
+}
+.maplibregl-ctrl-scale {
+  border-color: var(--color-ink) !important;
+}
+.maplibregl-ctrl-attrib,
+.maplibregl-ctrl-attrib a,
+.maplibregl-ctrl-scale {
+  color: var(--color-ink) !important;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .maplibregl-ctrl-icon,
+  :root:not([data-theme="light"]) .maplibregl-ctrl-attrib-button {
+    filter: invert(1) hue-rotate(180deg);
+  }
+}
+:root[data-theme="dark"] .maplibregl-ctrl-icon,
+:root[data-theme="dark"] .maplibregl-ctrl-attrib-button {
+  filter: invert(1) hue-rotate(180deg);
+}

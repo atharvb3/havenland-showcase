@@ -1,0 +1,148 @@
+{
+ "description": "Documents matching '\"notice of realty action\" sale', from Land Management Bureau, and of type Notice",
+ "count": 595,
+ "total_pages": 30,
+ "next_page_url": "https://www.federalregister.gov/api/v1/documents?conditions%5Bagencies%5D%5B%5D=land-management-bureau&conditions%5Bterm%5D=%22notice+of+realty+action%22+sale&conditions%5Btype%5D%5B%5D=NOTICE&fields%5B%5D=title&fields%5B%5D=publication_date&fields%5B%5D=html_url&fields%5B%5D=abstract&fields%5B%5D=document_number&format=json&order=newest&page=2&per_page=20",
+ "results": [
+  {
+   "title": "Intent To Amend the Resource Management Plan and Prepare an Associated Environmental Assessment; Notice of Realty Action: Proposed Sale of Public Land and Reversionary Interest in Socorro County, NM",
+   "publication_date": "2026-07-23",
+   "html_url": "https://www.federalregister.gov/documents/2026/07/23/2026-14887/intent-to-amend-the-resource-management-plan-and-prepare-an-associated-environmental-assessment",
+   "abstract": "In compliance with the National Environmental Policy Act of 1969, as amended (NEPA), and the Federal Land Policy and Management Act of 1976, as amended (FLPMA), the Bureau of Land Management (BLM) New Mexico State Director intends to prepare a resource management plan (RMP) amendment with an associated environmental assessment (EA) for a non-competitive direct sale of public land in Socorro County, New Mexico. Additionally, the BLM will analyze a non-competitive direct sale of a 10-acre parcel reversionary interest conveyance on a Recreation and Public Purpose (R&PP) patent. By this notice the BLM is announcing the beginning of the scoping period to solicit public comments and identify issues, providing the planning criteria for public review, and announcing a comment period on the proposed realty action offering for sale a parcel of public land and reversionary interest.",
+   "document_number": "2026-14887"
+  },
+  {
+   "title": "Notice of Realty Action: Calcasieu Pass Non-Competitive Direct Sale, Cameron Parish, LA",
+   "publication_date": "2026-06-01",
+   "html_url": "https://www.federalregister.gov/documents/2026/06/01/2026-10826/notice-of-realty-action-calcasieu-pass-non-competitive-direct-sale-cameron-parish-la",
+   "abstract": "The Bureau of Land Management (BLM) Southeastern States District Office is proposing a non-competitive (direct) sale of approximately 2.97 acres of public land in Cameron Parish, Louisiana, to the private entity, Cameron Land Ventures LLC, an affiliate of Venture Global LNG, Inc. These entities will be collectively referred to as `Venture Global' throughout this Notice. Venture Global has expressed interest in purchasing the parcel to support the development of a Liquified Natural Gas (LNG) hub that has already been evaluated in an environmental impact statement prepared by the Federal Energy Regulatory Commission. The sale would take place under the authority of the Federal Land Policy and Management Act of 1976 (FLPMA), as amended, and BLM land sale regulations. The sale would be for no less than the appraised fair market value, which will be completed prior to any sale taking place. This notice hereby provides a 45-day period, beginning upon publication in the Federal Register.",
+   "document_number": "2026-10826"
+  },
+  {
+   "title": "Notice of Realty Action: Direct Sale of Public Land in Emery County, Utah",
+   "publication_date": "2026-05-01",
+   "html_url": "https://www.federalregister.gov/documents/2026/05/01/2026-08548/notice-of-realty-action-direct-sale-of-public-land-in-emery-county-utah",
+   "abstract": "The Bureau of Land Management (BLM) proposes a direct sale of a 157.31-acre parcel of public land in Emery County, Utah, to Ferron City (City). This parcel is currently leased to the City under the Recreation and Public Purposes Act (RPPA), and it contains a municipal golf course constructed and operated by the City pursuant to an authorized Plan of Development. The purpose of the sale would be to enable future golf course management that is not limited by the requirements of the RPPA. The parcel would be offered for sale pursuant to the John D. Dingell Jr., Conservation, Management, and Recreation Act. The sale would be subject to the applicable provisions of the Federal Land Policy and Management Act of 1976 (FLPMA), as amended, and the BLM land sale regulations. The surface estate would be sold for no less than the appraised fair market value of $173,000, and it would not contain a reversionary clause.",
+   "document_number": "2026-08548"
+  },
+  {
+   "title": "Notice of Realty Action: Recreation and Public Purposes Act Classification; Rapides and LaSalle Parishes, Louisiana",
+   "publication_date": "2026-04-16",
+   "html_url": "https://www.federalregister.gov/documents/2026/04/16/2026-07397/notice-of-realty-action-recreation-and-public-purposes-act-classification-rapides-and-lasalle",
+   "abstract": "The Bureau of Land Management (BLM) Southeastern States District Office proposes to classify approximately 158.41 acres of public land for lease and/or subsequent conveyance in accordance with the Recreation and Public Purposes Act, as amended (R&PP) to the Louisiana Department of Wildlife and Fisheries (LDWF). The LDWF has filed an application to develop and manage the lands for recreational activities such as hunting, trapping, boating, camping, and bird watching. The BLM is seeking public comments as to the suitability of the lands for lease or conveyance under the R&PP Act. This notice segregates the land from all other forms of appropriation under the public land laws, including the general mining laws, except for lease/ conveyance under the R&PP Act, and leasing under the mineral and geothermal leasing laws, and initiates a period for the public to comment on or protest the proposed classification of the parcel for lease or conveyance.",
+   "document_number": "2026-07397"
+  },
+  {
+   "title": "Realty Action: Direct Sale of Public Lands in Converse County, WY",
+   "publication_date": "2026-04-13",
+   "html_url": "https://www.federalregister.gov/documents/2026/04/13/2026-07117/realty-action-direct-sale-of-public-lands-in-converse-county-wy",
+   "abstract": "The Bureau of Land Management (BLM) proposes a non-competitive (direct) sale of nine parcels of BLM-managed public lands in Wyoming to resolve some of the land jurisdiction patterns found in the Casper Field Office as well as the uneconomic management of these public lands due to private property surrounding the isolated parcels and lack of public access. The parcels, located in Converse County, contain an aggregate of 800 acres and, if approved, would be sold to Kristi Bohlander. The sale would be subject to the applicable provisions of the Federal Land Policy and Management Act of 1976 (FLPMA), as amended, and BLM land sale regulations. The surface estate would be sold for no less than the appraised fair market value of $540,000.",
+   "document_number": "2026-07117"
+  },
+  {
+   "title": "Notice of Realty Action: Direct Sale of Public Lands in La Paz County, AZ",
+   "publication_date": "2026-03-31",
+   "html_url": "https://www.federalregister.gov/documents/2026/03/31/2026-06225/notice-of-realty-action-direct-sale-of-public-lands-in-la-paz-county-az",
+   "abstract": "The Bureau of Land Management (BLM) proposes a non-competitive (direct) sale of a parcel of BLM-managed public lands in Arizona to permanently resolve management challenges of an isolated tract without public access, to resolve its split-estate status, and to facilitate orderly economic development in a way that would benefit local communities. The parcel, located in La Paz County, contains 640 acres and, if approved, would be sold to 174 Power Global, LLC. The sale would be subject to the applicable provisions of the Federal Land Policy and Management Act of 1976, as amended (FLPMA), and the BLM land sale regulations.",
+   "document_number": "2026-06225"
+  },
+  {
+   "title": "Direct Sale of Public Land for Affordable Housing Purposes in the City of Henderson, Nevada",
+   "publication_date": "2026-03-24",
+   "html_url": "https://www.federalregister.gov/documents/2026/03/24/2026-05669/direct-sale-of-public-land-for-affordable-housing-purposes-in-the-city-of-henderson-nevada",
+   "abstract": "The Bureau of Land Management (BLM) proposes to sell an 18.59- acre parcel of public land located in the west portion of Henderson, Nevada, under the authority of section 203 of the Federal Land Policy and Management Act of 1976, as amended (FLPMA); applicable BLM land sale regulations; and the Southern Nevada Public Land Management Act of 1998, as amended (SNPLMA). The BLM intends to conduct a direct sale of the parcel to the City of Henderson, a political subdivision of the State of Nevada, at less than the appraised fair market value, for affordable housing purposes, consistent with section 7(b) of the SNPLMA and applicable BLM policy.",
+   "document_number": "2026-05669"
+  },
+  {
+   "title": "Direct Sale of the Reversionary Interest in a Recreation and Public Purposes Act Patent of Public Land in Jean, NV (NVNV105861510, Legacy N-101356)",
+   "publication_date": "2026-03-11",
+   "html_url": "https://www.federalregister.gov/documents/2026/03/11/2026-04724/direct-sale-of-the-reversionary-interest-in-a-recreation-and-public-purposes-act-patent-of-public",
+   "abstract": "The Bureau of Land Management (BLM), Las Vegas Field Office (LVFO) has determined that the reversionary interest held by the United States in a 480-acre parcel of land previously patented under the Recreation and Public Purposes (R&PP) Act in Jean, Nevada, is acceptable for direct sale (without competition) to the State of Nevada (State), pursuant to section 203 of the Federal Land Policy and Management Act of 1976, as amended (FLPMA). Selling the reversionary interest would allow the State to repurpose the lands for economic development through the construction of commercial facilities and potential future leases to private commercial enterprises. The appraised fair market value (FMV) of the reversionary interest is $50,600,000.",
+   "document_number": "2026-04724"
+  },
+  {
+   "title": "Realty Action: Modified Competitive Sale of 22 Parcels of Public Land in Clark County, Nevada; Termination of Recreation and Public Purposes Act Classification",
+   "publication_date": "2026-02-23",
+   "html_url": "https://www.federalregister.gov/documents/2026/02/23/2026-03516/realty-action-modified-competitive-sale-of-22-parcels-of-public-land-in-clark-county-nevada",
+   "abstract": "The Bureau of Land Management (BLM) proposes to offer 22 parcels of public land totaling 232.89 acres in the Las Vegas Valley (Valley) by modified competitive sale at no less than each parcel's fair market value (FMV) pursuant to the Southern Nevada Public Land Management Act of 1998 (SNPLMA), as amended. The sale would be processed in conformance with applicable provisions of the Federal Land Policy and Management Act of 1976 (FLPMA) and BLM regulations. An online sale is the selected modified competitive bidding procedure that would allow for maximum participation. Additionally, the BLM proposes to remove the classification of a closed 10-acre recreation and public purposes (R&PP) lease regarding parcel NVNV106380155 so that it may be included in this sale.",
+   "document_number": "2026-03516"
+  },
+  {
+   "title": "Direct Sale of Public Lands in Lyon County, NV",
+   "publication_date": "2026-02-23",
+   "html_url": "https://www.federalregister.gov/documents/2026/02/23/2026-03464/direct-sale-of-public-lands-in-lyon-county-nv",
+   "abstract": "The Bureau of Land Management (BLM), Sierra Front Field Office, proposes a non-competitive (direct) sale of 2,062.42 acres of public lands to Atlantic Richfield Company (ARC) at no less than fair market value (FMV). The direct sale includes the underlying mineral estate. The BLM administers these public lands, which are located within and adjacent to the Anaconda Copper Mine Site (ACMS). The BLM will conduct the sale under applicable provisions of the Federal Land Policy and Management Act of 1976, as amended (FLPMA) and BLM land sale regulations. The FMV is $760,000 as appraised under the Uniform Standards of Professional Appraisal Practice (USPAP) for the sale parcels. The FMV presented in the appraisal is less than current remediation expenditures and the future remediation cost forecast. The conclusion is the subject has no market value based on the most reliable information provided.",
+   "document_number": "2026-03464"
+  },
+  {
+   "title": "Notice of Realty Action: Noncompetitive (Direct) Sale of Public Land in Moffat County, CO",
+   "publication_date": "2026-01-14",
+   "html_url": "https://www.federalregister.gov/documents/2026/01/14/2026-00509/notice-of-realty-action-noncompetitive-direct-sale-of-public-land-in-moffat-county-co",
+   "abstract": "The Bureau of Land Management (BLM) is proposing a non- competitive (direct) sale of 2.13 acres of public land in the Little Snake Field Office to Moffat County. The sale would resolve an inadvertent unauthorized use of public land. The sale would be subject to the applicable provisions of the Federal Land Policy and Management Act of 1976 (FLPMA), as amended, and the BLM land sale regulations. The surface estate would be sold for no less than the appraised fair market value of $17,000.00.",
+   "document_number": "2026-00509"
+  },
+  {
+   "title": "Realty Action: Modified Competitive Sale of 11 Parcels of Public Land in Clark County, Nevada",
+   "publication_date": "2024-12-26",
+   "html_url": "https://www.federalregister.gov/documents/2024/12/26/2024-30706/realty-action-modified-competitive-sale-of-11-parcels-of-public-land-in-clark-county-nevada",
+   "abstract": "The Bureau of Land Management (BLM) proposes to offer 11 parcels of public land totaling 89.35 acres in the Las Vegas Valley (Valley) by modified competitive sale at no less than each parcel's Fair Market Value (FMV) pursuant to the Southern Nevada Public Land Management Act of 1998 (SNPLMA), as amended. The sale will be processed in conformance with applicable provisions of the Federal Land Policy and Management Act of 1976 (FLPMA) and BLM regulations.",
+   "document_number": "2024-30706"
+  },
+  {
+   "title": "Notice of Realty Action: Non-Competitive (Direct) Land Sale in Eddy County, New Mexico",
+   "publication_date": "2024-11-29",
+   "html_url": "https://www.federalregister.gov/documents/2024/11/29/2024-27986/notice-of-realty-action-non-competitive-direct-land-sale-in-eddy-county-new-mexico",
+   "abstract": "The Bureau of Land Management (BLM) Carlsbad Field Office is proposing a non-competitive direct sale of 199.89 acres of public land in Eddy County, New Mexico, to the county. The purpose of the sale is for the county to build a light industrial, commercial, and retail activity area. The sale would be subject to the applicable provisions of the Federal Land Policy and Management Act of 1976 (FLPMA), as amended, and BLM land sale regulations. The sale would be for no less than the appraised fair market value of $1.3 million.",
+   "document_number": "2024-27986"
+  },
+  {
+   "title": "Direct Sale of Public Lands in Barstow, San Bernardino County, California",
+   "publication_date": "2024-08-28",
+   "html_url": "https://www.federalregister.gov/documents/2024/08/28/2024-19256/direct-sale-of-public-lands-in-barstow-san-bernardino-county-california",
+   "abstract": "The Bureau of Land Management (BLM) is proposing a non- competitive (direct) sale of public lands near Barstow, San Bernardino County, California, to Burlington Northern Santa Fe (BNSF), LLC, a Delaware Corporation, under the provisions of the Federal Land Policy and Management Act of 1976 (FLPMA), as amended, and BLM land sale regulations. The purpose of the non-competitive land sale to BNSF is to support development of the Barstow International Gateway project, which would facilitate the transfer of goods between different modes of transportation throughout the United States, including rail, truck, and ocean carriers. The sale will be for no less than the appraised fair market value (FMV) of $98,000.",
+   "document_number": "2024-19256"
+  },
+  {
+   "title": "Notice of Realty Action: Direct Sale of Public Land for Affordable Housing Purposes in Clark County, NV",
+   "publication_date": "2024-07-17",
+   "html_url": "https://www.federalregister.gov/documents/2024/07/17/2024-15622/notice-of-realty-action-direct-sale-of-public-land-for-affordable-housing-purposes-in-clark-county",
+   "abstract": "The Bureau of Land Management (BLM) proposes to sell a 20-acre public land parcel located in the southwestern portion of the Las Vegas Valley, Nevada, under the authorities of the Federal Land Policy and Management Act of 1976 (FLPMA), as amended, the BLM land sale regulations, and the Southern Nevada Public Land Management Act of 1998 (SNPLMA), as amended. The BLM proposes that the parcel be sold by direct sale (without competition) to the Clark County Department of Social Services, a division of the State of Nevada, at less than the appraised fair market value for affordable housing purposes pursuant to SNPLMA and applicable BLM policy.",
+   "document_number": "2024-15622"
+  },
+  {
+   "title": "Notice of Realty Action: Modified Competitive Sale of 7 Parcels of Public Land in Lincoln County and White Pine County, Nevada",
+   "publication_date": "2024-07-12",
+   "html_url": "https://www.federalregister.gov/documents/2024/07/12/2024-15286/notice-of-realty-action-modified-competitive-sale-of-7-parcels-of-public-land-in-lincoln-county-and",
+   "abstract": "The Bureau of Land Management (BLM) proposes to offer seven (7) parcels of public land totaling 571.53 acres in Lincoln County and White Pine County by modified competitive sale at no less than each parcel's Fair Market Value (FMV) pursuant to the Lincoln County Conservation, Recreation, and Development Act of 2004 (LCCRDA) and the White Pine County Conservation, Recreation, and Development Act of 2006 (WPCCRDA). The sale will be processed in conformance with applicable provisions of the Federal Land Policy and Management Act of 1976 (FLPMA) and BLM regulations.",
+   "document_number": "2024-15286"
+  },
+  {
+   "title": "Notice of Realty Action: Direct Sale of Public Lands in Custer County, ID",
+   "publication_date": "2024-07-01",
+   "html_url": "https://www.federalregister.gov/documents/2024/07/01/2024-14443/notice-of-realty-action-direct-sale-of-public-lands-in-custer-county-id",
+   "abstract": "The Bureau of Land Management (BLM) proposes a non-competitive (direct) sale of a parcel of BLM-managed public lands in Idaho to permanently resolve the inadvertent and unauthorized use of the land. The parcel, located in Custer County, contains 2.07 acres and, if approved, would be sold to Mr. Raymond M. Simon. The sale would be subject to the applicable provisions of the Federal Land Policy and Management Act of 1976 (FLPMA), as amended, and BLM land sale regulations. The surface and mineral estate would be sold for no less than the appraised fair market value of $30,000.",
+   "document_number": "2024-14443"
+  },
+  {
+   "title": "Notice of Intent To Amend a Resource Management Plan and Prepare an Associated Environmental Assessment; Notice of Realty Action: Proposed Sale of Public Land in Nye County, Nevada",
+   "publication_date": "2024-06-28",
+   "html_url": "https://www.federalregister.gov/documents/2024/06/28/2024-14176/notice-of-intent-to-amend-a-resource-management-plan-and-prepare-an-associated-environmental",
+   "abstract": "In compliance with the National Environmental Policy Act of 1969, as amended (NEPA), and the Federal Land Policy and Management Act of 1976, as amended (FLPMA), the Bureau of Land Management (BLM) Nevada State Director intends to prepare a Resource Management Plan (RMP) Amendment with an associated Environmental Assessment (EA) for the non- competitive direct sale of 248.74 acres of public land in rural east- central Nye County, Nevada to Foreland Refining Corporation (Foreland) (N-100365/NVNV105851725). The sale would be for no less than the appraised fair market value. The sale would be subject to the applicable provisions of section 203 of FLPMA and the BLM land sale regulations. This notice announces the beginning of the scoping period to solicit public comments and identify issues, provides the planning criteria for public review, and announces a comment period on the proposed realty action offering the sale of public land.",
+   "document_number": "2024-14176"
+  },
+  {
+   "title": "Notice of Intent To Amend the Worland Resource Management Plan and Prepare an Associated Environmental Assessment; Notice of Realty Action: Proposed Non-Competitive Direct Sale of 1.0 Acre of Public Lands in Washakie County, Wyoming",
+   "publication_date": "2024-05-02",
+   "html_url": "https://www.federalregister.gov/documents/2024/05/02/2024-09540/notice-of-intent-to-amend-the-worland-resource-management-plan-and-prepare-an-associated",
+   "abstract": "In compliance with the National Environmental Policy Act of 1969, as amended (NEPA), and the Federal Land Policy and Management Act of 1976, as amended (FLPMA), the Bureau of Land Management (BLM) Wyoming State Director intends to prepare a Resource Management Plan (RMP) amendment with an associated Environmental Assessment (EA) for the non-competitive direct sale of public lands in Washakie County, Wyoming, and by this notice is announcing the beginning of the scoping period to solicit public comments and identify issues; providing the planning criteria for public review; and announcing a comment period on the proposed realty action offering a one-acre parcel of public lands by direct sale to TAG Western Properties, LLC for not less than the fair market value of $1,020.00.",
+   "document_number": "2024-09540"
+  },
+  {
+   "title": "Notice of Realty Action: Non-Competitive (Direct) Sale of Public Lands in Sweetwater County, Wyoming",
+   "publication_date": "2024-04-18",
+   "html_url": "https://www.federalregister.gov/documents/2024/04/18/2024-08331/notice-of-realty-action-non-competitive-direct-sale-of-public-lands-in-sweetwater-county-wyoming",
+   "abstract": "The Bureau of Land Management (BLM) proposes a non-competitive (direct) sale of 307.5 acres of public lands in Sweetwater County, Wyoming, to PacifiCorp. The sale would allow PacifiCorp to gain ownership of the property, which is adjacent to the PacifiCorp Jim Bridger power plant and property owned by PacifiCorp. The sale would be subject to applicable provisions of the Federal Land Policy and Management Act of 1976, as amended (FLPMA), and BLM regulations. The appraised fair market value for the sale parcel is $115,000.",
+   "document_number": "2024-08331"
+  }
+ ]
+}

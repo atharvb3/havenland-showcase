@@ -1,0 +1,714 @@
+{
+  "cabin": {
+    "version": 1,
+    "name": "One-bedroom cabin",
+    "width": 8,
+    "depth": 6,
+    "wall_height": 2.7,
+    "rooms": [
+      {
+        "id": "living",
+        "name": "Living + kitchen",
+        "type": "living",
+        "x": 0,
+        "y": 0,
+        "w": 5,
+        "d": 6
+      },
+      {
+        "id": "bed",
+        "name": "Bedroom",
+        "type": "bedroom",
+        "x": 5,
+        "y": 0,
+        "w": 3,
+        "d": 3.6
+      },
+      {
+        "id": "bath",
+        "name": "Bath",
+        "type": "bath",
+        "x": 5,
+        "y": 3.6,
+        "w": 3,
+        "d": 2.4
+      }
+    ],
+    "openings": [
+      {
+        "id": "front",
+        "type": "glass_door",
+        "room": "living",
+        "side": "s",
+        "offset": 1.6,
+        "width": 1.829,
+        "height": 2.032,
+        "sill": 0
+      },
+      {
+        "id": "lw",
+        "type": "window",
+        "room": "living",
+        "side": "w",
+        "offset": 1.5,
+        "width": 1.6,
+        "height": 1.3,
+        "sill": 0.9
+      },
+      {
+        "id": "ln",
+        "type": "window",
+        "room": "living",
+        "side": "n",
+        "offset": 1.4,
+        "width": 2,
+        "height": 1.3,
+        "sill": 0.9
+      },
+      {
+        "id": "d-bed",
+        "type": "door",
+        "room": "living",
+        "side": "e",
+        "offset": 1.2,
+        "width": 0.914,
+        "height": 2.032,
+        "sill": 0
+      },
+      {
+        "id": "d-bath",
+        "type": "door",
+        "room": "living",
+        "side": "e",
+        "offset": 4.6,
+        "width": 0.813,
+        "height": 2.032,
+        "sill": 0
+      },
+      {
+        "id": "bn",
+        "type": "window",
+        "room": "bed",
+        "side": "n",
+        "offset": 0.9,
+        "width": 1.2,
+        "height": 1.3,
+        "sill": 0.9
+      },
+      {
+        "id": "be",
+        "type": "window",
+        "room": "bed",
+        "side": "e",
+        "offset": 1.2,
+        "width": 1.2,
+        "height": 1.3,
+        "sill": 0.9
+      },
+      {
+        "id": "ba",
+        "type": "window",
+        "room": "bath",
+        "side": "e",
+        "offset": 0.8,
+        "width": 0.8,
+        "height": 0.6,
+        "sill": 1.5
+      }
+    ],
+    "roof": {
+      "type": "gable",
+      "pitch_deg": 30,
+      "ridge": "x",
+      "overhang": 0.5
+    },
+    "materials": {
+      "exterior": "cedar_siding",
+      "roof": "standing_seam",
+      "floor": "oak_floor",
+      "trim": "black_planks"
+    }
+  },
+  "commons": {
+    "version": 1,
+    "name": "Commons hall",
+    "width": 12,
+    "depth": 8,
+    "wall_height": 3.2,
+    "rooms": [
+      {
+        "id": "hall",
+        "name": "Hall",
+        "type": "commons",
+        "x": 0,
+        "y": 0,
+        "w": 8,
+        "d": 8
+      },
+      {
+        "id": "kitchen",
+        "name": "Kitchen",
+        "type": "kitchen",
+        "x": 8,
+        "y": 0,
+        "w": 4,
+        "d": 5
+      },
+      {
+        "id": "wash",
+        "name": "Washroom",
+        "type": "bath",
+        "x": 8,
+        "y": 5,
+        "w": 4,
+        "d": 3
+      }
+    ],
+    "openings": [
+      {
+        "id": "front",
+        "type": "glass_door",
+        "room": "hall",
+        "side": "s",
+        "offset": 3,
+        "width": 1.829,
+        "height": 2.032,
+        "sill": 0
+      },
+      {
+        "id": "hs1",
+        "type": "window",
+        "room": "hall",
+        "side": "s",
+        "offset": 0.6,
+        "width": 1.8,
+        "height": 1.6,
+        "sill": 0.9
+      },
+      {
+        "id": "hs2",
+        "type": "window",
+        "room": "hall",
+        "side": "s",
+        "offset": 5.6,
+        "width": 1.8,
+        "height": 1.6,
+        "sill": 0.9
+      },
+      {
+        "id": "hw",
+        "type": "window",
+        "room": "hall",
+        "side": "w",
+        "offset": 2.5,
+        "width": 3,
+        "height": 1.6,
+        "sill": 0.9
+      },
+      {
+        "id": "hn1",
+        "type": "window",
+        "room": "hall",
+        "side": "n",
+        "offset": 1,
+        "width": 2,
+        "height": 1.6,
+        "sill": 0.9
+      },
+      {
+        "id": "hn2",
+        "type": "window",
+        "room": "hall",
+        "side": "n",
+        "offset": 5,
+        "width": 2,
+        "height": 1.6,
+        "sill": 0.9
+      },
+      {
+        "id": "d-kit",
+        "type": "door",
+        "room": "hall",
+        "side": "e",
+        "offset": 2,
+        "width": 0.914,
+        "height": 2.032,
+        "sill": 0
+      },
+      {
+        "id": "d-wash",
+        "type": "door",
+        "room": "hall",
+        "side": "e",
+        "offset": 6,
+        "width": 0.914,
+        "height": 2.032,
+        "sill": 0
+      },
+      {
+        "id": "kn",
+        "type": "window",
+        "room": "kitchen",
+        "side": "n",
+        "offset": 1.2,
+        "width": 1.6,
+        "height": 1.1,
+        "sill": 1.1
+      },
+      {
+        "id": "ke",
+        "type": "window",
+        "room": "kitchen",
+        "side": "e",
+        "offset": 1.5,
+        "width": 1.6,
+        "height": 1.3,
+        "sill": 0.9
+      },
+      {
+        "id": "k-out",
+        "type": "door",
+        "room": "kitchen",
+        "side": "e",
+        "offset": 3.6,
+        "width": 0.914,
+        "height": 2.032,
+        "sill": 0
+      },
+      {
+        "id": "we",
+        "type": "window",
+        "room": "wash",
+        "side": "e",
+        "offset": 1,
+        "width": 1,
+        "height": 0.6,
+        "sill": 1.6
+      }
+    ],
+    "roof": {
+      "type": "gable",
+      "pitch_deg": 28,
+      "ridge": "x",
+      "overhang": 0.6
+    },
+    "materials": {
+      "exterior": "weathered_siding",
+      "roof": "standing_seam",
+      "floor": "plank_floor",
+      "trim": "black_planks"
+    }
+  },
+  "workshop": {
+    "version": 1,
+    "name": "Workshop",
+    "width": 8,
+    "depth": 6,
+    "wall_height": 3.4,
+    "rooms": [
+      {
+        "id": "shop",
+        "name": "Workshop",
+        "type": "workshop",
+        "x": 0,
+        "y": 0,
+        "w": 6,
+        "d": 6
+      },
+      {
+        "id": "store",
+        "name": "Store",
+        "type": "storage",
+        "x": 6,
+        "y": 0,
+        "w": 2,
+        "d": 6
+      }
+    ],
+    "openings": [
+      {
+        "id": "roll",
+        "type": "garage_door",
+        "room": "shop",
+        "side": "s",
+        "offset": 1,
+        "width": 3,
+        "height": 2.8,
+        "sill": 0
+      },
+      {
+        "id": "side",
+        "type": "door",
+        "room": "shop",
+        "side": "w",
+        "offset": 2.5,
+        "width": 0.914,
+        "height": 2.032,
+        "sill": 0
+      },
+      {
+        "id": "sn1",
+        "type": "window",
+        "room": "shop",
+        "side": "n",
+        "offset": 0.8,
+        "width": 1.8,
+        "height": 1,
+        "sill": 1.4
+      },
+      {
+        "id": "sn2",
+        "type": "window",
+        "room": "shop",
+        "side": "n",
+        "offset": 3.4,
+        "width": 1.8,
+        "height": 1,
+        "sill": 1.4
+      },
+      {
+        "id": "d-store",
+        "type": "door",
+        "room": "shop",
+        "side": "e",
+        "offset": 2.5,
+        "width": 0.914,
+        "height": 2.032,
+        "sill": 0
+      }
+    ],
+    "roof": {
+      "type": "shed",
+      "pitch_deg": 10,
+      "ridge": "x",
+      "overhang": 0.4
+    },
+    "materials": {
+      "exterior": "corrugated_metal",
+      "roof": "standing_seam",
+      "floor": "concrete_floor",
+      "trim": "black_planks"
+    }
+  },
+  "greenhouse": {
+    "version": 1,
+    "name": "Greenhouse",
+    "width": 8,
+    "depth": 4,
+    "wall_height": 2.4,
+    "rooms": [
+      {
+        "id": "grow",
+        "name": "Growing room",
+        "type": "greenhouse",
+        "x": 0,
+        "y": 0,
+        "w": 8,
+        "d": 4
+      }
+    ],
+    "openings": [
+      {
+        "id": "door",
+        "type": "door",
+        "room": "grow",
+        "side": "e",
+        "offset": 1.55,
+        "width": 0.914,
+        "height": 2.032,
+        "sill": 0
+      }
+    ],
+    "roof": {
+      "type": "gable",
+      "pitch_deg": 32,
+      "ridge": "x",
+      "overhang": 0.1
+    },
+    "materials": {
+      "exterior": "glass",
+      "roof": "glass",
+      "floor": "concrete_floor",
+      "trim": "white_planks"
+    }
+  },
+  "house": {
+    "version": 1,
+    "name": "Two-bedroom house",
+    "width": 10,
+    "depth": 8,
+    "wall_height": 2.7,
+    "rooms": [
+      {
+        "id": "living",
+        "name": "Living",
+        "type": "living",
+        "x": 0,
+        "y": 3.5,
+        "w": 6,
+        "d": 4.5
+      },
+      {
+        "id": "kitchen",
+        "name": "Kitchen + dining",
+        "type": "kitchen",
+        "x": 0,
+        "y": 0,
+        "w": 4,
+        "d": 3.5
+      },
+      {
+        "id": "hall",
+        "name": "Hall",
+        "type": "hall",
+        "x": 4,
+        "y": 0,
+        "w": 2,
+        "d": 3.5
+      },
+      {
+        "id": "bed1",
+        "name": "Bedroom 1",
+        "type": "bedroom",
+        "x": 6,
+        "y": 4,
+        "w": 4,
+        "d": 4
+      },
+      {
+        "id": "bed2",
+        "name": "Bedroom 2",
+        "type": "bedroom",
+        "x": 6,
+        "y": 0,
+        "w": 4,
+        "d": 2.5
+      },
+      {
+        "id": "bath",
+        "name": "Bath",
+        "type": "bath",
+        "x": 6,
+        "y": 2.5,
+        "w": 4,
+        "d": 1.5
+      }
+    ],
+    "openings": [
+      {
+        "id": "front",
+        "type": "glass_door",
+        "room": "living",
+        "side": "s",
+        "offset": 2,
+        "width": 1.829,
+        "height": 2.032,
+        "sill": 0
+      },
+      {
+        "id": "lw",
+        "type": "window",
+        "room": "living",
+        "side": "w",
+        "offset": 1.4,
+        "width": 1.6,
+        "height": 1.3,
+        "sill": 0.9
+      },
+      {
+        "id": "kn",
+        "type": "window",
+        "room": "kitchen",
+        "side": "n",
+        "offset": 1,
+        "width": 1.8,
+        "height": 1.1,
+        "sill": 1.1
+      },
+      {
+        "id": "kw",
+        "type": "window",
+        "room": "kitchen",
+        "side": "w",
+        "offset": 1,
+        "width": 1.2,
+        "height": 1.3,
+        "sill": 0.9
+      },
+      {
+        "id": "k-l",
+        "type": "door",
+        "room": "kitchen",
+        "side": "s",
+        "offset": 1.2,
+        "width": 1.2,
+        "height": 2.032,
+        "sill": 0
+      },
+      {
+        "id": "h-l",
+        "type": "door",
+        "room": "hall",
+        "side": "s",
+        "offset": 0.5,
+        "width": 0.914,
+        "height": 2.032,
+        "sill": 0
+      },
+      {
+        "id": "h-b2",
+        "type": "door",
+        "room": "hall",
+        "side": "e",
+        "offset": 0.6,
+        "width": 0.813,
+        "height": 2.032,
+        "sill": 0
+      },
+      {
+        "id": "h-bath",
+        "type": "door",
+        "room": "hall",
+        "side": "e",
+        "offset": 2.6,
+        "width": 0.762,
+        "height": 2.032,
+        "sill": 0
+      },
+      {
+        "id": "l-b1",
+        "type": "door",
+        "room": "living",
+        "side": "e",
+        "offset": 1.2,
+        "width": 0.914,
+        "height": 2.032,
+        "sill": 0
+      },
+      {
+        "id": "b1s",
+        "type": "window",
+        "room": "bed1",
+        "side": "s",
+        "offset": 1.4,
+        "width": 1.4,
+        "height": 1.3,
+        "sill": 0.9
+      },
+      {
+        "id": "b1e",
+        "type": "window",
+        "room": "bed1",
+        "side": "e",
+        "offset": 1.2,
+        "width": 1.4,
+        "height": 1.3,
+        "sill": 0.9
+      },
+      {
+        "id": "b2n",
+        "type": "window",
+        "room": "bed2",
+        "side": "n",
+        "offset": 1.4,
+        "width": 1.4,
+        "height": 1.3,
+        "sill": 0.9
+      },
+      {
+        "id": "b2e",
+        "type": "window",
+        "room": "bed2",
+        "side": "e",
+        "offset": 0.6,
+        "width": 1.2,
+        "height": 1.3,
+        "sill": 0.9
+      },
+      {
+        "id": "bte",
+        "type": "window",
+        "room": "bath",
+        "side": "e",
+        "offset": 0.4,
+        "width": 0.7,
+        "height": 0.6,
+        "sill": 1.5
+      }
+    ],
+    "roof": {
+      "type": "hip",
+      "pitch_deg": 26,
+      "ridge": "x",
+      "overhang": 0.5
+    },
+    "materials": {
+      "exterior": "stucco",
+      "roof": "slate",
+      "floor": "oak_floor",
+      "trim": "black_planks"
+    }
+  },
+  "garage": {
+    "version": 1,
+    "name": "Garage",
+    "width": 7.315,
+    "depth": 7.315,
+    "wall_height": 2.75,
+    "rooms": [
+      {
+        "id": "bay",
+        "name": "Garage",
+        "type": "garage",
+        "x": 0,
+        "y": 0,
+        "w": 7.315,
+        "d": 7.315
+      }
+    ],
+    "openings": [
+      {
+        "id": "gd",
+        "type": "garage_door",
+        "room": "bay",
+        "side": "s",
+        "offset": 1.2190000000000003,
+        "width": 4.877,
+        "height": 2.134,
+        "sill": 0
+      },
+      {
+        "id": "side",
+        "type": "door",
+        "room": "bay",
+        "side": "e",
+        "offset": 1.2,
+        "width": 0.914,
+        "height": 2.032,
+        "sill": 0
+      },
+      {
+        "id": "w",
+        "type": "window",
+        "room": "bay",
+        "side": "w",
+        "offset": 3,
+        "width": 1.2,
+        "height": 1,
+        "sill": 1.2
+      }
+    ],
+    "roof": {
+      "type": "gable",
+      "pitch_deg": 25,
+      "ridge": "x",
+      "overhang": 0.3
+    },
+    "materials": {
+      "exterior": "cedar_siding",
+      "roof": "standing_seam",
+      "floor": "oak_floor",
+      "trim": "black_planks"
+    }
+  }
+}

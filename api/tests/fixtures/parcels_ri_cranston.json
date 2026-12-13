@@ -1,0 +1,219 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "id": 11752,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -71.54715024185748,
+       41.76997826021724
+      ],
+      [
+       -71.54840689731189,
+       41.776210320801624
+      ],
+      [
+       -71.54876733169885,
+       41.77798488532463
+      ],
+      [
+       -71.55313206852902,
+       41.776306547890385
+      ],
+      [
+       -71.55192818819029,
+       41.77386976182934
+      ],
+      [
+       -71.55227695930648,
+       41.77378453158693
+      ],
+      [
+       -71.5508700666646,
+       41.77093652845525
+      ],
+      [
+       -71.55196396434194,
+       41.77078870588475
+      ],
+      [
+       -71.55192241643418,
+       41.77050714882631
+      ],
+      [
+       -71.55190740790194,
+       41.77040543514872
+      ],
+      [
+       -71.55178805172856,
+       41.76959570751268
+      ],
+      [
+       -71.55169123618384,
+       41.768935652458254
+      ],
+      [
+       -71.55169105237186,
+       41.768934396554634
+      ],
+      [
+       -71.55165529385546,
+       41.76893447116057
+      ],
+      [
+       -71.55164021422293,
+       41.76836972613674
+      ],
+      [
+       -71.55163900804645,
+       41.768348827784614
+      ],
+      [
+       -71.55162043868395,
+       41.768027146927786
+      ],
+      [
+       -71.55146490170695,
+       41.767193987083346
+      ],
+      [
+       -71.5514443133432,
+       41.767141993952585
+      ],
+      [
+       -71.55140427536463,
+       41.76705278099444
+      ],
+      [
+       -71.55079670879974,
+       41.76569898572328
+      ],
+      [
+       -71.55067269504572,
+       41.76570856978303
+      ],
+      [
+       -71.55061093347372,
+       41.76571334814939
+      ],
+      [
+       -71.5507036885049,
+       41.76593481564113
+      ],
+      [
+       -71.55072045421711,
+       41.76597484766508
+      ],
+      [
+       -71.55094936017225,
+       41.766524178081575
+      ],
+      [
+       -71.55104312775785,
+       41.76674264035414
+      ],
+      [
+       -71.55118951939207,
+       41.76709473050171
+      ],
+      [
+       -71.55119165633752,
+       41.767099125953294
+      ],
+      [
+       -71.55119137134703,
+       41.76709916479528
+      ],
+      [
+       -71.55124475408837,
+       41.76722705896693
+      ],
+      [
+       -71.55128654446557,
+       41.7678224581151
+      ],
+      [
+       -71.55136383836877,
+       41.76892369321086
+      ],
+      [
+       -71.55124894667061,
+       41.76892121544013
+      ],
+      [
+       -71.55008896001019,
+       41.768890613686075
+      ],
+      [
+       -71.54787330663135,
+       41.768832129003115
+      ],
+      [
+       -71.5469131767479,
+       41.768805087854076
+      ],
+      [
+       -71.54715024185748,
+       41.76997826021724
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 11752,
+    "Parcels_CAMALink": "32-8",
+    "Parcels_FeaType": "PARCEL",
+    "Parcels_SrcID": null,
+    "Parcels_AutoNote": null,
+    "Parcels_UpdDate": null,
+    "Parcels_MuniName": "Cranston",
+    "Parcels_ParcelID": "32-8",
+    "Parcels_Ownershp": null,
+    "Parcels_Interest": null,
+    "Parcels_ComName": null,
+    "Parcels_AutoType": null,
+    "Parcels_AutoMeth": null,
+    "Parcels_SrcType": null,
+    "Parcels_SrcDate": null,
+    "CAMAExtract_GISLink": "32-8",
+    "CAMAExtract_PropID": "32-8-0",
+    "CAMAExtract_PlatNum": "32",
+    "CAMAExtract_BlockNum": "tbd",
+    "CAMAExtract_LotNum": "8",
+    "CAMAExtract_SubLotNum": "",
+    "CAMAExtract_UnitNum": "",
+    "CAMAExtract_ParcAddress": "0 SEVEN MILE ROAD",
+    "CAMAExtract_LastBook": "",
+    "CAMAExtract_LastPage": "",
+    "CAMAExtract_LastDocRef": "n/a",
+    "CAMAExtract_LastSaleDate": 330062400000,
+    "CAMAExtract_LastSalePrice": 0,
+    "CAMAExtract_AssessedValueTotal": 555000,
+    "CAMAExtract_AssessedValueLand": 555000,
+    "CAMAExtract_AssessedValueBuildi": null,
+    "CAMAExtract_TaxRollYear": 2026,
+    "CAMAExtract_StateUse": "13",
+    "CAMAExtract_MuniUseCode": "1310",
+    "CAMAExtract_MuniUseCodeDesc": "RES LD POT",
+    "CAMAExtract_AreaAC": 83.3,
+    "CAMAExtract_AreaSF": 3628548,
+    "CAMAExtract_NumBldgs": 1,
+    "CAMAExtract_NumUnits": -99,
+    "CAMAExtract_YearBuilt": 0,
+    "CAMAExtract_NumFloors": null,
+    "CAMAExtract_TotalRooms": null,
+    "CAMAExtract_NumBedrooms": null,
+    "CAMAExtract_NumBathrooms": null,
+    "CAMAExtract_NumHalfBaths": null,
+    "CAMAExtract_GrBldgArea": 0,
+    "CAMAExtract_LivingArea": 0,
+    "Shape__Area": 3636528.748197235,
+    "Shape__Length": 11542.537029551166
+   }
+  }
+ ]
+}

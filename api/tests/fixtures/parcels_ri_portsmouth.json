@@ -1,0 +1,146 @@
+{
+ "type": "FeatureCollection",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "EPSG:4326"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": 390,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -71.2694285334417,
+       41.5507595730486
+      ],
+      [
+       -71.2687137127534,
+       41.5470994635987
+      ],
+      [
+       -71.2702146072058,
+       41.5469152766332
+      ],
+      [
+       -71.2702170715199,
+       41.5469223477607
+      ],
+      [
+       -71.2718035903745,
+       41.5467329655345
+      ],
+      [
+       -71.2710551758636,
+       41.545467921237
+      ],
+      [
+       -71.2710078851949,
+       41.5452512174546
+      ],
+      [
+       -71.2734266664737,
+       41.544797643344
+      ],
+      [
+       -71.2739883614809,
+       41.5460934678025
+      ],
+      [
+       -71.2743047543518,
+       41.5472373069738
+      ],
+      [
+       -71.2756583210301,
+       41.5466227612273
+      ],
+      [
+       -71.2756227036525,
+       41.5468035966391
+      ],
+      [
+       -71.2749589253777,
+       41.5496267742939
+      ],
+      [
+       -71.2732130318782,
+       41.5502285831128
+      ],
+      [
+       -71.2721454906809,
+       41.5503849355563
+      ],
+      [
+       -71.2714708674392,
+       41.5502401767779
+      ],
+      [
+       -71.2696527858303,
+       41.5507660388253
+      ],
+      [
+       -71.2694285334417,
+       41.5507595730486
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID1": 390,
+    "ParcelNumber": "60-26",
+    "GisFullNumber": "60-26",
+    "CamaFullNumber": "60-26",
+    "STREET_NAME": "JEPSON LN",
+    "STREET_NUMBER_INDEX": "0",
+    "STREET_NUMBER": "0",
+    "ACCOUNT_NUMBER": null,
+    "LAND_AREA_IN_ACRES": 62,
+    "Book": "1774-96",
+    "PAGE": "0",
+    "SALE_DATE": "2016-09-29                    ",
+    "AV_PID": "7743                          ",
+    "LOCATION": "0 JEPSON LN",
+    "join_MAP": "60",
+    "Map_Cut": null,
+    "join_BLOCK": "26",
+    "BLOCK_CUT": null,
+    "join_LOT": null,
+    "LOT_CUT": null,
+    "UNIT": null,
+    "Unit_Cut": null,
+    "GIS_ID": "60-26",
+    "TOTAL_ASSESSED_BLDG_VALUE": "0                             ",
+    "TOTAL_ASSESSED_IMPROVEMENTS": "1000                          ",
+    "TOTAL_ASSESSED_LAND_VALUE": "737800                        ",
+    "TOTAL_ASSESSED_PARCEL_VALUE": "738800                        ",
+    "TOTAL_ASSESSED_BLDG_XF_VALUE": "0                             ",
+    "TOTAL_ASSESSED_LAND_OUTBLDG": "1000                          ",
+    "USE_CODE": "1300",
+    "USE_DESCRIPT": "RES LND DE  MDL-00",
+    "USE_CODE_2": null,
+    "USE_2_DESCRIPT": null,
+    "USE_CODE_3": null,
+    "USE_3_DESCRIPT": null,
+    "ZONE": "R30",
+    "ZONE_DESC": null,
+    "FRONTAGE": "0",
+    "ASSESSED_LAND_VALUE": "737800.00",
+    "MUNICIP": "5305",
+    "PARCEL_ID": "60-26",
+    "NHBD": "0075",
+    "NHBD_ADJ": 1.75,
+    "PRICE": "875000                        ",
+    "DEPTH": "0                             ",
+    "LAND_VALUE": "737800.00",
+    "REM_INET_SUPPRESS": "0",
+    "REM_INTRNL_SUPPRESS": null,
+    "Shape__Area": 424359.09765625,
+    "Shape__Length": 3076.798063674292
+   }
+  }
+ ]
+}

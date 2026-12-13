@@ -1,0 +1,69 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "id": 32638,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -93.39789113868238,
+       30.347708210048662
+      ],
+      [
+       -93.39788733377486,
+       30.351352161418205
+      ],
+      [
+       -93.4021003225357,
+       30.35132975800146
+      ],
+      [
+       -93.40210785229783,
+       30.347684029962387
+      ],
+      [
+       -93.39789113868238,
+       30.347708210048662
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID_12": 32638,
+    "OBJECTID_1": 44683,
+    "OBJECTID_2": 47587,
+    "FID_1": 52169,
+    "OBJECTID_3": 53154,
+    "OBJECTID": 135803,
+    "PIN": "210810-0000-340-0001",
+    "ASSESSMENT": "00888656",
+    "PHYSICALAD": " ",
+    "WARD": "6",
+    "DATE_": " ",
+    "Shape_STAr": 163616.250651,
+    "Shape_STLe": 1618.00618935,
+    "FID_2": 51827,
+    "ZONE": "A1",
+    "Zn_Descr": "(A1) AGRICULTURAL",
+    "link": "T_Linked",
+    "PRIOR_ZONI": " ",
+    "ORD_NO": " ",
+    "Distance": 0,
+    "DESCRIPTIO": "TOWNSHIP 8- RANGE 10-             @190810-0000-1200001    5000      @190810-0000-2100001    5000      1/2 INT IN-                       SE NE, NE SE 19  (80 ACS)-40 ACS                   (WW7)                             @200810-0000-1200001    5000",
+    "Shape__Area": 163616.25020625,
+    "Shape__Length": 1618.0061893507268,
+    "ZONE_DATE_": null,
+    "MODIFIED_D": null,
+    "created_us": " ",
+    "created_da": null,
+    "last_edite": " ",
+    "last_edi_1": null,
+    "Shape_ST_1": 163616.250206,
+    "Shape_ST_2": 1618.00618935
+   }
+  }
+ ]
+}

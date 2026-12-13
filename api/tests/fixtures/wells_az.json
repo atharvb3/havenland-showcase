@@ -1,0 +1,684 @@
+{
+ "features": [
+  {
+   "attributes": {
+    "WELL_DEPTH": 310,
+    "WATER_LEVEL": 150,
+    "PUMPRATE": null,
+    "TESTEDRATE": null,
+    "INSTALLED": 957830400000,
+    "WATER_USE": "DOMESTIC",
+    "WELL_CANCELLED": null,
+    "REGISTRY_ID": "580608",
+    "DRILL_LOG": "X"
+   },
+   "geometry": {
+    "x": -112.52882884776663,
+    "y": 34.68201110754741
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": 390,
+    "WATER_LEVEL": 170,
+    "PUMPRATE": null,
+    "TESTEDRATE": null,
+    "INSTALLED": 950918400000,
+    "WATER_USE": "DOMESTIC",
+    "WELL_CANCELLED": null,
+    "REGISTRY_ID": "579571",
+    "DRILL_LOG": "X"
+   },
+   "geometry": {
+    "x": -112.52882884776663,
+    "y": 34.68201110754741
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": 310,
+    "WATER_LEVEL": 150,
+    "PUMPRATE": null,
+    "TESTEDRATE": null,
+    "INSTALLED": 957830400000,
+    "WATER_USE": "DOMESTIC",
+    "WELL_CANCELLED": null,
+    "REGISTRY_ID": "580608",
+    "DRILL_LOG": "X"
+   },
+   "geometry": {
+    "x": -112.52882884776663,
+    "y": 34.68201110754741
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": 440,
+    "WATER_LEVEL": 250,
+    "PUMPRATE": 10,
+    "TESTEDRATE": 15,
+    "INSTALLED": 989452800000,
+    "WATER_USE": "DOMESTIC",
+    "WELL_CANCELLED": null,
+    "REGISTRY_ID": "586687",
+    "DRILL_LOG": "X"
+   },
+   "geometry": {
+    "x": -112.53110679402894,
+    "y": 34.68378586244644
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": 360,
+    "WATER_LEVEL": 260,
+    "PUMPRATE": null,
+    "TESTEDRATE": null,
+    "INSTALLED": 941155200000,
+    "WATER_USE": "DOMESTIC",
+    "WELL_CANCELLED": null,
+    "REGISTRY_ID": "571360",
+    "DRILL_LOG": "X"
+   },
+   "geometry": {
+    "x": -112.5310938054317,
+    "y": 34.68011619982395
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": 400,
+    "WATER_LEVEL": 300,
+    "PUMPRATE": null,
+    "TESTEDRATE": null,
+    "INSTALLED": 941068800000,
+    "WATER_USE": "DOMESTIC",
+    "WELL_CANCELLED": null,
+    "REGISTRY_ID": "571363",
+    "DRILL_LOG": "X"
+   },
+   "geometry": {
+    "x": -112.5310938054317,
+    "y": 34.68011619982395
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": 510,
+    "WATER_LEVEL": 390,
+    "PUMPRATE": 10,
+    "TESTEDRATE": 35,
+    "INSTALLED": 759715200000,
+    "WATER_USE": "DOMESTIC",
+    "WELL_CANCELLED": null,
+    "REGISTRY_ID": "542059",
+    "DRILL_LOG": "X"
+   },
+   "geometry": {
+    "x": -112.5310938054317,
+    "y": 34.68011619982395
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": 400,
+    "WATER_LEVEL": 300,
+    "PUMPRATE": 30,
+    "TESTEDRATE": 30,
+    "INSTALLED": 942019200000,
+    "WATER_USE": "DOMESTIC",
+    "WELL_CANCELLED": null,
+    "REGISTRY_ID": "571361",
+    "DRILL_LOG": "X"
+   },
+   "geometry": {
+    "x": -112.5310938054317,
+    "y": 34.68011619982395
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": 420,
+    "WATER_LEVEL": null,
+    "PUMPRATE": null,
+    "TESTEDRATE": null,
+    "INSTALLED": 942105600000,
+    "WATER_USE": "DOMESTIC",
+    "WELL_CANCELLED": null,
+    "REGISTRY_ID": "571362",
+    "DRILL_LOG": "X"
+   },
+   "geometry": {
+    "x": -112.5310938054317,
+    "y": 34.68011619982395
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": 400,
+    "WATER_LEVEL": 208,
+    "PUMPRATE": 16,
+    "TESTEDRATE": 20,
+    "INSTALLED": 1028592000000,
+    "WATER_USE": "DOMESTIC",
+    "WELL_CANCELLED": null,
+    "REGISTRY_ID": "593434",
+    "DRILL_LOG": "X"
+   },
+   "geometry": {
+    "x": -112.52884394043518,
+    "y": 34.683841323134565
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": null,
+    "WATER_LEVEL": null,
+    "PUMPRATE": null,
+    "TESTEDRATE": null,
+    "INSTALLED": null,
+    "WATER_USE": "DOMESTIC",
+    "WELL_CANCELLED": "N",
+    "REGISTRY_ID": "932058",
+    "DRILL_LOG": null
+   },
+   "geometry": {
+    "x": -112.52884394043518,
+    "y": 34.683841323134565
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": 426,
+    "WATER_LEVEL": 212,
+    "PUMPRATE": 16,
+    "TESTEDRATE": 35,
+    "INSTALLED": 991785600000,
+    "WATER_USE": "DOMESTIC",
+    "WELL_CANCELLED": null,
+    "REGISTRY_ID": "583107",
+    "DRILL_LOG": "X"
+   },
+   "geometry": {
+    "x": -112.52884394043518,
+    "y": 34.683841323134565
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": 350,
+    "WATER_LEVEL": 116,
+    "PUMPRATE": 10,
+    "TESTEDRATE": 0,
+    "INSTALLED": 987552000000,
+    "WATER_USE": "DOMESTIC",
+    "WELL_CANCELLED": null,
+    "REGISTRY_ID": "586108",
+    "DRILL_LOG": "X"
+   },
+   "geometry": {
+    "x": -112.53337065365679,
+    "y": 34.6818909267327
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": null,
+    "WATER_LEVEL": null,
+    "PUMPRATE": null,
+    "TESTEDRATE": null,
+    "INSTALLED": null,
+    "WATER_USE": null,
+    "WELL_CANCELLED": "N",
+    "REGISTRY_ID": "302396",
+    "DRILL_LOG": null
+   },
+   "geometry": {
+    "x": -112.52881484856593,
+    "y": 34.68018087772025
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": null,
+    "WATER_LEVEL": null,
+    "PUMPRATE": null,
+    "TESTEDRATE": null,
+    "INSTALLED": null,
+    "WATER_USE": "DOMESTIC",
+    "WELL_CANCELLED": "N",
+    "REGISTRY_ID": "932002",
+    "DRILL_LOG": null
+   },
+   "geometry": {
+    "x": -112.52881484856593,
+    "y": 34.68018087772025
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": null,
+    "WATER_LEVEL": null,
+    "PUMPRATE": null,
+    "TESTEDRATE": null,
+    "INSTALLED": null,
+    "WATER_USE": null,
+    "WELL_CANCELLED": "N",
+    "REGISTRY_ID": "300136",
+    "DRILL_LOG": null
+   },
+   "geometry": {
+    "x": -112.52881484856593,
+    "y": 34.68018087772025
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": null,
+    "WATER_LEVEL": null,
+    "PUMPRATE": null,
+    "TESTEDRATE": null,
+    "INSTALLED": null,
+    "WATER_USE": "DOMESTIC",
+    "WELL_CANCELLED": "Y",
+    "REGISTRY_ID": "205706",
+    "DRILL_LOG": null
+   },
+   "geometry": {
+    "x": -112.5333685516867,
+    "y": 34.68373037353926
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": 300,
+    "WATER_LEVEL": 115,
+    "PUMPRATE": null,
+    "TESTEDRATE": null,
+    "INSTALLED": 1127606400000,
+    "WATER_USE": "DOMESTIC",
+    "WELL_CANCELLED": null,
+    "REGISTRY_ID": "902876",
+    "DRILL_LOG": "X"
+   },
+   "geometry": {
+    "x": -112.5333685516867,
+    "y": 34.68373037353926
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": 350,
+    "WATER_LEVEL": 118,
+    "PUMPRATE": null,
+    "TESTEDRATE": null,
+    "INSTALLED": 958608000000,
+    "WATER_USE": "DOMESTIC",
+    "WELL_CANCELLED": null,
+    "REGISTRY_ID": "581176",
+    "DRILL_LOG": "X"
+   },
+   "geometry": {
+    "x": -112.533371832071,
+    "y": 34.68006050780174
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": 355,
+    "WATER_LEVEL": 124,
+    "PUMPRATE": null,
+    "TESTEDRATE": null,
+    "INSTALLED": 932515200000,
+    "WATER_USE": "DOMESTIC",
+    "WELL_CANCELLED": null,
+    "REGISTRY_ID": "576182",
+    "DRILL_LOG": "X"
+   },
+   "geometry": {
+    "x": -112.533371832071,
+    "y": 34.68006050780174
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": 335,
+    "WATER_LEVEL": 115,
+    "PUMPRATE": null,
+    "TESTEDRATE": null,
+    "INSTALLED": 940550400000,
+    "WATER_USE": "DOMESTIC",
+    "WELL_CANCELLED": "N",
+    "REGISTRY_ID": "577667",
+    "DRILL_LOG": "X"
+   },
+   "geometry": {
+    "x": -112.533371832071,
+    "y": 34.68006050780174
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": 426,
+    "WATER_LEVEL": 205,
+    "PUMPRATE": null,
+    "TESTEDRATE": null,
+    "INSTALLED": 916704000000,
+    "WATER_USE": "DOMESTIC",
+    "WELL_CANCELLED": null,
+    "REGISTRY_ID": "572512",
+    "DRILL_LOG": "X"
+   },
+   "geometry": {
+    "x": -112.52655949162629,
+    "y": 34.682066606733024
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": 427,
+    "WATER_LEVEL": 186,
+    "PUMPRATE": null,
+    "TESTEDRATE": null,
+    "INSTALLED": 916963200000,
+    "WATER_USE": "DOMESTIC",
+    "WELL_CANCELLED": null,
+    "REGISTRY_ID": "572185",
+    "DRILL_LOG": "X"
+   },
+   "geometry": {
+    "x": -112.52655949162629,
+    "y": 34.682066606733024
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": 425,
+    "WATER_LEVEL": 202,
+    "PUMPRATE": null,
+    "TESTEDRATE": null,
+    "INSTALLED": 950918400000,
+    "WATER_USE": "DOMESTIC",
+    "WELL_CANCELLED": null,
+    "REGISTRY_ID": "575379",
+    "DRILL_LOG": "X"
+   },
+   "geometry": {
+    "x": -112.52655949162629,
+    "y": 34.682066606733024
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": null,
+    "WATER_LEVEL": null,
+    "PUMPRATE": null,
+    "TESTEDRATE": null,
+    "INSTALLED": null,
+    "WATER_USE": null,
+    "WELL_CANCELLED": null,
+    "REGISTRY_ID": "579167",
+    "DRILL_LOG": null
+   },
+   "geometry": {
+    "x": -112.52655949162629,
+    "y": 34.682066606733024
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": 365,
+    "WATER_LEVEL": 265,
+    "PUMPRATE": null,
+    "TESTEDRATE": null,
+    "INSTALLED": 927244800000,
+    "WATER_USE": "DOMESTIC",
+    "WELL_CANCELLED": null,
+    "REGISTRY_ID": "573487",
+    "DRILL_LOG": "X"
+   },
+   "geometry": {
+    "x": -112.53111228278152,
+    "y": 34.685625213997746
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": 426,
+    "WATER_LEVEL": 200,
+    "PUMPRATE": 226,
+    "TESTEDRATE": 29,
+    "INSTALLED": 907113600000,
+    "WATER_USE": "DOMESTIC",
+    "WELL_CANCELLED": null,
+    "REGISTRY_ID": "568891",
+    "DRILL_LOG": "X"
+   },
+   "geometry": {
+    "x": -112.52658108220481,
+    "y": 34.68389674187163
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": 425,
+    "WATER_LEVEL": 205,
+    "PUMPRATE": 7,
+    "TESTEDRATE": 35,
+    "INSTALLED": 911952000000,
+    "WATER_USE": "DOMESTIC",
+    "WELL_CANCELLED": null,
+    "REGISTRY_ID": "571262",
+    "DRILL_LOG": "X"
+   },
+   "geometry": {
+    "x": -112.52658108220481,
+    "y": 34.68389674187163
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": 385,
+    "WATER_LEVEL": 194,
+    "PUMPRATE": null,
+    "TESTEDRATE": null,
+    "INSTALLED": null,
+    "WATER_USE": "DOMESTIC",
+    "WELL_CANCELLED": null,
+    "REGISTRY_ID": "902678",
+    "DRILL_LOG": "X"
+   },
+   "geometry": {
+    "x": -112.5288579439986,
+    "y": 34.68567155186343
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": 313,
+    "WATER_LEVEL": 0,
+    "PUMPRATE": 0,
+    "TESTEDRATE": 0,
+    "INSTALLED": 94694400000,
+    "WATER_USE": "DOMESTIC",
+    "WELL_CANCELLED": null,
+    "REGISTRY_ID": "634475",
+    "DRILL_LOG": null
+   },
+   "geometry": {
+    "x": -112.52771837939198,
+    "y": 34.67925688294867
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": 200,
+    "WATER_LEVEL": 0,
+    "PUMPRATE": 17,
+    "TESTEDRATE": 17,
+    "INSTALLED": null,
+    "WATER_USE": "DOMESTIC, STOCK",
+    "WELL_CANCELLED": null,
+    "REGISTRY_ID": "635137",
+    "DRILL_LOG": null
+   },
+   "geometry": {
+    "x": -112.52771837939198,
+    "y": 34.67925688294867
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": 110,
+    "WATER_LEVEL": 80,
+    "PUMPRATE": 20,
+    "TESTEDRATE": 20,
+    "INSTALLED": 31536000000,
+    "WATER_USE": "IRRIGATION, DOMESTIC",
+    "WELL_CANCELLED": null,
+    "REGISTRY_ID": "633617",
+    "DRILL_LOG": null
+   },
+   "geometry": {
+    "x": -112.52771837939198,
+    "y": 34.67925688294867
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": 440,
+    "WATER_LEVEL": 227,
+    "PUMPRATE": null,
+    "TESTEDRATE": null,
+    "INSTALLED": 1646006400000,
+    "WATER_USE": "DOMESTIC",
+    "WELL_CANCELLED": null,
+    "REGISTRY_ID": "236016",
+    "DRILL_LOG": "X"
+   },
+   "geometry": {
+    "x": -112.52653681229621,
+    "y": 34.68023648470405
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": 400,
+    "WATER_LEVEL": 190,
+    "PUMPRATE": null,
+    "TESTEDRATE": null,
+    "INSTALLED": 896832000000,
+    "WATER_USE": "DOMESTIC",
+    "WELL_CANCELLED": null,
+    "REGISTRY_ID": "568331",
+    "DRILL_LOG": "X"
+   },
+   "geometry": {
+    "x": -112.53108739688349,
+    "y": 34.67828587504614
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": 342,
+    "WATER_LEVEL": 102,
+    "PUMPRATE": null,
+    "TESTEDRATE": null,
+    "INSTALLED": 897004800000,
+    "WATER_USE": "DOMESTIC",
+    "WELL_CANCELLED": null,
+    "REGISTRY_ID": "568316",
+    "DRILL_LOG": "X"
+   },
+   "geometry": {
+    "x": -112.53108739688349,
+    "y": 34.67828587504614
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": 460,
+    "WATER_LEVEL": 220,
+    "PUMPRATE": 1,
+    "TESTEDRATE": 1,
+    "INSTALLED": 252460800000,
+    "WATER_USE": "DOMESTIC",
+    "WELL_CANCELLED": null,
+    "REGISTRY_ID": "636438",
+    "DRILL_LOG": null
+   },
+   "geometry": {
+    "x": -112.53108739688349,
+    "y": 34.67828587504614
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": 500,
+    "WATER_LEVEL": 320,
+    "PUMPRATE": null,
+    "TESTEDRATE": null,
+    "INSTALLED": 1479340800000,
+    "WATER_USE": "DOMESTIC",
+    "WELL_CANCELLED": "N",
+    "REGISTRY_ID": "920159",
+    "DRILL_LOG": "X"
+   },
+   "geometry": {
+    "x": -112.52880068582986,
+    "y": 34.67834163264361
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": 385,
+    "WATER_LEVEL": 170,
+    "PUMPRATE": null,
+    "TESTEDRATE": null,
+    "INSTALLED": 897264000000,
+    "WATER_USE": "DOMESTIC",
+    "WELL_CANCELLED": null,
+    "REGISTRY_ID": "568318",
+    "DRILL_LOG": "X"
+   },
+   "geometry": {
+    "x": -112.52880068582986,
+    "y": 34.67834163264361
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": 350,
+    "WATER_LEVEL": 115,
+    "PUMPRATE": 40,
+    "TESTEDRATE": 40,
+    "INSTALLED": 1273104000000,
+    "WATER_USE": "DOMESTIC, IRRIGATION",
+    "WELL_CANCELLED": null,
+    "REGISTRY_ID": "912007",
+    "DRILL_LOG": "X"
+   },
+   "geometry": {
+    "x": -112.53565090824267,
+    "y": 34.681835163407854
+   }
+  },
+  {
+   "attributes": {
+    "WELL_DEPTH": 220,
+    "WATER_LEVEL": 160,
+    "PUMPRATE": 10,
+    "TESTEDRATE": 30,
+    "INSTALLED": 724550400000,
+    "WATER_USE": "DOMESTIC",
+    "WELL_CANCELLED": null,
+    "REGISTRY_ID": "537569",
+    "DRILL_LOG": "X"
+   },
+   "geometry": {
+    "x": -112.53565090824267,
+    "y": 34.681835163407854
+   }
+  }
+ ]
+}

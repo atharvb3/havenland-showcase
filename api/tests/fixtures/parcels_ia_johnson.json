@@ -1,0 +1,145 @@
+{
+ "type": "FeatureCollection",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "EPSG:4326"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": 29370,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -91.448752613407,
+       41.8017598495339
+      ],
+      [
+       -91.4486671089406,
+       41.7982044341685
+      ],
+      [
+       -91.4533902292284,
+       41.7981768071752
+      ],
+      [
+       -91.4534644201857,
+       41.801778875439
+      ],
+      [
+       -91.448752613407,
+       41.8017598495339
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 29370,
+    "PPN": "0129126001",
+    "FeaType": 10,
+    "CondoCode": null,
+    "Dist": "CES  ",
+    "Districtname": "CEDAR-SOLON",
+    "AreaSchool": "10",
+    "CityTownShipAbbrev": "CE   ",
+    "SchoolAbbrev": "SO   ",
+    "CityTownship": "CEDAR                    ",
+    "School": "SOLON SCHOOL",
+    "AlternateID": "01-O",
+    "Section": "29",
+    "Township": "81",
+    "Range": "5",
+    "SubDivision": "0",
+    "Block": "    ",
+    "LegalDescription": "STR 29-81-5   NW NE ",
+    "DeedDate": "20191204",
+    "DeedBook": "5986",
+    "DeedPage": "32",
+    "ContractDate": null,
+    "ContractBook": null,
+    "ContractPage": null,
+    "TifDist": "",
+    "Year": "2025",
+    "ExemptCode": null,
+    "LandValue_Full": 86500,
+    "BldgValue_Full": 0,
+    "DwellValue_Full": 0,
+    "TotalValue_Full": 86500,
+    "LandValue_Exempt": null,
+    "BldgValue_Exempt": null,
+    "DwellValue_Exempt": null,
+    "TotalValue_Exempt": null,
+    "LandValue_Assessed": 86500,
+    "BldgValue_Assessed": 0,
+    "DwellValue_Assessed": 0,
+    "TotalValue_Assessed": 86500,
+    "LandValue_PriorAssessed": 70800,
+    "BldgValue_PriorAssessed": 0,
+    "DwellValue_PriorAssessed": 0,
+    "TotalValue_PriorAssessed": 70800,
+    "LandValue_PriorFull": 70800,
+    "BldgValue_PriorFull": 0,
+    "DwellValue_PriorFull": 0,
+    "TotalValue_PriorFull": 70800,
+    "LandValue_Taxable": 51416,
+    "BldgValue_Taxable": 0,
+    "DwellValue_Taxable": 0,
+    "TotalValue_Taxable": 51416,
+    "PropClass": "A",
+    "SubClass": "",
+    "MilitaryCredit_Avail": 0,
+    "MilitaryCredit_Applied": "NO",
+    "HomesteadCredit_Avail": 0,
+    "HomesteadCredit_Applied": "NO",
+    "BPTC": "N",
+    "BPTCUnitNumber": null,
+    "Section42Housing": "N",
+    "CSRPoints": "2950.70",
+    "Acres_Exempt": 0,
+    "Acres_Net": 38,
+    "BldgCount": "0",
+    "DwellCount": "0",
+    "UnitCount": "0.0000",
+    "HouseNumber": null,
+    "HouseNumSuffix": "",
+    "PreDirection": null,
+    "Street": null,
+    "StreetSuffix": null,
+    "PostDirection": null,
+    "AptUnitDesc": "",
+    "AptUnit": "",
+    "City": null,
+    "State": null,
+    "ZipCode": null,
+    "ZipPlus4": null,
+    "PropertyAddress": "   ",
+    "LastModified": "2024-10-15 09:52:02",
+    "ChangeFlag": "N",
+    "SiteAddress": "",
+    "WebLink": "https://ww1.johnsoncountyiowa.gov/RealEstate/Parcel/Details/0129126001",
+    "District": "Solon Community School District",
+    "District_Link": "https://www.solon.k12.ia.us",
+    "Elementary_School": "Lakeview Elementary",
+    "Elementary_School_Link": "https://www.solon.k12.ia.us/o/lakeview",
+    "Middle_School": "Solon Middle School",
+    "Middle_School_Link": "https://www.solon.k12.ia.us/o/sms",
+    "High_School": "Solon High School",
+    "High_School_Link": "https://www.solon.k12.ia.us/o/shs",
+    "Assessors_Link": "https://beacon.schneidercorp.com/Application.aspx?AppID=86&LayerID=841&PageTypeID=4&PageID=572&KeyValue=0129126001",
+    "HomesteadCredit65__Avail": "N",
+    "Tier_One": "",
+    "Long_DD": -91.45106688,
+    "Lat_DD": 41.79997154,
+    "Connect_Link": "https://explorer.pictometry.com/?lat=41.799971540519365&lon=-91.451066878414494",
+    "Pictometry_Link": "https://gis.johnsoncountyiowa.gov/php/ipa.php?lat=41.799971540519365&lon=-91.451066878414494",
+    "PPNAddress": "0129126001 - No Address",
+    "Shape__Area": 280644.40234375,
+    "Shape__Length": 2119.267139759354
+   }
+  }
+ ]
+}

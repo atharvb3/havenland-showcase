@@ -1,0 +1,100 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "id": 42403,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -95.54622691188297,
+       41.35065813194078
+      ],
+      [
+       -95.55103674040484,
+       41.35074348939375
+      ],
+      [
+       -95.55104345939156,
+       41.35074360867429
+      ],
+      [
+       -95.55104287192081,
+       41.350688671757084
+      ],
+      [
+       -95.55100544042183,
+       41.34718766722748
+      ],
+      [
+       -95.55097992790151,
+       41.34718762885046
+      ],
+      [
+       -95.55097862382473,
+       41.34718762680662
+      ],
+      [
+       -95.55097846602733,
+       41.3471876260081
+      ],
+      [
+       -95.546196119391,
+       41.347181675703865
+      ],
+      [
+       -95.54622691188297,
+       41.35065813194078
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "GlobalID": "{0B382BBB-21EA-4D23-8E4A-8753C1464EF9}",
+    "OBJECTID": 42403,
+    "TAXPIN": "764127300005",
+    "LandType": null,
+    "PIN": "764127300005",
+    "OLDPIN": "088029027025600000000",
+    "ADDRESS": "",
+    "HOUSENUM": "",
+    "SUBDIV": "",
+    "PLATLINK": "",
+    "SUBDIVISIONCODE": "",
+    "block": "",
+    "lot": "",
+    "CityCode": "",
+    "LEGAL": "YORK TWP 27-76-41 SE SW ",
+    "PLSS": "76-41-27",
+    "FILEDATE": "02/20/26",
+    "DEED": "https://rec.pottcounty-ia.gov/IAPottawattamie/AvaWeb/#!/search?DocName=2026-01901",
+    "DEEDDATE": "02/20/26",
+    "BOOK": "2026",
+    "PAGE": "01901",
+    "RECORDER": "https://rec.pottcounty-ia.gov/IAPottawattamie/AvaWeb/#!/search?DocName=2026-01901",
+    "NETACRES": 39.24,
+    "PARCELAREA": 38.86,
+    "PROPCLASS": "A",
+    "LANDVALUE": 93700,
+    "BLDGVALUE": 0,
+    "DWELLVALUE": 0,
+    "TOTALVALUE": 93700,
+    "TAXDIST": "088 - YORK TOWNSHIP/RIVERSIDE, 0.0000000000",
+    "ASSESSOR": "https://www.pottco.org/x/card?lname=&fname=&address=&townzip=&parcel=764127300005&Map=on&Find=Search",
+    "SCHOOLDIST": "Riverside Community",
+    "SCHOOLDISTLINK": "http://www.riversideschools.org/",
+    "SCHOOLS": "Riverside Elementary, Riverside Middle, Riverside High",
+    "PRIMARYRURALZONING": "A-2",
+    "PRIMARYCBZONING": "",
+    "PRIMARYCBZONINGDESCRIPTION": "",
+    "PINLINK": "=HYPERLINK(\"https://gis.pottcounty-ia.gov/Html5?&run=LocatePIN&PIN=764127300005\", \"View Map\")",
+    "X": -95.54862693,
+    "Y": 41.34894328,
+    "Shape__Area": 1692789.6990085712,
+    "Shape__Length": 5205.591721334083
+   }
+  }
+ ]
+}

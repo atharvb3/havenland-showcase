@@ -1,0 +1,135 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "id": 33374,
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -123.44424409764338,
+        44.876618670442014
+       ],
+       [
+        -123.44440329676308,
+        44.876685811585695
+       ],
+       [
+        -123.4446548317408,
+        44.87701842315836
+       ],
+       [
+        -123.44425228502612,
+        44.877990957340394
+       ],
+       [
+        -123.44425379124532,
+        44.878243444914034
+       ],
+       [
+        -123.44424691736349,
+        44.88370404888011
+       ],
+       [
+        -123.4468048884933,
+        44.88369938584515
+       ],
+       [
+        -123.44936285798639,
+        44.88369466616384
+       ],
+       [
+        -123.45961402352962,
+        44.883665631564625
+       ],
+       [
+        -123.45961201220638,
+        44.87638465799927
+       ],
+       [
+        -123.45443049626802,
+        44.876398119688645
+       ],
+       [
+        -123.44935757219278,
+        44.87641107183945
+       ],
+       [
+        -123.44424293588769,
+        44.87642390439504
+       ],
+       [
+        -123.44424409764338,
+        44.876618670442014
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        -123.44424879649311,
+        44.87740617845609
+       ],
+       [
+        -123.44440559188406,
+        44.87703636214144
+       ],
+       [
+        -123.44424532570864,
+        44.87682443658224
+       ],
+       [
+        -123.44424879649311,
+        44.87740617845609
+       ]
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 33374,
+    "TaxlotTemp_FID_Taxlot_Sample_CDES": null,
+    "TaxlotTemp_MapNumber": "8.6.17",
+    "TaxlotTemp_ORMapNum": "2708.00S06.00W1700--0000",
+    "TaxlotTemp_TAXLOT": "600",
+    "TaxlotTemp_SpecialInt": " ",
+    "TaxlotTemp_MapTaxlot": "861700  600",
+    "TaxlotTemp_ORTaxlot": "2708.00S06.00W1700--000000600",
+    "TaxlotTemp_TaxlotFeet": 0,
+    "TaxlotTemp_TaxlotAcre": 239.19,
+    "AcctTable_OBJECTID": null,
+    "AcctTable_County": null,
+    "AcctTable_SIMapTax": "",
+    "AcctTable_PrimAccNum": "329453",
+    "AcctTable_SiteAddNam": "",
+    "AcctTable_SiteAddCty": "",
+    "AcctTable_SiteZip": "",
+    "AcctTable_InstYear": 2021,
+    "AcctTable_InstMonth": 12,
+    "AcctTable_InstId": "2022-9411",
+    "AcctTable_InstType": "WARRANTY DEED",
+    "AcctTable_Dwelling": "N",
+    "AcctTable_PrpClass": "600",
+    "AcctTable_PrpClsDsc": "VACANT H&B USE FOREST, NOT DESIGNATED, ZONING NOT SIGNIFICANT",
+    "AcctTable_AstLndVal": 130525,
+    "AcctTable_AstImpVal": 0,
+    "AcctTable_AstValue": 130525,
+    "AcctTable_SA": "25",
+    "AcctTable_MA": "06",
+    "AcctTable_NH": "000",
+    "AcctTable_TaxCode": "5703",
+    "AcctTable_TaxCodeArea": "239.19",
+    "AcctTable_Unit_ID": 20249,
+    "AcctTable_Account_ID": 329453,
+    "AcctTable_Acct_Acres": 239.19,
+    "AcctTable_Acct_SqFt": "0",
+    "AcctTable_Sales_Price": null,
+    "Shape__Area": 10547959.480461242,
+    "Shape__Length": 13770.876838481801
+   }
+  }
+ ]
+}

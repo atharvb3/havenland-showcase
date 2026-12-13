@@ -1,0 +1,58 @@
+{
+ "version": 0.6,
+ "elements": [
+  {
+   "type": "way",
+   "id": 1,
+   "tags": {
+    "power": "minor_line",
+    "voltage": "12470"
+   },
+   "geometry": [
+    {
+     "lat": 34.683,
+     "lon": -112.533
+    },
+    {
+     "lat": 34.683,
+     "lon": -112.528
+    }
+   ]
+  },
+  {
+   "type": "node",
+   "id": 2,
+   "lat": 34.683,
+   "lon": -112.5305,
+   "tags": {
+    "power": "pole"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3,
+   "lat": 34.6829,
+   "lon": -112.53,
+   "tags": {
+    "power": "transformer"
+   }
+  },
+  {
+   "type": "way",
+   "id": 4,
+   "tags": {
+    "highway": "residential"
+   },
+   "geometry": [
+    {
+     "lat": 34.68,
+     "lon": -112.53
+    },
+    {
+     "lat": 34.69,
+     "lon": -112.53
+    }
+   ]
+  }
+ ]
+}

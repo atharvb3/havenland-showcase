@@ -1,0 +1,250 @@
+{
+ "Temperature_Variables|SSP245": {
+  "features": [
+   {
+    "attributes": {
+     "GEOID": "15060202",
+     "NAME": "Upper Verde",
+     "Begin_Date": 3471292800000,
+     "TMAX": 74.08472,
+     "TMIN": 43.62699
+    }
+   },
+   {
+    "attributes": {
+     "GEOID": "15060202",
+     "NAME": "Upper Verde",
+     "Begin_Date": 2524608000000,
+     "TMAX": 73.03254,
+     "TMIN": 42.45277
+    }
+   },
+   {
+    "attributes": {
+     "GEOID": "15060202",
+     "NAME": "Upper Verde",
+     "Begin_Date": 1262304000000,
+     "TMAX": 70.70432,
+     "TMIN": 40.3105
+    }
+   }
+  ]
+ },
+ "Temperature_Variables|SSP585": {
+  "features": [
+   {
+    "attributes": {
+     "GEOID": "15060202",
+     "NAME": "Upper Verde",
+     "Begin_Date": 3471292800000,
+     "TMAX": 77.77085,
+     "TMIN": 47.12688
+    }
+   },
+   {
+    "attributes": {
+     "GEOID": "15060202",
+     "NAME": "Upper Verde",
+     "Begin_Date": 2524608000000,
+     "TMAX": 74.37142,
+     "TMIN": 43.7744
+    }
+   },
+   {
+    "attributes": {
+     "GEOID": "15060202",
+     "NAME": "Upper Verde",
+     "Begin_Date": 1262304000000,
+     "TMAX": 70.54946,
+     "TMIN": 40.46105
+    }
+   }
+  ]
+ },
+ "Hot_Days|SSP245": {
+  "features": [
+   {
+    "attributes": {
+     "GEOID": "15060202",
+     "NAME": "Upper Verde",
+     "Begin_Date": 3471292800000,
+     "TMAXDAYSGE95F": 45.66042,
+     "TMAXDAYSGE100F": 20.43778
+    }
+   },
+   {
+    "attributes": {
+     "GEOID": "15060202",
+     "NAME": "Upper Verde",
+     "Begin_Date": 2524608000000,
+     "TMAXDAYSGE95F": 38.4191,
+     "TMAXDAYSGE100F": 16.08286
+    }
+   },
+   {
+    "attributes": {
+     "GEOID": "15060202",
+     "NAME": "Upper Verde",
+     "Begin_Date": 1262304000000,
+     "TMAXDAYSGE95F": 26.1498,
+     "TMAXDAYSGE100F": 9.147137
+    }
+   }
+  ]
+ },
+ "Hot_Days|SSP585": {
+  "features": [
+   {
+    "attributes": {
+     "GEOID": "15060202",
+     "NAME": "Upper Verde",
+     "Begin_Date": 3471292800000,
+     "TMAXDAYSGE95F": 70.61684,
+     "TMAXDAYSGE100F": 38.17934
+    }
+   },
+   {
+    "attributes": {
+     "GEOID": "15060202",
+     "NAME": "Upper Verde",
+     "Begin_Date": 2524608000000,
+     "TMAXDAYSGE95F": 47.48322,
+     "TMAXDAYSGE100F": 21.61555
+    }
+   },
+   {
+    "attributes": {
+     "GEOID": "15060202",
+     "NAME": "Upper Verde",
+     "Begin_Date": 1262304000000,
+     "TMAXDAYSGE95F": 25.62875,
+     "TMAXDAYSGE100F": 9.014672
+    }
+   }
+  ]
+ },
+ "Cold_Days|SSP245": {
+  "features": [
+   {
+    "attributes": {
+     "GEOID": "15060202",
+     "NAME": "Upper Verde",
+     "Begin_Date": 3471292800000,
+     "TMINDAYSLE32F": 97.43411
+    }
+   },
+   {
+    "attributes": {
+     "GEOID": "15060202",
+     "NAME": "Upper Verde",
+     "Begin_Date": 2524608000000,
+     "TMINDAYSLE32F": 106.9128
+    }
+   },
+   {
+    "attributes": {
+     "GEOID": "15060202",
+     "NAME": "Upper Verde",
+     "Begin_Date": 1262304000000,
+     "TMINDAYSLE32F": 123.5067
+    }
+   }
+  ]
+ },
+ "Cold_Days|SSP585": {
+  "features": [
+   {
+    "attributes": {
+     "GEOID": "15060202",
+     "NAME": "Upper Verde",
+     "Begin_Date": 3471292800000,
+     "TMINDAYSLE32F": 72.59444
+    }
+   },
+   {
+    "attributes": {
+     "GEOID": "15060202",
+     "NAME": "Upper Verde",
+     "Begin_Date": 2524608000000,
+     "TMINDAYSLE32F": 97.01807
+    }
+   },
+   {
+    "attributes": {
+     "GEOID": "15060202",
+     "NAME": "Upper Verde",
+     "Begin_Date": 1262304000000,
+     "TMINDAYSLE32F": 122.1644
+    }
+   }
+  ]
+ },
+ "Precipitation_Totals|SSP245": {
+  "features": [
+   {
+    "attributes": {
+     "GEOID": "15060202",
+     "NAME": "Upper Verde",
+     "Begin_Date": 3471292800000,
+     "PRANNUAL": 18.40786,
+     "PRMAX1DAY": 1.602806,
+     "CONSECDD": 71.92801
+    }
+   },
+   {
+    "attributes": {
+     "GEOID": "15060202",
+     "NAME": "Upper Verde",
+     "Begin_Date": 2524608000000,
+     "PRANNUAL": 18.29627,
+     "PRMAX1DAY": 1.569867,
+     "CONSECDD": 69.80992
+    }
+   },
+   {
+    "attributes": {
+     "GEOID": "15060202",
+     "NAME": "Upper Verde",
+     "Begin_Date": 1262304000000,
+     "PRANNUAL": 18.01038,
+     "PRMAX1DAY": 1.494471,
+     "CONSECDD": 70.57509
+    }
+   }
+  ]
+ },
+ "Precipitation_Totals|SSP585": {
+  "features": [
+   {
+    "attributes": {
+     "GEOID": "15060202",
+     "NAME": "Upper Verde",
+     "Begin_Date": 3471292800000,
+     "PRANNUAL": 18.69215,
+     "PRMAX1DAY": 1.657918,
+     "CONSECDD": 75.41459
+    }
+   },
+   {
+    "attributes": {
+     "GEOID": "15060202",
+     "NAME": "Upper Verde",
+     "Begin_Date": 2524608000000,
+     "PRANNUAL": 18.0178,
+     "PRMAX1DAY": 1.545453,
+     "CONSECDD": 73.58202
+    }
+   },
+   {
+    "attributes": {
+     "GEOID": "15060202",
+     "NAME": "Upper Verde",
+     "Begin_Date": 1262304000000,
+     "PRANNUAL": 19.00099,
+     "PRMAX1DAY": 1.517036,
+     "CONSECDD": 65.47734
+    }
+   }
+  ]
+ }
+}

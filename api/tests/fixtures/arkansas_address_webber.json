@@ -1,0 +1,42 @@
+{
+ "objectIdFieldName": "objectid",
+ "globalIdFieldName": "globalid",
+ "geometryType": "esriGeometryPoint",
+ "spatialReference": {
+  "wkid": 4326,
+  "latestWkid": 4326
+ },
+ "fields": [
+  {
+   "name": "adr_label",
+   "alias": "adr_label",
+   "type": "esriFieldTypeString",
+   "length": 255
+  },
+  {
+   "name": "adr_city",
+   "alias": "adr_city",
+   "type": "esriFieldTypeString",
+   "length": 32
+  },
+  {
+   "name": "cnty_name",
+   "alias": "cnty_name",
+   "type": "esriFieldTypeString",
+   "length": 50
+  }
+ ],
+ "features": [
+  {
+   "attributes": {
+    "adr_label": "1321 Webber Rd",
+    "adr_city": "Mountain Home",
+    "cnty_name": "Baxter"
+   },
+   "geometry": {
+    "x": -92.4183864072728,
+    "y": 36.374693506211614
+   }
+  }
+ ]
+}
